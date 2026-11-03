@@ -1,6 +1,7 @@
 import { useState, useRef, useEffect } from 'react';
 import { useChecklistStore } from '../stores/checklistStore';
 import { useGearStore } from '../stores/gearStore';
+import { validateBackupData, MAX_IMPORT_FILE_SIZE } from '../schemas/backupSchema';
 
 interface BackupEntry {
     id: string;
@@ -14,8 +15,17 @@ const BACKUP_STORAGE_KEY = 'camp-checklist-backup-history';
 const MAX_BACKUPS = 5;
 
 export const Settings = () => {
-    const { checklists, templates, categories, importData } = useChecklistStore();
-    const { theme, setTheme } = useGearStore();
+    const { checklists, templates, categories, savedRecipesByChecklist, importData } = useChecklistStore();
+    const {
+        theme,
+        setTheme,
+        cookingGears,
+        heatSources,
+        favoriteRecipes,
+        recipeHistory,
+        apiModel,
+        importGearData,
+    } = useGearStore();
     const fileInputRef = useRef<HTMLInputElement>(null);
     const [backupHistory, setBackupHistory] = useState<BackupEntry[]>([]);
 
@@ -35,14 +45,43 @@ export const Settings = () => {
         setBackupHistory(history);
     };
 
+    const buildExportPayload = () => ({
+        checklists,
+        templates,
+        categories,
+        savedRecipesByChecklist,
+        gearData: {
+            cookingGears,
+            heatSources,
+            favoriteRecipes,
+            recipeHistory,
+            theme,
+            apiModel,
+        },
+        exportDate: new Date().toISOString(),
+        version: '1.1',
+    });
+
+    const applyValidatedBackup = (raw: unknown): { ok: boolean; error?: string } => {
+        const validation = validateBackupData(raw);
+        if (!validation.success) {
+            return { ok: false, error: validation.error };
+        }
+        const validData = validation.data;
+        importData({
+            checklists: validData.checklists,
+            templates: validData.templates,
+            categories: validData.categories,
+            savedRecipesByChecklist: validData.savedRecipesByChecklist,
+        });
+        if (validData.gearData) {
+            importGearData(validData.gearData);
+        }
+        return { ok: true };
+    };
+
     const handleExport = () => {
-        const data = {
-            checklists,
-            templates,
-            categories,
-            exportDate: new Date().toISOString(),
-            version: '1.0'
-        };
+        const data = buildExportPayload();
 
         const blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
         const url = URL.createObjectURL(blob);
@@ -56,13 +95,7 @@ export const Settings = () => {
     };
 
     const handleAutoBackup = () => {
-        const data = {
-            checklists,
-            templates,
-            categories,
-            exportDate: new Date().toISOString(),
-            version: '1.0'
-        };
+        const data = buildExportPayload();
 
         const newBackup: BackupEntry = {
             id: Math.random().toString(36).substring(2, 9),
@@ -80,8 +113,12 @@ export const Settings = () => {
     const handleRestoreFromHistory = (backup: BackupEntry) => {
         if (window.confirm(`${formatDate(backup.date)} のスナップショットを復元しますか？\n現在のデータは上書きされます。`)) {
             try {
-                const data = JSON.parse(backup.data);
-                importData(data);
+                const parsed = JSON.parse(backup.data);
+                const result = applyValidatedBackup(parsed);
+                if (!result.ok) {
+                    alert(`復元に失敗しました: ${result.error}`);
+                    return;
+                }
                 alert('データを復元しました！');
             } catch {
                 alert('復元に失敗しました');
@@ -111,22 +148,37 @@ export const Settings = () => {
         const file = event.target.files?.[0];
         if (!file) return;
 
+        if (file.size > MAX_IMPORT_FILE_SIZE) {
+            alert('ファイルサイズが大きすぎます（上限5MB）。');
+            if (fileInputRef.current) {
+                fileInputRef.current.value = '';
+            }
+            return;
+        }
+
         const reader = new FileReader();
         reader.onload = (e) => {
             try {
                 const content = e.target?.result as string;
-                const data = JSON.parse(content);
+                const parsed = JSON.parse(content);
+                const validation = validateBackupData(parsed);
+
+                if (!validation.success) {
+                    alert(`無効なバックアップファイルです。\n(${validation.error})`);
+                    return;
+                }
 
                 if (window.confirm('現在のデータはすべて上書きされます。本当によろしいですか？')) {
-                    importData(data);
+                    applyValidatedBackup(parsed);
                     alert('データを復元しました！');
                 }
             } catch (error) {
                 console.error('Import failed:', error);
                 alert('ファイルの読み込みに失敗しました。');
-            }
-            if (fileInputRef.current) {
-                fileInputRef.current.value = '';
+            } finally {
+                if (fileInputRef.current) {
+                    fileInputRef.current.value = '';
+                }
             }
         };
         reader.readAsText(file);

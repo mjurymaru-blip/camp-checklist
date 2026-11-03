@@ -88,7 +88,12 @@ export const useMenuSuggestion = (): UseMenuSuggestionReturn => {
                 const indexResponse = await fetch(indexUrl);
                 if (!indexResponse.ok) throw new Error('レシピインデックスの取得に失敗しました');
                 const indexData = await indexResponse.json();
-                const files: string[] = indexData.files;
+                const files: string[] = Array.isArray(indexData.files)
+                    ? indexData.files.filter(
+                        (f: unknown): f is string =>
+                            typeof f === 'string' && /^[a-zA-Z0-9_-]+\.json$/.test(f)
+                    )
+                    : [];
 
                 const promises = files.map(file => {
                     const fileUrl = `${baseUrl}recipes/${file}`.replace('//', '/');

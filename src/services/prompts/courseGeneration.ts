@@ -5,15 +5,14 @@ import { getLabels } from './mainSuggestion';
  * Step 2: フルコース（夕食以外）のプロンプト作成
  */
 export function buildCoursePrompt(
-    dinnerRecipe: Recipe,
-    request: MenuRequest,
-    gearNames: string,
-    heatNames: string,
-    _recipeContext: string
+  dinnerRecipe: Recipe,
+  request: MenuRequest,
+  gearNames: string,
+  heatNames: string
 ): string {
-    const labels = getLabels(request);
+  const labels = getLabels(request);
 
-    return `ユーザーは夕食を「**${dinnerRecipe.name}**」に決定しました。
+  return `ユーザーは夕食を「**${dinnerRecipe.name}**」に決定しました。
 この夕食に合わせて、**翌日の朝食、当日の昼食、おつまみ、デザート**を提案し、完璧なキャンプの献立を完成させてください。
 
 ## コンセプト

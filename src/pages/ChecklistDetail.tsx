@@ -21,6 +21,7 @@ export function ChecklistDetail() {
         deleteItem,
         reorderItems,
         getSavedRecipes,
+        removeSavedRecipe,
     } = useChecklistStore();
     const [showAddModal, setShowAddModal] = useState(false);
     const [showMenuModal, setShowMenuModal] = useState(false);
@@ -357,9 +358,30 @@ export function ChecklistDetail() {
                                                 ⏱ {recipe.cookTime}
                                             </div>
                                         </div>
-                                        <span style={{ fontSize: '1.2rem' }}>
-                                            {expandedRecipeId === recipe.id ? '▲' : '▼'}
-                                        </span>
+                                        <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
+                                            <button
+                                                onClick={(e) => {
+                                                    e.stopPropagation();
+                                                    if (window.confirm(`「${recipe.name}」のレシピを削除しますか？`)) {
+                                                        removeSavedRecipe(checklist.id, recipe.id);
+                                                    }
+                                                }}
+                                                style={{
+                                                    background: 'none',
+                                                    border: 'none',
+                                                    fontSize: '0.9rem',
+                                                    color: '#ef5350',
+                                                    cursor: 'pointer',
+                                                    padding: '4px 8px',
+                                                }}
+                                                title="レシピを削除"
+                                            >
+                                                🗑️
+                                            </button>
+                                            <span style={{ fontSize: '1.2rem' }}>
+                                                {expandedRecipeId === recipe.id ? '▲' : '▼'}
+                                            </span>
+                                        </div>
                                     </div>
                                     {expandedRecipeId === recipe.id && (
                                         <div style={{ padding: '0 16px 16px', background: '#fafafa' }}>

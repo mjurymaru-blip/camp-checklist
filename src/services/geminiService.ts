@@ -12,16 +12,33 @@ export function getSeasonFromMonth(): MenuRequest['season'] {
   return 'winter';
 }
 
+const MODEL_NAME_REGEX = /^[a-zA-Z0-9._-]+$/;
+
+/**
+ * モデル名のバリデーション（URLパスインジェクション防止）
+ */
+export function validateModelName(model: string): string {
+  const trimmed = model.trim();
+  if (!trimmed || !MODEL_NAME_REGEX.test(trimmed)) {
+    throw new Error('無効なモデル名が指定されています');
+  }
+  return trimmed;
+}
+
 /**
  * APIキーの接続テスト
  */
 export async function testApiConnection(apiKey: string, model: string = 'gemini-2.5-flash'): Promise<{ success: boolean; message: string }> {
   try {
+    const safeModel = validateModelName(model);
     const response = await fetch(
-      `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${apiKey}`,
+      `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(safeModel)}:generateContent`,
       {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
+        headers: {
+          'Content-Type': 'application/json',
+          'x-goog-api-key': apiKey,
+        },
         body: JSON.stringify({
           contents: [{ parts: [{ text: 'Hello' }] }],
         }),
@@ -45,20 +62,24 @@ export async function testApiConnection(apiKey: string, model: string = 'gemini-
 export async function fetchAvailableModels(apiKey: string): Promise<string[]> {
   try {
     const response = await fetch(
-      `https://generativelanguage.googleapis.com/v1beta/models?key=${apiKey}`
+      'https://generativelanguage.googleapis.com/v1beta/models',
+      {
+        headers: {
+          'x-goog-api-key': apiKey,
+        },
+      }
     );
 
     if (!response.ok) {
       throw new Error('モデルリストの取得に失敗しました');
     }
 
-    const data = await response.json();
+    const data: { models?: Array<{ name?: string; supportedGenerationMethods?: string[] }> } = await response.json();
 
-    // eslint-disable-next-line @typescript-eslint/no-explicit-any
     return (data.models || [])
-      .filter((m: any) => m.supportedGenerationMethods && m.supportedGenerationMethods.includes("generateContent"))
-      // eslint-disable-next-line @typescript-eslint/no-explicit-any
-      .map((m: any) => m.name.replace('models/', ''));
+      .filter((m) => m.supportedGenerationMethods && m.supportedGenerationMethods.includes('generateContent'))
+      .map((m) => (m.name || '').replace('models/', ''))
+      .filter((name) => MODEL_NAME_REGEX.test(name));
 
   } catch (error) {
     console.error('Failed to fetch models:', error);
@@ -129,7 +150,7 @@ function parseRecipes(data: unknown): Recipe[] {
         if (typeof crypto !== 'undefined' && typeof crypto.randomUUID === 'function') {
           return crypto.randomUUID();
         }
-      } catch (e) {
+      } catch {
         console.warn('crypto.randomUUID failed, using fallback');
       }
       return Math.random().toString(36).substring(2, 10) + Date.now().toString(36);
@@ -164,16 +185,20 @@ function parseRecipes(data: unknown): Recipe[] {
 }
 
 async function callGeminiApi(apiKey: string, prompt: string, model: string): Promise<Recipe[]> {
+  const safeModel = validateModelName(model);
   const MAX_RETRIES = 3;
   let lastError: Error | null = null;
 
   for (let attempt = 0; attempt < MAX_RETRIES; attempt++) {
     try {
       const response = await fetch(
-        `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${apiKey}`,
+        `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(safeModel)}:generateContent`,
         {
           method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
+          headers: {
+            'Content-Type': 'application/json',
+            'x-goog-api-key': apiKey,
+          },
           body: JSON.stringify({
             contents: [{ parts: [{ text: prompt }] }],
             generationConfig: {
@@ -255,9 +280,9 @@ export async function generateCourseBasedOnDinner(
   availableRecipes: Recipe[] = [],
   model: string = 'gemini-2.5-flash'
 ): Promise<Recipe[]> {
-  const { gearNames, heatNames, recipeContext } = formatContext(ownedGears, ownedHeatSources, availableRecipes);
+  const { gearNames, heatNames } = formatContext(ownedGears, ownedHeatSources, availableRecipes);
 
-  const prompt = buildCoursePrompt(dinnerRecipe, request, gearNames, heatNames, recipeContext);
+  const prompt = buildCoursePrompt(dinnerRecipe, request, gearNames, heatNames);
   return callGeminiApi(apiKey, prompt, model);
 }
 

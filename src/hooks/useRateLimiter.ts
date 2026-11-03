@@ -1,5 +1,5 @@
 
-import { useState, useEffect } from 'react';
+import { useState } from 'react';
 
 const LIMIT_PER_DAY = 30; // 制限緩和: 10 -> 30 (2段階生成のため)
 const STORAGE_KEY = 'camp_ai_usage_limit';
@@ -9,64 +9,46 @@ interface UsageData {
     count: number;
 }
 
-export const useRateLimiter = () => {
-    const [usage, setUsage] = useState<UsageData>({ date: '', count: 0 });
+function loadTodayUsage(): UsageData {
+    const today = new Date().toISOString().split('T')[0];
+    const fallback: UsageData = { date: today, count: 0 };
+    if (typeof localStorage === 'undefined') {
+        return fallback;
+    }
 
-    // Load initial state
-    useEffect(() => {
-        const today = new Date().toISOString().split('T')[0];
-        const stored = localStorage.getItem(STORAGE_KEY);
-        if (stored) {
-            try {
-                const data: UsageData = JSON.parse(stored);
-                if (data.date === today) {
-                    setUsage(data);
-                } else {
-                    // Reset for new day
-                    const newData = { date: today, count: 0 };
-                    localStorage.setItem(STORAGE_KEY, JSON.stringify(newData));
-                    setUsage(newData);
-                }
-            } catch (e) {
-                console.error('Failed to parse usage data', e);
-                const newData = { date: today, count: 0 };
-                localStorage.setItem(STORAGE_KEY, JSON.stringify(newData));
-                setUsage(newData);
+    const stored = localStorage.getItem(STORAGE_KEY);
+    if (stored) {
+        try {
+            const data = JSON.parse(stored) as Partial<UsageData>;
+            if (
+                data &&
+                data.date === today &&
+                typeof data.count === 'number' &&
+                Number.isFinite(data.count) &&
+                data.count >= 0
+            ) {
+                return { date: today, count: data.count };
             }
-        } else {
-            const newData = { date: today, count: 0 };
-            localStorage.setItem(STORAGE_KEY, JSON.stringify(newData));
-            setUsage(newData);
+        } catch (e) {
+            console.error('Failed to parse usage data', e);
         }
-    }, []);
+    }
+
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(fallback));
+    return fallback;
+}
+
+export const useRateLimiter = () => {
+    const [usage, setUsage] = useState<UsageData>(loadTodayUsage);
 
     const checkLimit = (): boolean => {
-        const today = new Date().toISOString().split('T')[0];
-        const stored = localStorage.getItem(STORAGE_KEY);
-
-        if (stored) {
-            const data = JSON.parse(stored);
-            if (data.date === today) {
-                return data.count < LIMIT_PER_DAY;
-            }
-        }
-        // If no data or new day, it returns true (count is 0)
-        return true;
+        const current = loadTodayUsage();
+        return current.count < LIMIT_PER_DAY;
     };
 
     const incrementUsage = () => {
-        const today = new Date().toISOString().split('T')[0];
-        const stored = localStorage.getItem(STORAGE_KEY);
-        let newCount = 1;
-
-        if (stored) {
-            const data = JSON.parse(stored);
-            if (data.date === today) {
-                newCount = data.count + 1;
-            }
-        }
-
-        const newData = { date: today, count: newCount };
+        const current = loadTodayUsage();
+        const newData = { date: current.date, count: current.count + 1 };
         localStorage.setItem(STORAGE_KEY, JSON.stringify(newData));
         setUsage(newData);
     };

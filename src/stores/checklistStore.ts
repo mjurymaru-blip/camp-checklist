@@ -39,6 +39,7 @@ interface ChecklistStore {
     duplicateTemplate: (sourceId: string, newName: string) => string;
     // レシピスナップショット管理
     saveRecipes: (checklistId: string, recipes: SavedRecipe[]) => void;
+    removeSavedRecipe: (checklistId: string, recipeId: string) => void;
     getSavedRecipes: (checklistId: string) => SavedRecipe[];
 }
 
@@ -107,17 +108,11 @@ export const useChecklistStore = create<ChecklistStore>()(
             },
 
             archiveChecklist: (id) => {
-                set(state => {
-                    // レシピも削除
-                    const newSavedRecipes = { ...state.savedRecipesByChecklist };
-                    delete newSavedRecipes[id];
-                    return {
-                        checklists: state.checklists.map(c =>
-                            c.id === id ? { ...c, isArchived: true, updatedAt: new Date().toISOString() } : c
-                        ),
-                        savedRecipesByChecklist: newSavedRecipes,
-                    };
-                });
+                set(state => ({
+                    checklists: state.checklists.map(c =>
+                        c.id === id ? { ...c, isArchived: true, updatedAt: new Date().toISOString() } : c
+                    ),
+                }));
             },
 
             unarchiveChecklist: (id) => {
@@ -148,9 +143,20 @@ export const useChecklistStore = create<ChecklistStore>()(
                         isArchived: false,
                     };
 
-                    set(state => ({
-                        checklists: [...state.checklists, newChecklist],
-                    }));
+                    set(state => {
+                        const sourceRecipes = state.savedRecipesByChecklist[sourceId];
+                        const newSavedRecipes = sourceRecipes
+                            ? {
+                                ...state.savedRecipesByChecklist,
+                                [id]: sourceRecipes.map(r => ({ ...r })),
+                            }
+                            : state.savedRecipesByChecklist;
+
+                        return {
+                            checklists: [...state.checklists, newChecklist],
+                            savedRecipesByChecklist: newSavedRecipes,
+                        };
+                    });
                 }
 
                 return id;
@@ -327,9 +333,10 @@ export const useChecklistStore = create<ChecklistStore>()(
             },
             importData: (data) => {
                 set((state) => ({
-                    checklists: data.checklists || state.checklists,
-                    templates: data.templates || state.templates,
-                    categories: data.categories || state.categories,
+                    checklists: data.checklists ?? state.checklists,
+                    templates: data.templates ?? state.templates,
+                    categories: data.categories ?? state.categories,
+                    savedRecipesByChecklist: data.savedRecipesByChecklist ?? state.savedRecipesByChecklist,
                 }));
             },
 
@@ -356,14 +363,42 @@ export const useChecklistStore = create<ChecklistStore>()(
                 return id;
             },
 
-            // レシピスナップショット保存
+            // レシピスナップショット保存（既存レシピとマージし、同一IDまたは同名・同食事タイプのレシピは更新）
             saveRecipes: (checklistId, recipes) => {
-                set(state => ({
-                    savedRecipesByChecklist: {
-                        ...state.savedRecipesByChecklist,
-                        [checklistId]: recipes,
-                    },
-                }));
+                set(state => {
+                    const existing = state.savedRecipesByChecklist[checklistId] || [];
+                    const merged = [...existing];
+
+                    for (const incoming of recipes) {
+                        const existingIndex = merged.findIndex(
+                            r => r.id === incoming.id || (r.name === incoming.name && r.meal === incoming.meal)
+                        );
+                        if (existingIndex !== -1) {
+                            merged[existingIndex] = incoming;
+                        } else {
+                            merged.push(incoming);
+                        }
+                    }
+
+                    return {
+                        savedRecipesByChecklist: {
+                            ...state.savedRecipesByChecklist,
+                            [checklistId]: merged,
+                        },
+                    };
+                });
+            },
+
+            removeSavedRecipe: (checklistId, recipeId) => {
+                set(state => {
+                    const existing = state.savedRecipesByChecklist[checklistId] || [];
+                    return {
+                        savedRecipesByChecklist: {
+                            ...state.savedRecipesByChecklist,
+                            [checklistId]: existing.filter(r => r.id !== recipeId),
+                        },
+                    };
+                });
             },
 
             getSavedRecipes: (checklistId) => {

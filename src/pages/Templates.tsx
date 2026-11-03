@@ -1,6 +1,7 @@
 import { useState, useRef } from 'react';
 import { useChecklistStore } from '../stores/checklistStore';
 import { ChecklistItem } from '../components/ChecklistItem';
+import { validateTemplateImport, MAX_IMPORT_FILE_SIZE } from '../schemas/backupSchema';
 import type { Template } from '../types';
 
 export function Templates() {
@@ -126,22 +127,32 @@ export function Templates() {
         const file = e.target.files?.[0];
         if (!file) return;
 
+        if (file.size > MAX_IMPORT_FILE_SIZE) {
+            alert('ファイルサイズが大きすぎます（上限5MB）。');
+            e.target.value = '';
+            return;
+        }
+
         const reader = new FileReader();
         reader.onload = (event) => {
             try {
-                const data = JSON.parse(event.target?.result as string);
-                if (data.type !== 'camp-checklist-template' || !data.template) {
-                    alert('無効なテンプレートファイルです');
+                const parsed = JSON.parse(event.target?.result as string);
+                const validation = validateTemplateImport(parsed);
+                if (!validation.success) {
+                    alert(`無効なテンプレートファイルです\n(${validation.error})`);
                     return;
                 }
+                const { template } = validation.data;
                 const importedTemplate: Template = {
-                    ...data.template,
                     id: Math.random().toString(36).substring(2, 9), // 新しいIDを付与
-                    name: `${data.template.name}(インポート)`,
-                    items: data.template.items.map((item: { id: string } & Record<string, unknown>) => ({
-                        ...item,
-                        id: Math.random().toString(36).substring(2, 9) // アイテムIDも新規
-                    }))
+                    name: `${template.name}(インポート)`,
+                    items: template.items.map((item) => ({
+                        id: Math.random().toString(36).substring(2, 9), // アイテムIDも新規
+                        name: item.name,
+                        categoryId: item.categoryId,
+                        quantity: item.quantity,
+                        note: item.note,
+                    })),
                 };
                 addTemplate(importedTemplate);
                 alert(`「${importedTemplate.name}」をインポートしました`);

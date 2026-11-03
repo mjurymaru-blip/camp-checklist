@@ -56,6 +56,9 @@ interface GearStore {
 
     // テーマアクション
     setTheme: (theme: 'auto' | 'light' | 'dark') => void;
+
+    // データインポート（APIキーは除外して復元）
+    importGearData: (data: Partial<Pick<GearStore, 'cookingGears' | 'heatSources' | 'favoriteRecipes' | 'recipeHistory' | 'theme' | 'apiModel'>>) => void;
 }
 
 export const useGearStore = create<GearStore>()(
@@ -159,6 +162,27 @@ export const useGearStore = create<GearStore>()(
                     document.documentElement.setAttribute('data-theme', theme);
                 }
                 set({ theme });
+            },
+
+            importGearData: (data) => {
+                set((state) => {
+                    const nextTheme = data.theme ?? state.theme;
+                    if (typeof document !== 'undefined') {
+                        if (nextTheme === 'auto') {
+                            document.documentElement.removeAttribute('data-theme');
+                        } else {
+                            document.documentElement.setAttribute('data-theme', nextTheme);
+                        }
+                    }
+                    return {
+                        cookingGears: data.cookingGears ?? state.cookingGears,
+                        heatSources: data.heatSources ?? state.heatSources,
+                        favoriteRecipes: data.favoriteRecipes ?? state.favoriteRecipes,
+                        recipeHistory: data.recipeHistory ?? state.recipeHistory,
+                        theme: nextTheme,
+                        apiModel: data.apiModel ?? state.apiModel,
+                    };
+                });
             },
         }),
         { name: 'camp-gear-storage' }

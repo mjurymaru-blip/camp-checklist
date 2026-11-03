@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useCallback } from 'react';
 import { useGearStore } from '../stores/gearStore';
 import { testApiConnection, fetchAvailableModels } from '../services/geminiService';
 
@@ -23,6 +23,16 @@ export const GearSettings = () => {
     const [fetchingModels, setFetchingModels] = useState(false);
     const [isManualInput, setIsManualInput] = useState(false);
 
+    const handleFetchModels = useCallback(async () => {
+        if (!geminiApiKey) return;
+        setFetchingModels(true);
+        const models = await fetchAvailableModels(geminiApiKey);
+        if (models.length > 0) {
+            setAvailableModels(models);
+        }
+        setFetchingModels(false);
+    }, [geminiApiKey, setAvailableModels]);
+
     // Auto-fetch models on mount if empty and API key exists
     useEffect(() => {
         const autoFetch = async () => {
@@ -32,21 +42,19 @@ export const GearSettings = () => {
             }
         };
         autoFetch();
-    }, [geminiApiKey]);
+    }, [geminiApiKey, availableModels.length, validateApiKey, handleFetchModels]);
 
     const handleApiKeyChange = (e: React.ChangeEvent<HTMLInputElement>) => {
         setApiKey(e.target.value);
         setTestStatus(null);
     };
 
-    const handleFetchModels = async () => {
-        if (!geminiApiKey) return;
-        setFetchingModels(true);
-        const models = await fetchAvailableModels(geminiApiKey);
-        if (models.length > 0) {
-            setAvailableModels(models);
+    const handleClearApiKey = () => {
+        if (window.confirm('保存されているAPIキーを端末から削除しますか？')) {
+            setApiKey('');
+            setAvailableModels([]);
+            setTestStatus({ success: true, message: 'APIキーを端末から削除しました。' });
         }
-        setFetchingModels(false);
     };
 
     const handleTestConnection = async () => {
@@ -120,14 +128,25 @@ export const GearSettings = () => {
                         >
                             🔗 APIキーを取得 (Google AI Studio)
                         </a>
-                        <button
-                            onClick={handleTestConnection}
-                            disabled={isTesting || !geminiApiKey}
-                            className={`btn ${testStatus?.success ? 'btn-primary' : 'btn-secondary'}`}
-                            style={{ fontSize: '0.75rem', padding: '6px 12px' }}
-                        >
-                            {isTesting ? '接続中...' : 'テスト接続 📡'}
-                        </button>
+                        <div style={{ display: 'flex', gap: 8 }}>
+                            {geminiApiKey && (
+                                <button
+                                    onClick={handleClearApiKey}
+                                    className="btn btn-danger"
+                                    style={{ fontSize: '0.75rem', padding: '6px 12px' }}
+                                >
+                                    🗑️ キー削除
+                                </button>
+                            )}
+                            <button
+                                onClick={handleTestConnection}
+                                disabled={isTesting || !geminiApiKey}
+                                className={`btn ${testStatus?.success ? 'btn-primary' : 'btn-secondary'}`}
+                                style={{ fontSize: '0.75rem', padding: '6px 12px' }}
+                            >
+                                {isTesting ? '接続中...' : 'テスト接続 📡'}
+                            </button>
+                        </div>
                     </div>
 
                     {testStatus && (
