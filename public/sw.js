@@ -1,32 +1,53 @@
-const CACHE_NAME = 'camp-checklist-v3';
-const RELATIVE_URLS_TO_CACHE = [
+const CACHE_NAME = 'camp-checklist-v4';
+const CORE_RELATIVE_URLS = [
     './',
     './index.html',
     './manifest.json',
-    // レシピJSON（初回ロード時にキャッシュ）
     './recipes/index.json',
-    './recipes/core.json',
-    './recipes/meat.json',
-    './recipes/seafood.json',
-    './recipes/vegetable.json',
-    './recipes/noodle.json',
-    './recipes/rice.json',
-    './recipes/snack.json',
-    './recipes/soup.json',
-    './recipes/convenience.json',
 ];
 
-function getScopedUrls() {
-    const scope = self.registration ? self.registration.scope : self.location.origin + '/';
-    return RELATIVE_URLS_TO_CACHE.map((path) => new URL(path, scope).toString());
+function getScope() {
+    return self.registration ? self.registration.scope : self.location.origin + '/';
+}
+
+function resolveScopedUrl(relativePath) {
+    return new URL(relativePath, getScope()).toString();
+}
+
+async function precacheAppAndRecipes() {
+    const cache = await caches.open(CACHE_NAME);
+
+    // コアアセットをキャッシュ（個別失敗でSWインストール全体が落ちないよう allSettled を使用）
+    await Promise.allSettled(
+        CORE_RELATIVE_URLS.map((path) => cache.add(resolveScopedUrl(path)))
+    );
+
+    // index.json から動的にレシピ一覧を取得してキャッシュ
+    try {
+        const indexUrl = resolveScopedUrl('./recipes/index.json');
+        const response = await fetch(indexUrl);
+        if (!response.ok) return;
+
+        await cache.put(indexUrl, response.clone());
+        const indexData = await response.json();
+        const files = Array.isArray(indexData.files)
+            ? indexData.files.filter(
+                (f) => typeof f === 'string' && /^[a-zA-Z0-9_-]+\.json$/.test(f)
+            )
+            : [];
+
+        await Promise.allSettled(
+            files.map((file) => cache.add(resolveScopedUrl(`./recipes/${file}`)))
+        );
+    } catch {
+        // オフライン時やindex取得失敗時もインストールは継続する
+    }
 }
 
 // インストール時にキャッシュ
 self.addEventListener('install', (event) => {
     event.waitUntil(
-        caches.open(CACHE_NAME)
-            .then((cache) => cache.addAll(getScopedUrls()))
-            .then(() => self.skipWaiting()) // 新しいSWをすぐにアクティブ化
+        precacheAppAndRecipes().then(() => self.skipWaiting()) // 新しいSWをすぐにアクティブ化
     );
 });
 

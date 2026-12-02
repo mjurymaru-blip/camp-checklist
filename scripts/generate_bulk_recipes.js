@@ -30,18 +30,41 @@ const main = () => {
         fs.mkdirSync(OUTPUT_DIR, { recursive: true });
     }
 
+    const categories = [
+        ['meat.json', meatRecipes],
+        ['seafood.json', seafoodRecipes],
+        ['noodle.json', noodleRecipes],
+        ['rice.json', riceRecipes],
+        ['snack.json', snackRecipes],
+        ['vegetable.json', vegetableRecipes],
+        ['soup.json', soupRecipes],
+        ['convenience.json', convenienceRecipes],
+    ];
+
+    // 重複IDチェック
+    const seenIds = new Map();
+    const duplicates = [];
+    for (const [filename, list] of categories) {
+        for (const recipe of list) {
+            if (seenIds.has(recipe.id)) {
+                duplicates.push(`${recipe.id} (${filename} & ${seenIds.get(recipe.id)})`);
+            } else {
+                seenIds.set(recipe.id, filename);
+            }
+        }
+    }
+    if (duplicates.length > 0) {
+        console.error('Duplicate recipe IDs detected:\n - ' + duplicates.join('\n - '));
+        process.exit(1);
+    }
+
     console.log('Generating bulk recipes...');
 
-    writeJson('meat.json', meatRecipes);
-    writeJson('seafood.json', seafoodRecipes);
-    writeJson('noodle.json', noodleRecipes);
-    writeJson('rice.json', riceRecipes);
-    writeJson('snack.json', snackRecipes);
-    writeJson('vegetable.json', vegetableRecipes);
-    writeJson('soup.json', soupRecipes);
-    writeJson('convenience.json', convenienceRecipes);
+    for (const [filename, list] of categories) {
+        writeJson(filename, list);
+    }
 
-    const total = meatRecipes.length + seafoodRecipes.length + noodleRecipes.length + riceRecipes.length + snackRecipes.length + vegetableRecipes.length + soupRecipes.length + convenienceRecipes.length;
+    const total = categories.reduce((sum, [, list]) => sum + list.length, 0);
     console.log(`All recipes generated successfully! Total count: ${total}`);
 };
 

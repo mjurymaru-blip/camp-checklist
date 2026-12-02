@@ -62,11 +62,21 @@ export type ValidatedRecipe = z.infer<typeof RecipeSchema>;
  */
 export const validateRecipes = (data: unknown[]): ValidatedRecipe[] => {
     const validRecipes: ValidatedRecipe[] = [];
+    const seenIds = new Set<string>();
     let invalidCount = 0;
+    let duplicateCount = 0;
 
     for (const item of data) {
         const result = RecipeSchema.safeParse(item);
         if (result.success) {
+            if (seenIds.has(result.data.id)) {
+                duplicateCount++;
+                console.warn(
+                    `[Recipe Validation] Duplicate recipe id excluded: "${result.data.id}" (${result.data.name})`
+                );
+                continue;
+            }
+            seenIds.add(result.data.id);
             validRecipes.push(result.data);
         } else {
             invalidCount++;
@@ -82,6 +92,9 @@ export const validateRecipes = (data: unknown[]): ValidatedRecipe[] => {
 
     if (invalidCount > 0) {
         console.warn(`[Recipe Validation] Excluded ${invalidCount} invalid recipe(s) out of ${data.length}`);
+    }
+    if (duplicateCount > 0) {
+        console.warn(`[Recipe Validation] Excluded ${duplicateCount} duplicate recipe(s) out of ${data.length}`);
     }
 
     return validRecipes;

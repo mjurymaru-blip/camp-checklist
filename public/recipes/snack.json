@@ -1055,18 +1055,18 @@
       "autumn",
       "winter"
     ],
-    "calories": "約350kcal",
+    "calories": "約300kcal",
     "activeTime": "10分",
-    "cleanupLevel": 1,
+    "cleanupLevel": 2,
     "prePrep": false,
     "cost": "mid",
-    "description": "フルーツやマシュマロをチョコにディップ。",
+    "description": "みんなでワイワイ楽しめる。フルーツやマシュマロをディップ。",
     "ingredients": [
-      "板チョコ",
-      "生クリーム",
-      "いちご",
-      "バナナ",
-      "マシュマロ"
+      "板チョコ (2枚)",
+      "生クリーム (50ml)",
+      "いちご (8個)",
+      "バナナ (1本)",
+      "マシュマロ (適量)"
     ],
     "requiredGear": [
       "シェラカップ"
@@ -1078,11 +1078,11 @@
       "single-burner"
     ],
     "steps": [
-      "チョコを刻んで生クリームと溶かす。",
-      "フルーツを串に刺してディップ。"
+      "チョコを刻んで生クリームと一緒に溶かす。",
+      "フルーツやマシュマロをディップして食べる。"
     ],
     "cookTime": "約10分",
-    "tips": "固まってきたら湯煎で温め直す。",
+    "tips": "温度が下がったら再度温めればOK。",
     "kidFriendly": true,
     "tags": [
       "デザート",
@@ -2256,50 +2256,6 @@
     ]
   },
   {
-    "id": "miso-soup-instant",
-    "name": "インスタント味噌汁",
-    "meal": "breakfast",
-    "servings": 1,
-    "difficulty": "easy",
-    "season": [
-      "spring",
-      "summer",
-      "autumn",
-      "winter"
-    ],
-    "calories": "約40kcal",
-    "activeTime": "3分",
-    "cleanupLevel": 1,
-    "prePrep": false,
-    "cost": "low",
-    "description": "日本人の朝はやっぱりこれ。",
-    "ingredients": [
-      "インスタント味噌汁 (1袋)",
-      "お湯 (150ml)"
-    ],
-    "requiredGear": [
-      "シェラカップ",
-      "ケトル"
-    ],
-    "usedGearIds": [
-      "sierra-cup"
-    ],
-    "usedHeatSourceIds": [
-      "single-burner"
-    ],
-    "steps": [
-      "お湯を沸かす。",
-      "シェラカップに味噌汁の素を入れ、お湯を注ぐ。"
-    ],
-    "cookTime": "約3分",
-    "tips": "乾燥わかめや麩を追加すると豪華に。",
-    "kidFriendly": true,
-    "tags": [
-      "朝食",
-      "和風"
-    ]
-  },
-  {
     "id": "granola-yogurt",
     "name": "グラノーラヨーグルト",
     "meal": "breakfast",
@@ -2633,51 +2589,6 @@
       "デザート",
       "和風",
       "冬"
-    ]
-  },
-  {
-    "id": "chocolate-fondue",
-    "name": "チョコレートフォンデュ",
-    "meal": "dessert",
-    "servings": 4,
-    "difficulty": "easy",
-    "season": [
-      "autumn",
-      "winter"
-    ],
-    "calories": "約300kcal",
-    "activeTime": "10分",
-    "cleanupLevel": 2,
-    "prePrep": false,
-    "cost": "mid",
-    "description": "みんなでワイワイ楽しめる。フルーツやマシュマロをディップ。",
-    "ingredients": [
-      "板チョコ (2枚)",
-      "生クリーム (50ml)",
-      "いちご (8個)",
-      "バナナ (1本)",
-      "マシュマロ (適量)"
-    ],
-    "requiredGear": [
-      "シェラカップ"
-    ],
-    "usedGearIds": [
-      "sierra-cup"
-    ],
-    "usedHeatSourceIds": [
-      "single-burner"
-    ],
-    "steps": [
-      "チョコを刻んで生クリームと一緒に溶かす。",
-      "フルーツやマシュマロをディップして食べる。"
-    ],
-    "cookTime": "約10分",
-    "tips": "温度が下がったら再度温めればOK。",
-    "kidFriendly": true,
-    "tags": [
-      "デザート",
-      "パーティー",
-      "子供喜ぶ"
     ]
   },
   {

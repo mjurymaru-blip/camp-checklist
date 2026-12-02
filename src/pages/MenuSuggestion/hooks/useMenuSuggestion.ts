@@ -3,6 +3,7 @@ import { useGearStore } from '../../../stores/gearStore';
 import { generateMainSuggestions, generateCourseBasedOnDinner, getSeasonFromMonth } from '../../../services/geminiService';
 import { useRateLimiter } from '../../../hooks/useRateLimiter';
 import { validateRecipes } from '../../../schemas/recipeSchema';
+import { matchesSeason, matchesSearchText, selectAiCandidates } from '../../../utils/recipeFilterUtils';
 import type { Recipe, UnifiedConditions, ExecutionMode } from '../../../types';
 import { toMenuRequest } from '../../../types';
 
@@ -125,8 +126,8 @@ export const useMenuSuggestion = (): UseMenuSuggestionReturn => {
         if (allRecipes.length === 0) return;
 
         const filtered = allRecipes.filter(recipe => {
-            // Season filter
-            if (conditions.season && !recipe.season?.includes(conditions.season)) return false;
+            // Season filter ('all' 対応)
+            if (!matchesSeason(recipe, conditions.season)) return false;
             // Difficulty filter
             if (conditions.difficulty && recipe.difficulty !== conditions.difficulty) return false;
             // Cost filter
@@ -140,14 +141,7 @@ export const useMenuSuggestion = (): UseMenuSuggestionReturn => {
             // KidFriendly filter
             if (conditions.kidFriendly && !recipe.kidFriendly) return false;
             // Text search
-            if (conditions.searchText) {
-                const searchLower = conditions.searchText.toLowerCase();
-                const nameMatch = recipe.name.toLowerCase().includes(searchLower);
-                const ingredientMatch = recipe.ingredients.some(i => i.toLowerCase().includes(searchLower));
-                // Also search in tags
-                const tagMatch = recipe.tags?.some(t => t.toLowerCase().includes(searchLower));
-                if (!nameMatch && !ingredientMatch && !tagMatch) return false;
-            }
+            if (!matchesSearchText(recipe, conditions.searchText)) return false;
             return true;
         });
         setRecipes(filtered);
@@ -220,16 +214,8 @@ export const useMenuSuggestion = (): UseMenuSuggestionReturn => {
 
         incrementUsage();
 
-        // Filter candidates based on conditions
-        let candidates = allRecipes.filter(recipe => {
-            if (conditions.season && !recipe.season?.includes(conditions.season)) return false;
-            if (conditions.difficulty && recipe.difficulty !== conditions.difficulty) return false;
-            if (conditions.cost && recipe.cost !== conditions.cost) return false;
-            return true;
-        });
-        if (candidates.length === 0) {
-            candidates = allRecipes;
-        }
+        // Filter and sample candidates based on conditions & owned gear (max 25)
+        const candidates = selectAiCandidates(allRecipes, conditions, cookingGears, heatSources);
 
         setLoading(true);
         setError(null);
@@ -288,7 +274,6 @@ export const useMenuSuggestion = (): UseMenuSuggestionReturn => {
         setSelectedDinner(pendingDinnerRecipe);
 
         try {
-            const candidates = allRecipes;
             const menuRequest = toMenuRequest(conditions);
             const courseRecipes = await generateCourseBasedOnDinner(
                 geminiApiKey,
@@ -296,7 +281,7 @@ export const useMenuSuggestion = (): UseMenuSuggestionReturn => {
                 menuRequest,
                 cookingGears,
                 heatSources,
-                candidates,
+                [],
                 apiModel
             );
 
@@ -315,7 +300,7 @@ export const useMenuSuggestion = (): UseMenuSuggestionReturn => {
             setLoadingRecipeId(null);
             setPendingDinnerRecipe(null);
         }
-    }, [pendingDinnerRecipe, geminiApiKey, checkLimit, incrementUsage, allRecipes, conditions, cookingGears, heatSources, apiModel, addToHistory]);
+    }, [pendingDinnerRecipe, geminiApiKey, checkLimit, incrementUsage, conditions, cookingGears, heatSources, apiModel, addToHistory]);
 
     const handleDinnerOnly = useCallback(() => {
         if (!pendingDinnerRecipe) return;

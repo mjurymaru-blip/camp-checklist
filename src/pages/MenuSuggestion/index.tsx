@@ -13,6 +13,8 @@ import { DetailFilters } from './components/DetailFilters';
 import { getSeasonFromMonth } from '../../services/geminiService';
 import type { FavoriteRecipe } from '../../stores/gearStore';
 
+const INITIAL_VISIBLE_COUNT = 20;
+
 export const MenuSuggestion = () => {
     const { geminiApiKey, favoriteRecipes, recipeHistory, removeFavorite, clearHistory } = useGearStore();
     const { checklists, addItem, saveRecipes } = useChecklistStore();
@@ -56,6 +58,9 @@ export const MenuSuggestion = () => {
     // Detail filters expand state
     const [detailFiltersExpanded, setDetailFiltersExpanded] = useState(false);
 
+    // Visible recipe count for manual search pagination
+    const [visibleCount, setVisibleCount] = useState(INITIAL_VISIBLE_COUNT);
+
     const toggleExpand = (id: string) => {
         setExpandedRecipeIds(prev => {
             const newSet = new Set(prev);
@@ -81,6 +86,12 @@ export const MenuSuggestion = () => {
             mealType: 'dinner',
         });
         setDetailFiltersExpanded(false);
+        setVisibleCount(INITIAL_VISIBLE_COUNT);
+    };
+
+    const handleBack = () => {
+        setVisibleCount(INITIAL_VISIBLE_COUNT);
+        handleBackToInput();
     };
 
     // Handler for apply preset
@@ -154,7 +165,7 @@ export const MenuSuggestion = () => {
                 }}>
                     <div style={{ display: 'flex', gap: '8px' }}>
                         <button
-                            onClick={() => { setMode('ai'); handleExecute('ai'); }}
+                            onClick={() => { setMode('ai'); setVisibleCount(INITIAL_VISIBLE_COUNT); handleExecute('ai'); }}
                             disabled={loading || !geminiApiKey}
                             className={`btn ${mode === 'ai' ? 'btn-primary' : 'btn-secondary'}`}
                             style={{ flex: 1, padding: '14px 8px', fontSize: '0.9rem', fontWeight: 600, opacity: geminiApiKey ? 1 : 0.5 }}
@@ -163,7 +174,7 @@ export const MenuSuggestion = () => {
                             {loading && mode === 'ai' ? '考え中...' : '✨ AIのおすすめ'}
                         </button>
                         <button
-                            onClick={() => { setMode('manual'); handleExecute('manual'); }}
+                            onClick={() => { setMode('manual'); setVisibleCount(INITIAL_VISIBLE_COUNT); handleExecute('manual'); }}
                             disabled={loading}
                             className={`btn ${mode === 'manual' ? 'btn-primary' : 'btn-secondary'}`}
                             style={{ flex: 1, padding: '14px 8px', fontSize: '0.9rem', fontWeight: 600 }}
@@ -343,7 +354,7 @@ export const MenuSuggestion = () => {
                                 検索条件を変更して再度お試しください
                             </p>
                             <button
-                                onClick={handleBackToInput}
+                                onClick={handleBack}
                                 className="btn btn-primary"
                                 style={{ fontSize: '0.875rem' }}
                             >
@@ -360,13 +371,21 @@ export const MenuSuggestion = () => {
                     <div style={{ marginTop: '24px' }}>
                         {suggestionStep === 'result' ? (
                             <div style={{ marginBottom: '16px' }}>
-                                <button onClick={handleBackToInput} className="btn btn-secondary" style={{ fontSize: '0.8rem' }}>
-                                    ← 初めからやり直す
+                                <button onClick={handleBack} className="btn btn-secondary" style={{ fontSize: '0.8rem' }}>
+                                    {mode === 'manual' ? '← 検索条件を変更する' : '← 初めからやり直す'}
                                 </button>
-                                <h3 style={{ marginTop: '16px', fontSize: '1.2rem' }}>
-                                    🎉 {conditions.mealType === 'dinner' ? 'ご提案のキャンプフルコース' : '決定したレシピ'}
-                                </h3>
-                                {selectedDinner && <p style={{ fontSize: '0.9rem', color: '#666' }}>メイン：{selectedDinner.name}</p>}
+                                {mode === 'manual' ? (
+                                    <h3 style={{ marginTop: '16px', fontSize: '1.1rem' }}>
+                                        🔍 検索結果（{recipes.length}件）
+                                    </h3>
+                                ) : (
+                                    <>
+                                        <h3 style={{ marginTop: '16px', fontSize: '1.2rem' }}>
+                                            🎉 {conditions.mealType === 'dinner' ? 'ご提案のキャンプフルコース' : '決定したレシピ'}
+                                        </h3>
+                                        {selectedDinner && <p style={{ fontSize: '0.9rem', color: '#666' }}>メイン：{selectedDinner.name}</p>}
+                                    </>
+                                )}
 
                                 {/* Add to checklist button */}
                                 <button
@@ -392,7 +411,7 @@ export const MenuSuggestion = () => {
 
                         {/* Recipe list */}
                         <div style={{ display: 'flex', flexDirection: 'column', gap: '16px' }}>
-                            {recipes.map((recipe) => (
+                            {(mode === 'manual' ? recipes.slice(0, visibleCount) : recipes).map((recipe) => (
                                 <RecipeCard
                                     key={recipe.id}
                                     recipe={recipe}
@@ -405,6 +424,18 @@ export const MenuSuggestion = () => {
                                 />
                             ))}
                         </div>
+
+                        {mode === 'manual' && recipes.length > visibleCount && (
+                            <div style={{ textAlign: 'center', marginTop: '20px' }}>
+                                <button
+                                    onClick={() => setVisibleCount(prev => prev + INITIAL_VISIBLE_COUNT)}
+                                    className="btn btn-secondary"
+                                    style={{ width: '100%', padding: '12px', fontSize: '0.9rem' }}
+                                >
+                                    もっと見る（残り {recipes.length - visibleCount} 件）
+                                </button>
+                            </div>
+                        )}
                     </div>
                 )
             }

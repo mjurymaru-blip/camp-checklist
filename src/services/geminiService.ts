@@ -89,9 +89,14 @@ export async function fetchAvailableModels(apiKey: string): Promise<string[]> {
 
 // ------ Private Helpers ------
 
-function formatContext(ownedGears: CookingGear[], ownedHeatSources: HeatSource[], availableRecipes: Recipe[]) {
+function formatGearAndHeat(ownedGears: CookingGear[], ownedHeatSources: HeatSource[]) {
   const gearNames = ownedGears.filter(g => g.owned).map(g => `${g.name} (ID: ${g.id})`).join(', ');
   const heatNames = ownedHeatSources.filter(h => h.owned).map(h => `${h.name} (ID: ${h.id})`).join(', ');
+  return { gearNames, heatNames };
+}
+
+function formatContext(ownedGears: CookingGear[], ownedHeatSources: HeatSource[], availableRecipes: Recipe[]) {
+  const { gearNames, heatNames } = formatGearAndHeat(ownedGears, ownedHeatSources);
 
   const recipeContext = availableRecipes.length > 0
     ? availableRecipes.map(r => `
@@ -277,10 +282,11 @@ export async function generateCourseBasedOnDinner(
   request: MenuRequest,
   ownedGears: CookingGear[],
   ownedHeatSources: HeatSource[],
-  availableRecipes: Recipe[] = [],
+  _availableRecipes: Recipe[] = [],
   model: string = 'gemini-2.5-flash'
 ): Promise<Recipe[]> {
-  const { gearNames, heatNames } = formatContext(ownedGears, ownedHeatSources, availableRecipes);
+  void _availableRecipes;
+  const { gearNames, heatNames } = formatGearAndHeat(ownedGears, ownedHeatSources);
 
   const prompt = buildCoursePrompt(dinnerRecipe, request, gearNames, heatNames);
   return callGeminiApi(apiKey, prompt, model);

@@ -86,6 +86,32 @@ describe('RecipeSchema', () => {
             expect(result[0].servings).toBe(2);
             expect(result[0].difficulty).toBe('easy');
         });
+
+        it('should exclude duplicate recipe IDs and log warnings', () => {
+            const consoleSpy = vi.spyOn(console, 'warn').mockImplementation(() => { });
+
+            const first = {
+                id: 'dup-id',
+                name: 'First Recipe',
+                meal: 'dinner',
+                description: 'First',
+                ingredients: ['a'],
+                requiredGear: ['b'],
+                usedGearIds: ['c'],
+                usedHeatSourceIds: ['d'],
+                steps: ['e'],
+                cookTime: '10m',
+                tips: 'f',
+            };
+            const second = { ...first, name: 'Second Recipe' };
+
+            const result = validateRecipes([first, second]);
+            expect(result).toHaveLength(1);
+            expect(result[0].name).toBe('First Recipe');
+            expect(consoleSpy).toHaveBeenCalled();
+
+            consoleSpy.mockRestore();
+        });
     });
 
     describe('validateSingleRecipe', () => {
