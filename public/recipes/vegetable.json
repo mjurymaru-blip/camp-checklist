@@ -907,5 +907,1401 @@
     ],
     "cookTime": "5分",
     "tips": "コーンを入れても美味しい。"
+  },
+  {
+    "id": "aw-oven-camembert-veg",
+    "name": "丸ごとカマンベールと秋野菜のオーブン焼き",
+    "meal": "dinner",
+    "servings": 3,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約380kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "薪ストーブのオーブンで焼くだけで、おしゃれなチーズフォンデュ風の一品に！",
+    "ingredients": [
+      "カマンベールチーズ (1個)",
+      "かぼちゃ・さつまいも・パプリカ・ブロッコリー (各適量)",
+      "ミニトマト (6個)",
+      "オリーブオイル (大さじ2)",
+      "塩コショウ (適量)"
+    ],
+    "requiredGear": [
+      "薪ストーブのオーブン",
+      "スキレット"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove"
+    ],
+    "steps": [
+      "スキレットの中央に十字の切れ目を入れたカマンベールを置く。",
+      "周りに一口大の野菜を並べ、オリーブオイルと塩コショウを振る。",
+      "薪ストーブのオーブンで15〜20分、野菜が柔らかくチーズが溶けるまで焼く。"
+    ],
+    "cookTime": "約25分",
+    "tips": "さつまいもやかぼちゃは薄めに切るか下茹ですると早く火が通ります。",
+    "kidFriendly": true,
+    "tags": [
+      "オーブン",
+      "薪ストーブ",
+      "チーズ",
+      "野菜"
+    ]
+  },
+  {
+    "id": "aw-oven-hasselback-potato",
+    "name": "切り込みサクサク・ハッセルバックポテト",
+    "meal": "snack",
+    "servings": 2,
+    "difficulty": "normal",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約320kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "じゃがいもに細かく切れ目を入れてバターとベーコン・チーズを挟んでオーブン焼き！",
+    "ingredients": [
+      "じゃがいも (2個)",
+      "ベーコン (40g)",
+      "バター (20g)",
+      "ピザ用チーズ (40g)",
+      "塩・ガーリックパウダー (適量)"
+    ],
+    "requiredGear": [
+      "薪ストーブのオーブン",
+      "スキレット（または耐熱皿）"
+    ],
+    "usedGearIds": [
+      "skillet",
+      "iron-plate"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove"
+    ],
+    "steps": [
+      "じゃがいもの下に割り箸を2本置き、底を切らないよう3mm幅で切れ目を入れる。",
+      "切れ目にバターとベーコンを挟み、塩とガーリックを振る。",
+      "薪ストーブのオーブンで35〜40分焼き、最後にチーズを乗せて溶かす。"
+    ],
+    "cookTime": "約50分",
+    "tips": "焼き時間がかかるので薪ストーブに火をつけたら早めに入れておくのがおすすめです。",
+    "kidFriendly": true,
+    "tags": [
+      "オーブン",
+      "薪ストーブ",
+      "じゃがいも",
+      "おつまみ"
+    ]
+  },
+  {
+    "id": "aw-oven-onion-marugoto",
+    "name": "丸ごと新/秋玉ねぎのバター醤油オーブン焼き",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約180kcal",
+    "activeTime": "5分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "皮付きのまま（またはホイルに包んで）オーブンでじっくり焼くだけ！甘みが凝縮。",
+    "ingredients": [
+      "玉ねぎ (2個)",
+      "バター (20g)",
+      "醤油 (大さじ1)",
+      "黒胡椒・かつお節 (適量)"
+    ],
+    "requiredGear": [
+      "薪ストーブのオーブン",
+      "アルミホイル"
+    ],
+    "usedGearIds": [
+      "iron-plate"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove",
+      "bonfire"
+    ],
+    "steps": [
+      "玉ねぎの上下を切り、十字に切れ目を入れてバターを乗せ、アルミホイルで包む。",
+      "薪ストーブのオーブン（または熾火）で30〜40分じっくり焼く。",
+      "醤油とかつお節をかけていただく。"
+    ],
+    "cookTime": "約45分",
+    "tips": "竹串がスッと刺されば完成のサインです。",
+    "kidFriendly": true,
+    "tags": [
+      "オーブン",
+      "薪ストーブ",
+      "ホイル焼き",
+      "野菜"
+    ]
+  },
+  {
+    "id": "aw-oven-yakiimo-sweet",
+    "name": "薪ストーブのオーブンでねっとり極上焼き芋",
+    "meal": "snack",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約240kcal",
+    "activeTime": "5分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "低温〜中温でじっくり焼くことでさつまいものデンプンが糖に変わり、蜜たっぷりに！",
+    "ingredients": [
+      "さつまいも（紅はるか・シルクスイート等） (2本)",
+      "バター・塩（お好みで） (適量)"
+    ],
+    "requiredGear": [
+      "薪ストーブのオーブン",
+      "アルミホイル"
+    ],
+    "usedGearIds": [
+      "iron-plate"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove",
+      "bonfire"
+    ],
+    "steps": [
+      "洗ったさつまいもを濡らしたキッチンペーパーで包み、さらにアルミホイルでぴっちり包む。",
+      "薪ストーブのオーブンで40〜60分じっくり焼く。"
+    ],
+    "cookTime": "約1時間",
+    "tips": "バニラアイスやバターを乗せると悪魔的なスイーツになります。",
+    "kidFriendly": true,
+    "tags": [
+      "オーブン",
+      "薪ストーブ",
+      "秋",
+      "冬",
+      "スイーツ"
+    ]
+  },
+  {
+    "id": "aw-oven-cauliflower-cheese",
+    "name": "カリフラワーとブロッコリーの濃厚チーズ焼き",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "winter"
+    ],
+    "calories": "約260kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "冬が旬のカリフラワーがホワイトソースとチーズで立派なご馳走副菜に！",
+    "ingredients": [
+      "カリフラワー・ブロッコリー (各1/2株)",
+      "ホワイトソース缶 (1/2缶)",
+      "ピザ用チーズ (60g)",
+      "パン粉 (少々)",
+      "黒胡椒 (適量)"
+    ],
+    "requiredGear": [
+      "薪ストーブのオーブン",
+      "スキレット"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove"
+    ],
+    "steps": [
+      "小房に分けたカリフラワーとブロッコリーをさっと下茹でする。",
+      "スキレットに並べ、ホワイトソースとチーズ・パン粉をかける。",
+      "薪ストーブのオーブンで15分焼き色がつくまで焼く。"
+    ],
+    "cookTime": "約25分",
+    "tips": "肉料理の付け合わせにもぴったりです。",
+    "kidFriendly": true,
+    "tags": [
+      "オーブン",
+      "薪ストーブ",
+      "冬",
+      "野菜"
+    ]
+  },
+  {
+    "id": "aw-oven-quiche-spinach",
+    "name": "冷凍パイシートなし！ほうれん草とベーコンのキッシュ風",
+    "meal": "breakfast",
+    "servings": 3,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約310kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "パイ生地不要！スキレットで卵液を流してオーブンで焼くだけの簡単キッシュ。",
+    "ingredients": [
+      "ほうれん草 (1/2束)",
+      "ベーコン (60g)",
+      "しめじ (1/2パック)",
+      "卵 (3個)",
+      "牛乳（または生クリーム） (100ml)",
+      "ピザ用チーズ (50g)",
+      "塩コショウ (適量)"
+    ],
+    "requiredGear": [
+      "薪ストーブのオーブン",
+      "スキレット"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove"
+    ],
+    "steps": [
+      "スキレットでベーコン・ほうれん草・しめじを炒める。",
+      "混ぜた卵・牛乳・チーズ・塩コショウを流し入れる。",
+      "薪ストーブのオーブンで15〜20分、中までふっくらするまで焼く。"
+    ],
+    "cookTime": "約30分",
+    "tips": "朝食のパンと一緒に食べるとカフェ気分が味わえます。",
+    "kidFriendly": true,
+    "tags": [
+      "オーブン",
+      "薪ストーブ",
+      "朝食"
+    ]
+  },
+  {
+    "id": "aw-oven-pumpkin-gratin",
+    "name": "丸ごとかぼちゃのチーズグラタン",
+    "meal": "dinner",
+    "servings": 3,
+    "difficulty": "normal",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約420kcal",
+    "activeTime": "20分",
+    "cleanupLevel": 2,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "坊ちゃんかぼちゃを器にした見た目も楽しい秋冬パーティーメニュー！",
+    "ingredients": [
+      "坊ちゃんかぼちゃ（小ぶりなもの） (1個)",
+      "ベーコン (50g)",
+      "玉ねぎ (1/2個)",
+      "ホワイトソース缶 (1/2缶)",
+      "ピザ用チーズ (50g)"
+    ],
+    "requiredGear": [
+      "薪ストーブのオーブン",
+      "ダッチオーブン"
+    ],
+    "usedGearIds": [
+      "skillet",
+      "dutch-oven"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove"
+    ],
+    "steps": [
+      "かぼちゃは丸ごとラップで包むかお湯で10分蒸し、上部を切って種をくり抜く。",
+      "炒めたベーコン・玉ねぎ・ホワイトソースを詰め、チーズを乗せる。",
+      "薪ストーブのオーブンで15〜20分焼く。"
+    ],
+    "cookTime": "約40分",
+    "tips": "ハロウィンキャンプにも大人気の映えレシピです。",
+    "kidFriendly": true,
+    "tags": [
+      "オーブン",
+      "薪ストーブ",
+      "秋",
+      "パーティー"
+    ]
+  },
+  {
+    "id": "aw-oven-garlic-mushroom-cheese",
+    "name": "ジャンボマッシュルームの肉味噌＆チーズ詰めオーブン焼き",
+    "meal": "snack",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約220kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "肉厚なしいたけやマッシュルームの傘にチーズを乗せて焼く極上おつまみ。",
+    "ingredients": [
+      "大きめのしいたけ（またはジャンボマッシュルーム） (6個)",
+      "マヨネーズ (適量)",
+      "ピザ用チーズ (50g)",
+      "醤油・七味（またはパン粉） (適量)"
+    ],
+    "requiredGear": [
+      "薪ストーブのオーブン",
+      "スキレット"
+    ],
+    "usedGearIds": [
+      "skillet",
+      "iron-plate"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove",
+      "bonfire"
+    ],
+    "steps": [
+      "軸を取った傘の内側にマヨネーズとチーズを乗せる。",
+      "薪ストーブのオーブンや網の上で10分焼き、仕上げに醤油を数滴垂らす。"
+    ],
+    "cookTime": "約15分",
+    "tips": "傘に溜まったきのこ汁をこぼさないよう注意して食べてください。",
+    "kidFriendly": false,
+    "tags": [
+      "オーブン",
+      "秋",
+      "おつまみ"
+    ]
+  },
+  {
+    "id": "aw-daikon-steak-butter",
+    "name": "ジュワッと出汁染み・大根ステーキ（焦がしバター醤油）",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約180kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "おでんの余り大根や下茹でした大根を焼くだけ！安くて最高に美味しい冬の一品。",
+    "ingredients": [
+      "大根（輪切り2cm厚） (4枚)",
+      "和風だしの素 (小さじ1)",
+      "バター (15g)",
+      "醤油 (大さじ1.5)",
+      "小ねぎ・七味 (適量)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "隠し包丁を入れた大根をだしの素入りの湯で柔らかくなるまで下茹でする。",
+      "スキレットにバターを溶かし、大根の両面にこんがり焼き目をつけ醤油を絡める。"
+    ],
+    "cookTime": "約25分",
+    "tips": "とろろ昆布を少し乗せると料亭風になります。",
+    "kidFriendly": true,
+    "tags": [
+      "野菜",
+      "冬",
+      "おつまみ",
+      "コスパ"
+    ]
+  },
+  {
+    "id": "aw-nagaimo-steak-nori",
+    "name": "ホクシャキ！長芋の磯辺バター醤油ステーキ",
+    "meal": "snack",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約190kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "外はカリッと中はホクシャキ食感。ビールが止まらない簡単野菜おつまみ。",
+    "ingredients": [
+      "長芋 (200g)",
+      "バター (15g)",
+      "醤油 (大さじ1)",
+      "焼き海苔（または青のり） (適量)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "皮をむいて1.5cm厚の輪切りにした長芋をバターで両面こんがり焼く。",
+      "醤油を回し入れて絡め、海苔を巻いて食べる。"
+    ],
+    "cookTime": "約12分",
+    "tips": "わさびを少しつけても美味しいです。",
+    "kidFriendly": true,
+    "tags": [
+      "野菜",
+      "おつまみ",
+      "時短"
+    ]
+  },
+  {
+    "id": "aw-kinoko-butter-foil",
+    "name": "たっぷりきのこのホイル焼き（ポン酢バター）",
+    "meal": "snack",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn"
+    ],
+    "calories": "約120kcal",
+    "activeTime": "5分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "秋きのこをホイルに包んで焼くだけ。ポン酢とバターが絶品。",
+    "ingredients": [
+      "しめじ・えのき・しいたけ・舞茸 (各適量)",
+      "バター (15g)",
+      "ポン酢 (大さじ2)",
+      "小ねぎ (適量)"
+    ],
+    "requiredGear": [
+      "アルミホイル",
+      "焚き火台（またはオーブン）"
+    ],
+    "usedGearIds": [
+      "iron-plate"
+    ],
+    "usedHeatSourceIds": [
+      "bonfire",
+      "wood-stove"
+    ],
+    "steps": [
+      "ほぐしたきのことバターをホイルに包む。",
+      "網の上やオーブンで10分蒸し焼きにし、ポン酢をかけていただく。"
+    ],
+    "cookTime": "約15分",
+    "tips": "七味やゆず胡椒を添えても最高です。",
+    "kidFriendly": true,
+    "tags": [
+      "ホイル焼き",
+      "秋",
+      "ヘルシー",
+      "洗い物楽"
+    ]
+  },
+  {
+    "id": "aw-renkon-chips-cheese",
+    "name": "レンコンのパリパリチーズ焼き",
+    "meal": "snack",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約210kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "シャキシャキレンコンにカリカリのチーズ羽根がついた絶品スナックおつまみ。",
+    "ingredients": [
+      "レンコン (150g)",
+      "ピザ用チーズ (60g)",
+      "オリーブオイル (小さじ2)",
+      "黒胡椒・青のり (適量)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン",
+      "マルチグリドル"
+    ],
+    "usedGearIds": [
+      "skillet",
+      "griddle"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "薄切りにしたレンコンをオイルでさっと焼く。",
+      "チーズを散らし、チーズがカリッと焼けるまで動かさずに待つ。"
+    ],
+    "cookTime": "約12分",
+    "tips": "おつまみにも子どものおやつにも大人気です。",
+    "kidFriendly": true,
+    "tags": [
+      "野菜",
+      "おつまみ",
+      "秋",
+      "子供喜ぶ"
+    ]
+  },
+  {
+    "id": "aw-hakusai-steak-anchovy",
+    "name": "白菜の豪快焼き（アンチョビガーリック風）",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "winter"
+    ],
+    "calories": "約160kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "くし切りにした白菜をそのまま焼くだけ！甘みが引き立つ冬の贅沢野菜メニュー。",
+    "ingredients": [
+      "白菜（くし切り） (1/4個)",
+      "ニンニク (1片)",
+      "ベーコン (40g)",
+      "オリーブオイル (大さじ2)",
+      "粉チーズ・黒胡椒 (適量)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン",
+      "マルチグリドル"
+    ],
+    "usedGearIds": [
+      "skillet",
+      "griddle"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner",
+      "wood-stove"
+    ],
+    "steps": [
+      "白菜の切り口を下にしてオイルで焼き目をつけ、裏返して蓋をし5分蒸し焼きにする。",
+      "炒めたベーコン・ニンニクと粉チーズをかける。"
+    ],
+    "cookTime": "約15分",
+    "tips": "芯の甘さと焦げ目の香ばしさが絶品です。",
+    "kidFriendly": true,
+    "tags": [
+      "野菜",
+      "冬",
+      "ヘルシー"
+    ]
+  },
+  {
+    "id": "aw-broccoli-peperoncino",
+    "name": "丸ごとブロッコリーのペペロンチーノ蒸し",
+    "meal": "snack",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約150kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "フライパンで蒸し焼きにすることで旨味と栄養を逃さない絶品おつまみ。",
+    "ingredients": [
+      "ブロッコリー (1株)",
+      "ニンニク (2片)",
+      "鷹の爪 (1本)",
+      "オリーブオイル (大さじ2)",
+      "塩 (小さじ1/2)",
+      "水 (50ml)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "オイルでニンニク・鷹の爪を熱し、小房に分けたブロッコリーを炒める。",
+      "水と塩を加えて蓋をし、3分蒸し焼きにする。"
+    ],
+    "cookTime": "約12分",
+    "tips": "アンチョビや粉チーズを足すとさらにワインに合います。",
+    "kidFriendly": true,
+    "tags": [
+      "野菜",
+      "おつまみ",
+      "時短"
+    ]
+  },
+  {
+    "id": "aw-sweet-potato-butter-honey",
+    "name": "さつまいものハニーバター焼き（大学芋風）",
+    "meal": "snack",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約280kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "揚げずにフライパンで焼くだけ！カリッとホクホクでおやつにも箸休めにも。",
+    "ingredients": [
+      "さつまいも (1本)",
+      "バター (20g)",
+      "はちみつ（または砂糖） (大さじ2)",
+      "醤油 (小さじ1/2)",
+      "黒ごま (適量)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "乱切りさつまいもを水にくぐらせ、蓋をして少量の油（またはバター）で柔らかくなるまで蒸し焼きにする。",
+      "バター・はちみつ・醤油を絡め、黒ごまを振る。"
+    ],
+    "cookTime": "約18分",
+    "tips": "子どもが一瞬で食べ尽くす人気メニューです。",
+    "kidFriendly": true,
+    "tags": [
+      "秋",
+      "おやつ",
+      "さつまいも",
+      "子供喜ぶ"
+    ]
+  },
+  {
+    "id": "aw-gobou-karaage",
+    "name": "おつまみに最高！ごぼうの甘辛カリカリ揚げ焼き",
+    "meal": "snack",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約220kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "ポリポリ止まらない！秋のごぼうを使ったやみつき系居酒屋おつまみ。",
+    "ingredients": [
+      "ごぼう (1本)",
+      "片栗粉 (大さじ3)",
+      "醤油・みりん・砂糖 (各大さじ1)",
+      "白ごま (適量)",
+      "サラダ油 (大さじ3)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "斜め薄切りにしたごぼうに片栗粉をまぶし、多めの油でカリッと揚げ焼きにする。",
+      "油を拭き取り、醤油・みりん・砂糖を絡めてごまを振る。"
+    ],
+    "cookTime": "約15分",
+    "tips": "七味を振るとさらにビールが進みます。",
+    "kidFriendly": true,
+    "tags": [
+      "野菜",
+      "秋",
+      "おつまみ"
+    ]
+  },
+  {
+    "id": "aw-kabocha-soy-butter",
+    "name": "ほっくりかぼちゃのバター醤油ソテー",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約210kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "電子レンジなしでも薄切りならすぐ火が通る！お弁当や肉料理の付け合わせに。",
+    "ingredients": [
+      "かぼちゃ（スライス） (200g)",
+      "バター (15g)",
+      "醤油 (大さじ1)",
+      "みりん (小さじ2)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "5mm幅に切ったかぼちゃをバターで両面焼く（蓋をして蒸し焼きにすると早い）。",
+      "醤油とみりんを絡めて完成。"
+    ],
+    "cookTime": "約12分",
+    "tips": "仕上げに黒胡椒を振るとおかず感が増します。",
+    "kidFriendly": true,
+    "tags": [
+      "野菜",
+      "秋",
+      "簡単"
+    ]
+  },
+  {
+    "id": "aw-negi-bacon-ajillo",
+    "name": "太ねぎとベーコンの和風アヒージョ",
+    "meal": "snack",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約290kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "冬の甘〜い長ねぎが主役！トロトロになったねぎがたまらない。",
+    "ingredients": [
+      "長ねぎ (2本)",
+      "厚切りベーコン (80g)",
+      "ニンニク (2片)",
+      "オリーブオイル (80ml)",
+      "醤油 (小さじ1)",
+      "塩 (少々)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner",
+      "wood-stove"
+    ],
+    "steps": [
+      "ぶつ切りの長ねぎ、ベーコン、スライスニンニクをオイルに入れて弱火で10分煮る。",
+      "仕上げに塩と醤油を少し垂らす。"
+    ],
+    "cookTime": "約15分",
+    "tips": "ねぎの甘みとオイルが絡んで絶品です。",
+    "kidFriendly": false,
+    "tags": [
+      "おつまみ",
+      "冬",
+      "アヒージョ"
+    ]
+  },
+  {
+    "id": "aw-avocado-cheese-bake",
+    "name": "アボカドの明太マヨチーズオーブン焼き",
+    "meal": "snack",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "calories": "約320kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "種を取ったくぼみに明太マヨとチーズを乗せて焼くだけのおしゃれおつまみ。",
+    "ingredients": [
+      "アボカド (1個)",
+      "明太子（またはチューブ） (大さじ1.5)",
+      "マヨネーズ (大さじ1.5)",
+      "ピザ用チーズ (40g)",
+      "醤油 (少々)"
+    ],
+    "requiredGear": [
+      "薪ストーブのオーブン",
+      "スキレット（またはホイル）"
+    ],
+    "usedGearIds": [
+      "skillet",
+      "iron-plate"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove",
+      "bonfire"
+    ],
+    "steps": [
+      "アボカドを半分に切って種を取る。",
+      "混ぜた明太マヨとくぼみに詰め、チーズを乗せてオーブン（または網＋蓋）で10分焼く。"
+    ],
+    "cookTime": "約15分",
+    "tips": "焼いたアボカドはホクホクでクリーミーになります。",
+    "kidFriendly": false,
+    "tags": [
+      "オーブン",
+      "おつまみ",
+      "時短"
+    ]
+  },
+  {
+    "id": "aw-tomato-cheese-egg-skillet",
+    "name": "トマトとモッツァレラの巣ごもり卵焼き（シャクシュカ風）",
+    "meal": "breakfast",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "calories": "約290kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "トマトソースに卵を落として焼くだけ！パンをディップして食べるおしゃれ朝食。",
+    "ingredients": [
+      "トマト缶 (1/2缶)",
+      "玉ねぎ (1/4個)",
+      "卵 (2個)",
+      "モッツァレラまたはピザ用チーズ (50g)",
+      "コンソメ (小さじ1)",
+      "オリーブオイル (大さじ1)",
+      "バゲット (適量)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner",
+      "wood-stove"
+    ],
+    "steps": [
+      "オイルで玉ねぎを炒め、トマト缶とコンソメを加えて5分煮る。",
+      "くぼみを2つ作って卵を落とし、チーズを散らして蓋をし半熟になるまで加熱。"
+    ],
+    "cookTime": "約15分",
+    "tips": "クミンやチリパウダーを少し入れると中東風の本格シャクシュカになります。",
+    "kidFriendly": true,
+    "tags": [
+      "朝食",
+      "スキレット",
+      "洋風"
+    ]
+  },
+  {
+    "id": "aw-spinach-corn-bacon-butter",
+    "name": "ほうれん草とコーン・ベーコンのバターソテー",
+    "meal": "breakfast",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約210kcal",
+    "activeTime": "5分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "冬の甘い寒締めほうれん草で作る、朝ごはんの定番副菜。",
+    "ingredients": [
+      "ほうれん草 (1束)",
+      "ベーコン (50g)",
+      "コーン (50g)",
+      "バター (15g)",
+      "塩コショウ・醤油 (少々)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "バターでベーコンを炒め、ざく切りほうれん草とコーンを加えてさっと炒める。",
+      "塩コショウと醤油数滴で整える。"
+    ],
+    "cookTime": "約8分",
+    "tips": "目玉焼きを添えれば完璧な朝プレートに。",
+    "kidFriendly": true,
+    "tags": [
+      "朝食",
+      "時短",
+      "野菜"
+    ]
+  },
+  {
+    "id": "aw-komatsuna-fried-tofu",
+    "name": "小松菜と厚揚げの生姜醤油炒め",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約230kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "厚揚げ入りで食べ応えバッチリ！サッと作れる和食副菜。",
+    "ingredients": [
+      "小松菜 (1束)",
+      "厚揚げ (1枚)",
+      "おろし生姜 (小さじ1)",
+      "醤油・みりん (各大さじ1)",
+      "ごま油 (大さじ1)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "ごま油で一口大の厚揚げを焼き、小松菜の茎と葉を順に加えて炒める。",
+      "生姜・醤油・みりんを絡める。"
+    ],
+    "cookTime": "約10分",
+    "tips": "かつお節を乗せても美味しいです。",
+    "kidFriendly": true,
+    "tags": [
+      "和食",
+      "野菜",
+      "時短"
+    ]
+  },
+  {
+    "id": "aw-maitake-tempura-fry",
+    "name": "舞茸のカリカリガーリックソテー",
+    "meal": "snack",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn"
+    ],
+    "calories": "約140kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "大きめに裂いた舞茸を押し焼きにすると、まるでステーキのような食感に！",
+    "ingredients": [
+      "舞茸 (1〜2パック)",
+      "ニンニク (1片)",
+      "オリーブオイル (大さじ1.5)",
+      "バター (10g)",
+      "塩コショウ・醤油 (少々)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "舞茸は大きめに裂き、オイルとニンニクを熱したスキレットで動かさずに焼き色をつける。",
+      "裏返してバターと醤油を少し絡める。"
+    ],
+    "cookTime": "約10分",
+    "tips": "あまり触らずにしっかり焼き目をつけるのがコツです。",
+    "kidFriendly": true,
+    "tags": [
+      "野菜",
+      "秋",
+      "おつまみ"
+    ]
+  },
+  {
+    "id": "aw-turnip-bacon-stew",
+    "name": "かぶとベーコンの優しいコンソメ煮",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約160kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "冬のかぶはトロトロ！葉っぱまで丸ごと美味しく食べられるほっこり副菜。",
+    "ingredients": [
+      "かぶ（葉付き） (3個)",
+      "ベーコン (50g)",
+      "コンソメ (小さじ1.5)",
+      "バター (10g)",
+      "水 (250ml)"
+    ],
+    "requiredGear": [
+      "深型クッカー（ポット）"
+    ],
+    "usedGearIds": [
+      "titanium-pot"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner",
+      "wood-stove"
+    ],
+    "steps": [
+      "くし切りのカブとベーコンをバターで軽く炒め、水とコンソメを加えて10分煮る。",
+      "刻んだカブの葉を加えてさっと火を通す。"
+    ],
+    "cookTime": "約18分",
+    "tips": "かぶは煮崩れやすいので優しく扱ってください。",
+    "kidFriendly": true,
+    "tags": [
+      "野菜",
+      "冬",
+      "煮込み"
+    ]
+  },
+  {
+    "id": "aw-eggplant-miso-griddle",
+    "name": "秋ナスとピーマンの甘辛味噌炒め（なす味噌）",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn"
+    ],
+    "calories": "約250kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "トロトロの秋ナスに甘辛い味噌ダレが絡む、白米が無限に進むおかず。",
+    "ingredients": [
+      "ナス (3本)",
+      "ピーマン (2個)",
+      "豚こま肉（お好みで） (80g)",
+      "味噌・みりん・砂糖 (各大さじ1.5)",
+      "醤油 (小さじ1)",
+      "サラダ油 (大さじ2)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン",
+      "マルチグリドル"
+    ],
+    "usedGearIds": [
+      "skillet",
+      "griddle"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "乱切りナスに油を絡めてから焼く。",
+      "ピーマン（と豚肉）を加えて炒め、混ぜた味噌ダレを絡める。"
+    ],
+    "cookTime": "約15分",
+    "tips": "最初にナスに油を吸わせすぎないよう手早く焼くのがコツ。",
+    "kidFriendly": true,
+    "tags": [
+      "野菜",
+      "秋",
+      "和食"
+    ]
+  },
+  {
+    "id": "aw-carrot-rapee-hot",
+    "name": "焼き人参のハニーマスタードマリネ（ホットサラダ）",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約150kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "じっくり焼いて甘みを出した人参を温かいまま粒マスタードで和えるお洒落副菜。",
+    "ingredients": [
+      "人参 (1本)",
+      "オリーブオイル (大さじ1.5)",
+      "粒マスタード (大さじ1)",
+      "はちみつ (小さじ1)",
+      "酢（またはレモン汁） (小さじ2)",
+      "塩 (少々)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "拍子切りにした人参をオイルでじっくり焼き色がつくまで炒める。",
+      "火を止めて粒マスタード・はちみつ・酢・塩を絡める。"
+    ],
+    "cookTime": "約15分",
+    "tips": "くるみやレーズンを散らすとさらに本格的になります。",
+    "kidFriendly": true,
+    "tags": [
+      "野菜",
+      "洋風",
+      "冬"
+    ]
+  },
+  {
+    "id": "aw-cabbage-anchovy-pot",
+    "name": "キャベツとソーセージの蒸し焼き（シュークルート風）",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約310kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "少量の白ワインと水で蒸し焼きにするだけのシンプルで美味しい冬おかず。",
+    "ingredients": [
+      "キャベツ (1/4個)",
+      "ソーセージ (4本)",
+      "白ワイン（または酒） (50ml)",
+      "水 (50ml)",
+      "粒マスタード・塩コショウ (適量)"
+    ],
+    "requiredGear": [
+      "ダッチオーブン",
+      "浅型クッカー（鍋）"
+    ],
+    "usedGearIds": [
+      "dutch-oven",
+      "bottom-wide-cooker"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove",
+      "single-burner"
+    ],
+    "steps": [
+      "ざく切りキャベツとソーセージを鍋に入れ、白ワインと水を回しかける。",
+      "蓋をして弱火で12分蒸し焼きにし、マスタードを添える。"
+    ],
+    "cookTime": "約15分",
+    "tips": "キャベツの甘みが驚くほど引き出されます。",
+    "kidFriendly": true,
+    "tags": [
+      "野菜",
+      "冬",
+      "蒸し料理"
+    ]
+  },
+  {
+    "id": "aw-potato-galette-cheese",
+    "name": "外カリ中モチ！じゃがいものチーズガレット",
+    "meal": "snack",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約280kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "千切りじゃがいもを水にさらさず焼くだけ！でんぷんでモチモチに固まります。",
+    "ingredients": [
+      "じゃがいも (2個)",
+      "ピザ用チーズ (50g)",
+      "塩コショウ (適量)",
+      "オリーブオイル（またはバター） (大さじ1.5)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "千切りにしたじゃがいも（水にはさらさない）に塩コショウとチーズを混ぜる。",
+      "スキレットに丸く広げて押さえながら両面をカリッと焼く。"
+    ],
+    "cookTime": "約15分",
+    "tips": "ケチャップやマヨネーズをつけても美味しいです。",
+    "kidFriendly": true,
+    "tags": [
+      "じゃがいも",
+      "おつまみ",
+      "子供喜ぶ"
+    ]
+  },
+  {
+    "id": "aw-moyashi-tonpei-griddle",
+    "name": "マルチグリドルで簡単！もやしと豚のとん平焼き",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "calories": "約390kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "コスパ最強の居酒屋定番メニュー。ソースとマヨネーズでビールが進む！",
+    "ingredients": [
+      "もやし (1袋)",
+      "豚バラ肉 (100g)",
+      "卵 (2個)",
+      "お好み焼きソース・マヨネーズ・青のり (適量)"
+    ],
+    "requiredGear": [
+      "マルチグリドル",
+      "スキレット/鉄フライパン"
+    ],
+    "usedGearIds": [
+      "griddle",
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "豚肉ともやしを炒めて塩コショウし、一度寄せる。",
+      "溶き卵を薄く広げて炒めた具材を乗せ、半分に折りたたんでソース・マヨをかける。"
+    ],
+    "cookTime": "約12分",
+    "tips": "チーズを中に挟むとさらに濃厚になります。",
+    "kidFriendly": true,
+    "tags": [
+      "おつまみ",
+      "コスパ",
+      "マルチグリドル"
+    ]
+  },
+  {
+    "id": "aw-garlic-sprout-pork",
+    "name": "ニンニクの芽と豚肉のスタミナオイスター炒め",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約360kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "シャキシャキ食感が楽しい。ご飯にもお酒にも合うスピードおかず。",
+    "ingredients": [
+      "ニンニクの芽 (1束)",
+      "豚こま肉 (150g)",
+      "オイスターソース (大さじ1.5)",
+      "醤油 (小さじ1)",
+      "ごま油 (大さじ1)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "ごま油で豚肉と4cm幅に切ったニンニクの芽を炒める。",
+      "オイスターソースと醤油を絡める。"
+    ],
+    "cookTime": "約10分",
+    "tips": "パプリカを少し足すと彩りが良くなります。",
+    "kidFriendly": true,
+    "tags": [
+      "野菜",
+      "時短",
+      "中華"
+    ]
   }
 ]

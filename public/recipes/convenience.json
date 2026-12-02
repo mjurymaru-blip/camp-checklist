@@ -1624,5 +1624,913 @@
       "子供喜ぶ",
       "懐かしい"
     ]
+  },
+  {
+    "id": "aw-conv-oden-udon",
+    "name": "コンビニおでん＋冷凍うどんで即席おでんうどん",
+    "meal": "dinner",
+    "servings": 1,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約480kcal",
+    "activeTime": "5分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "コンビニおでんのお汁をそのまま活用！凍ったうどんを入れるだけの神時短飯。",
+    "ingredients": [
+      "コンビニおでん（汁多め） (1人前)",
+      "冷凍うどん (1玉)",
+      "七味唐辛子・ゆず胡椒 (適量)"
+    ],
+    "requiredGear": [
+      "深型クッカー（ポット）"
+    ],
+    "usedGearIds": [
+      "titanium-pot"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner",
+      "wood-stove"
+    ],
+    "steps": [
+      "鍋にコンビニおでんを汁ごと入れて温める。",
+      "凍ったままのうどんを加えて3分煮込めば完成。"
+    ],
+    "cookTime": "約8分",
+    "tips": "おでんのちくわぶや餅巾着が入っているとさらに満足度が高いです。",
+    "kidFriendly": true,
+    "tags": [
+      "コンビニ",
+      "時短",
+      "冬",
+      "麺"
+    ]
+  },
+  {
+    "id": "aw-conv-nikuman-hotsand",
+    "name": "肉まんのバター焼き（ホットサンド風）",
+    "meal": "breakfast",
+    "servings": 1,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約340kcal",
+    "activeTime": "5分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "コンビニの肉まんをバターでプレス焼き！外はカリカリ、中はジューシー。",
+    "ingredients": [
+      "コンビニの肉まん（またはピザまん） (1個)",
+      "バター (10g)",
+      "からし・ポン酢（お好みで） (適量)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン",
+      "ホットサンドメーカー"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "スキレット（またはホットサンドメーカー）にバターを溶かし、肉まんを乗せて上からフライ返しで押さえながら両面カリッと焼く。"
+    ],
+    "cookTime": "約6分",
+    "tips": "ピザまんなら追いチーズを挟んで焼くのもおすすめです。",
+    "kidFriendly": true,
+    "tags": [
+      "コンビニ",
+      "時短",
+      "冬",
+      "朝食"
+    ]
+  },
+  {
+    "id": "aw-conv-gratin-baguette",
+    "name": "冷凍グラタン＋バゲットのオーブン焼き",
+    "meal": "dinner",
+    "servings": 1,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約490kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "冷凍グラタンを耐熱容器に移して薪ストーブのオーブンで焼くだけの手抜き豪華飯！",
+    "ingredients": [
+      "冷凍海老グラタン (1個)",
+      "バゲットスライス (3枚)",
+      "追いピザ用チーズ (30g)"
+    ],
+    "requiredGear": [
+      "薪ストーブのオーブン",
+      "スキレット（またはシェラカップ）"
+    ],
+    "usedGearIds": [
+      "skillet",
+      "sierra-cup"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove"
+    ],
+    "steps": [
+      "解凍した冷凍グラタンをスキレット等に移し、追いチーズとバゲットを添える。",
+      "薪ストーブのオーブンで10〜15分、焼き色がつくまで焼く。"
+    ],
+    "cookTime": "約15分",
+    "tips": "焦げ目がつくと冷凍食品とは思えない本格感が出ます。",
+    "kidFriendly": true,
+    "tags": [
+      "コンビニ",
+      "オーブン",
+      "薪ストーブ",
+      "時短"
+    ]
+  },
+  {
+    "id": "aw-conv-cupnoodle-curry-rice",
+    "name": "カレーメシ＋温泉卵＆チーズの焼きカレー風",
+    "meal": "lunch",
+    "servings": 1,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約540kcal",
+    "activeTime": "5分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "お湯を注ぐだけのカレーメシにチーズと温玉を足して冬仕様の濃厚飯に！",
+    "ingredients": [
+      "日清カレーメシ (1個)",
+      "ピザ用チーズ (30g)",
+      "温泉卵 (1個)",
+      "お湯 (230ml)"
+    ],
+    "requiredGear": [
+      "シェラカップ（または容器そのまま）"
+    ],
+    "usedGearIds": [
+      "sierra-cup"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "カレーメシにお湯を注いで5分待ち、よく混ぜる。",
+      "チーズと温泉卵を乗せて混ぜながらいただく。"
+    ],
+    "cookTime": "約6分",
+    "tips": "シェラカップに移してバーナーでチーズを炙るとさらに美味しいです。",
+    "kidFriendly": true,
+    "tags": [
+      "コンビニ",
+      "時短",
+      "カレー"
+    ]
+  },
+  {
+    "id": "aw-conv-hamburg-pot-stew",
+    "name": "コンビニの金のハンバーグで濃厚チーズデミシチュー",
+    "meal": "dinner",
+    "servings": 1,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約580kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "コンビニの高級レトルトハンバーグに野菜とチーズを足すだけでキャンプディナー完成。",
+    "ingredients": [
+      "コンビニのレトルトデミグラスハンバーグ (1袋)",
+      "冷凍ブロッコリー・じゃがいも (適量)",
+      "ピザ用チーズ (40g)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン",
+      "薪ストーブのオーブン"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove",
+      "single-burner"
+    ],
+    "steps": [
+      "スキレットにハンバーグをソースごと入れ、冷凍野菜を周りに並べて温める。",
+      "チーズを乗せて蓋（またはオーブン）で溶かす。"
+    ],
+    "cookTime": "約10分",
+    "tips": "パンでもご飯でも合う万能メインディッシュです。",
+    "kidFriendly": true,
+    "tags": [
+      "コンビニ",
+      "オーブン",
+      "時短",
+      "贅沢"
+    ]
+  },
+  {
+    "id": "aw-conv-corn-soup-risotto",
+    "name": "カップコーンスープ＋パックご飯の1分チーズリゾット",
+    "meal": "breakfast",
+    "servings": 1,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約360kcal",
+    "activeTime": "5分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "粉末コーンスープの素で失敗なし！寒い朝に1分でできるあったか朝ご飯。",
+    "ingredients": [
+      "粉末コーンスープの素 (1袋)",
+      "パックご飯（または冷やご飯） (1/2〜1個)",
+      "お湯 (150ml)",
+      "ピザ用チーズ・黒胡椒 (適量)"
+    ],
+    "requiredGear": [
+      "シェラカップ"
+    ],
+    "usedGearIds": [
+      "sierra-cup"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "シェラカップにお湯とコーンスープの素を入れて溶かす。",
+      "ご飯とチーズを加えてさっと混ぜ、温まったら黒胡椒を振る。"
+    ],
+    "cookTime": "約5分",
+    "tips": "クラムチャウダーの素やオニオンスープの素でも同じく絶品です。",
+    "kidFriendly": true,
+    "tags": [
+      "コンビニ",
+      "朝食",
+      "時短",
+      "ソロ"
+    ]
+  },
+  {
+    "id": "aw-conv-motsuni-udon",
+    "name": "レトルトもつ煮込み＋ゆでうどんのスタミナ鍋",
+    "meal": "dinner",
+    "servings": 1,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約510kcal",
+    "activeTime": "5分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "コンビニのパウチもつ煮込みにうどんを入れるだけで満足度MAXの冬キャンプ飯！",
+    "ingredients": [
+      "コンビニのもつ煮込み (1袋)",
+      "ゆでうどん (1玉)",
+      "刻みねぎ・七味 (適量)",
+      "水 (50ml)"
+    ],
+    "requiredGear": [
+      "深型クッカー（ポット）"
+    ],
+    "usedGearIds": [
+      "titanium-pot"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "鍋にもつ煮込みと水を少し入れて温める。",
+      "うどんを加えて2〜3分煮込み、ねぎと七味を乗せる。"
+    ],
+    "cookTime": "約8分",
+    "tips": "最後に溶き卵を落としてもマイルドになります。",
+    "kidFriendly": false,
+    "tags": [
+      "コンビニ",
+      "冬",
+      "時短",
+      "麺"
+    ]
+  },
+  {
+    "id": "aw-conv-tonjiru-mochi",
+    "name": "レトルト豚汁＋焼きお餅のお雑煮風",
+    "meal": "breakfast",
+    "servings": 1,
+    "difficulty": "easy",
+    "season": [
+      "winter"
+    ],
+    "calories": "約350kcal",
+    "activeTime": "5分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "コンビニのカップ豚汁やパウチ豚汁に焼いたお餅を入れるだけの時短お雑煮。",
+    "ingredients": [
+      "コンビニのレトルト豚汁 (1袋)",
+      "切り餅 (2個)",
+      "七味唐辛子 (適量)"
+    ],
+    "requiredGear": [
+      "深型クッカー（ポット）",
+      "シェラカップ"
+    ],
+    "usedGearIds": [
+      "titanium-pot",
+      "sierra-cup"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner",
+      "wood-stove"
+    ],
+    "steps": [
+      "切り餅をフライパンや網で焼く。",
+      "温めたレトルト豚汁に入れて完成。"
+    ],
+    "cookTime": "約8分",
+    "tips": "お正月キャンプや冬の朝にぴったりの温かさです。",
+    "kidFriendly": true,
+    "tags": [
+      "コンビニ",
+      "冬",
+      "朝食",
+      "時短"
+    ]
+  },
+  {
+    "id": "aw-conv-salad-chicken-ajillo",
+    "name": "サラダチキンとブロッコリーの超時短アヒージョ",
+    "meal": "snack",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "calories": "約310kcal",
+    "activeTime": "5分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "生肉を切る手間なし！すでに火が通っているサラダチキンなら5分でアヒージョ。",
+    "ingredients": [
+      "サラダチキン（ハーブやプレーン） (1個)",
+      "冷凍ブロッコリー (80g)",
+      "オリーブオイル (80ml)",
+      "おろしニンニク (小さじ1)",
+      "塩 (少々)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "角切りサラダチキンとブロッコリー、オイル・ニンニク・塩をスキレットに入れ、5分煮る。"
+    ],
+    "cookTime": "約8分",
+    "tips": "残ったオイルでパスタを炒めても美味しいです。",
+    "kidFriendly": true,
+    "tags": [
+      "コンビニ",
+      "おつまみ",
+      "時短"
+    ]
+  },
+  {
+    "id": "aw-conv-yakitori-takikomi",
+    "name": "コンビニ焼き鳥缶の1合炊き込みご飯",
+    "meal": "dinner",
+    "servings": 1,
+    "difficulty": "easy",
+    "season": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "calories": "約480kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "ソロキャンプの定番！お米と焼き鳥缶をメスティンに入れて炊くだけ。",
+    "ingredients": [
+      "生米 (1合)",
+      "焼き鳥缶（タレ） (1缶)",
+      "醤油 (小さじ1)",
+      "水 (約180ml)",
+      "刻みねぎ・七味 (適量)"
+    ],
+    "requiredGear": [
+      "メスティン"
+    ],
+    "usedGearIds": [
+      "mestin"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner",
+      "esbit"
+    ],
+    "steps": [
+      "30分浸水させた米に醤油と焼き鳥缶を汁ごと乗せて炊飯する。",
+      "15分蒸らしてから混ぜ、ねぎを散らす。"
+    ],
+    "cookTime": "約40分",
+    "tips": "塩味とタレ味を混ぜても絶品です。",
+    "kidFriendly": true,
+    "tags": [
+      "コンビニ",
+      "ソロ",
+      "メスティン",
+      "缶詰"
+    ]
+  },
+  {
+    "id": "aw-conv-karage-chazuke",
+    "name": "コンビニから揚げの熱々だし茶漬け",
+    "meal": "breakfast",
+    "servings": 1,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約430kcal",
+    "activeTime": "5分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "からあげクンやファミチキをお茶漬けに！？出汁を吸った衣が意外なほど美味しい。",
+    "ingredients": [
+      "コンビニのから揚げ（3〜4個）",
+      "ご飯 (1杯)",
+      "お茶漬けの素 (1袋)",
+      "お湯 (200ml)",
+      "わさび (適量)"
+    ],
+    "requiredGear": [
+      "シェラカップ"
+    ],
+    "usedGearIds": [
+      "sierra-cup"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "ご飯の上にから揚げとお茶漬けの素を乗せ、熱湯を注ぐ。"
+    ],
+    "cookTime": "約5分",
+    "tips": "わさびを多めにするとさっぱり食べられます。",
+    "kidFriendly": true,
+    "tags": [
+      "コンビニ",
+      "朝食",
+      "時短"
+    ]
+  },
+  {
+    "id": "aw-conv-potage-pasta",
+    "name": "カップポタージュ＋早ゆでペンネのクリームパスタ",
+    "meal": "lunch",
+    "servings": 1,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約340kcal",
+    "activeTime": "5分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "お湯で作る濃厚クリームパスタ。ソロランチに最適。",
+    "ingredients": [
+      "粉末かぼちゃ（またはコーン）ポタージュ (1袋)",
+      "早ゆでペンネ（3分茹で） (60g)",
+      "お湯 (250ml)",
+      "黒胡椒・粉チーズ (適量)"
+    ],
+    "requiredGear": [
+      "深型クッカー（ポット）",
+      "シェラカップ"
+    ],
+    "usedGearIds": [
+      "titanium-pot",
+      "sierra-cup"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "鍋でお湯を沸かし、ペンネを少し少なめのお湯（180ml程度）で3分茹でる。",
+      "水分が少し残った状態でポタージュの素を加えて混ぜ溶かす。"
+    ],
+    "cookTime": "約6分",
+    "tips": "ハムやベーコンをちぎって入れるとさらに豪華に。",
+    "kidFriendly": true,
+    "tags": [
+      "コンビニ",
+      "ソロ",
+      "パスタ",
+      "時短"
+    ]
+  },
+  {
+    "id": "aw-conv-chilled-gyoza-nabe",
+    "name": "コンビニ冷凍水餃子の中華風鶏白湯鍋",
+    "meal": "dinner",
+    "servings": 1,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約410kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "レンジ不要・包丁不要！スープに冷凍餃子ともやしを入れるだけの1人鍋。",
+    "ingredients": [
+      "冷凍水餃子 (1袋/6〜8個)",
+      "カットもやし・ニラ (適量)",
+      "鶏ガラスープの素 (小さじ2)",
+      "水 (400ml)",
+      "ごま油・ラー油 (適量)"
+    ],
+    "requiredGear": [
+      "深型クッカー（ポット）",
+      "シェラカップ"
+    ],
+    "usedGearIds": [
+      "titanium-pot",
+      "sierra-cup"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "水と鶏ガラスープを沸かし、水餃子ともやしを入れて5分煮る。",
+      "仕上げにごま油とラー油を垂らす。"
+    ],
+    "cookTime": "約10分",
+    "tips": "お酢を少し垂らすとさっぱり食べられます。",
+    "kidFriendly": true,
+    "tags": [
+      "コンビニ",
+      "ソロ",
+      "鍋",
+      "冬"
+    ]
+  },
+  {
+    "id": "aw-conv-chilled-shumai-steamer",
+    "name": "コンビニ焼売（チルド）のメスティン蒸し",
+    "meal": "snack",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約280kcal",
+    "activeTime": "5分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "クッキングシートや白菜を敷いて蒸すだけで、ふわふわジューシーな焼売に！",
+    "ingredients": [
+      "チルド焼売 (1パック)",
+      "白菜（またはキャベツ） (2枚)",
+      "水 (50ml)",
+      "からし・ポン酢 (適量)"
+    ],
+    "requiredGear": [
+      "メスティン",
+      "蒸し器"
+    ],
+    "usedGearIds": [
+      "mestin",
+      "steamer"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "メスティンに水を入れ、底網（または白菜）の上に焼売を並べる。",
+      "蓋をして中火で5分蒸し焼きにする。"
+    ],
+    "cookTime": "約8分",
+    "tips": "下に敷いた白菜も焼売の脂を吸って美味しく食べられます。",
+    "kidFriendly": true,
+    "tags": [
+      "コンビニ",
+      "おつまみ",
+      "メスティン"
+    ]
+  },
+  {
+    "id": "aw-conv-cheese-dakgalbi-kit",
+    "name": "冷凍唐揚げ＋キムチ＋チーズの即席タッカルビ",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約540kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "冷凍唐揚げをアレンジ！甘辛ダレとチーズが絡んで子どもも大人も大喜び。",
+    "ingredients": [
+      "冷凍唐揚げ (6〜8個)",
+      "白菜キムチ (100g)",
+      "コチュジャン（または焼肉のタレ） (大さじ1.5)",
+      "ピザ用チーズ (60g)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン",
+      "薪ストーブのオーブン"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner",
+      "wood-stove"
+    ],
+    "steps": [
+      "スキレットで解凍した唐揚げとキムチ、コチュジャンを炒め合わせる。",
+      "チーズをたっぷり乗せて蓋（またはオーブン）で溶かす。"
+    ],
+    "cookTime": "約12分",
+    "tips": "キャベツを少し足すとバランスが良くなります。",
+    "kidFriendly": true,
+    "tags": [
+      "コンビニ",
+      "時短",
+      "チーズ",
+      "オーブン"
+    ]
+  },
+  {
+    "id": "aw-conv-pork-kakuni-ramen",
+    "name": "コンビニ角煮＋インスタント塩ラーメン",
+    "meal": "lunch",
+    "servings": 1,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約620kcal",
+    "activeTime": "5分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "レトルトの豚角煮をまるごとラーメンに乗せるだけの贅沢ご馳走ラーメン。",
+    "ingredients": [
+      "インスタントラーメン（醤油または塩） (1袋)",
+      "コンビニの豚の角煮パウチ (1袋)",
+      "煮卵（コンビニ） (1個)",
+      "長ねぎ (適量)"
+    ],
+    "requiredGear": [
+      "深型クッカー（ポット）"
+    ],
+    "usedGearIds": [
+      "titanium-pot"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "ラーメンを作り、温めた豚の角煮をタレごと乗せる。",
+      "煮卵とねぎをトッピングする。"
+    ],
+    "cookTime": "約8分",
+    "tips": "おろしニンニクを少し入れると二郎風のコクが出ます。",
+    "kidFriendly": true,
+    "tags": [
+      "コンビニ",
+      "ラーメン",
+      "贅沢"
+    ]
+  },
+  {
+    "id": "aw-conv-pancake-butter-apple",
+    "name": "冷凍ホットケーキのシナモンバター焼き",
+    "meal": "breakfast",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約340kcal",
+    "activeTime": "5分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "冷凍ホットケーキをフライパンやオーブンでカリッと温め直すだけの簡単おやつ朝食。",
+    "ingredients": [
+      "冷凍ホットケーキ (2〜4枚)",
+      "バター (15g)",
+      "りんごジャム（またはメープルシロップ） (適量)",
+      "シナモン (少々)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン",
+      "薪ストーブのオーブン"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner",
+      "wood-stove"
+    ],
+    "steps": [
+      "スキレットにバターを溶かし、冷凍ホットケーキを弱火で両面焼く（オーブンなら5分）。",
+      "ジャムやシロップ、シナモンをかけていただく。"
+    ],
+    "cookTime": "約8分",
+    "tips": "焼きバナナを添えるとさらに豪華になります。",
+    "kidFriendly": true,
+    "tags": [
+      "コンビニ",
+      "朝食",
+      "おやつ",
+      "子供喜ぶ"
+    ]
+  },
+  {
+    "id": "aw-conv-sausage-oden-pot-au-feu",
+    "name": "コンビニおでんの具＋コンソメで即席ポトフ",
+    "meal": "dinner",
+    "servings": 1,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約320kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "ロールキャベツやウインナー、大根などが入ったおでんに黒胡椒を振るだけでも洋風に！",
+    "ingredients": [
+      "コンビニおでん（大根・ロールキャベツ・ウインナー等） (1人前)",
+      "コンソメ (小さじ1/2)",
+      "黒胡椒・粒マスタード (適量)"
+    ],
+    "requiredGear": [
+      "深型クッカー（ポット）"
+    ],
+    "usedGearIds": [
+      "titanium-pot"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner",
+      "wood-stove"
+    ],
+    "steps": [
+      "おでんを温め、コンソメと黒胡椒を少し加える。",
+      "粒マスタードを添えていただく。"
+    ],
+    "cookTime": "約10分",
+    "tips": "和風だし＋コンソメの相乗効果で驚くほど美味しいスープになります。",
+    "kidFriendly": true,
+    "tags": [
+      "コンビニ",
+      "冬",
+      "スープ",
+      "時短"
+    ]
+  },
+  {
+    "id": "aw-conv-corn-butter-ramen-cup",
+    "name": "カップラーメン（味噌）＋バターコーン追いトッピング",
+    "meal": "lunch",
+    "servings": 1,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約460kcal",
+    "activeTime": "5分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "王道のカップ味噌ラーメンにバターとコーンを足すだけで冬のキャンプ場が天国に！",
+    "ingredients": [
+      "カップ味噌ラーメン (1個)",
+      "コーン缶 (大さじ3)",
+      "バター (10g)",
+      "お湯 (適量)"
+    ],
+    "requiredGear": [
+      "ケトル"
+    ],
+    "usedGearIds": [],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "カップラーメンにお湯を注ぐ際、コーンとバターも一緒に入れて蓋をする。"
+    ],
+    "cookTime": "約4分",
+    "tips": "洗い物ゼロ！寒い日の設営直後に最高の一杯です。",
+    "kidFriendly": true,
+    "tags": [
+      "コンビニ",
+      "時短",
+      "冬",
+      "洗い物楽"
+    ]
+  },
+  {
+    "id": "aw-conv-cream-stew-bread",
+    "name": "カップスープ（濃厚系）＋ちぎりフランスパンのつけパン",
+    "meal": "breakfast",
+    "servings": 1,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約310kcal",
+    "activeTime": "5分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "洗い物を最小限にしたい冬の朝に。濃いめに作ったカップスープにパンを浸して！",
+    "ingredients": [
+      "粉末濃厚スープ（クラムチャウダー・きのこポタージュ等） (1袋)",
+      "お湯 (130ml ※少なめ)",
+      "フランスパンやロールパン (2切れ)"
+    ],
+    "requiredGear": [
+      "シェラカップ"
+    ],
+    "usedGearIds": [
+      "sierra-cup"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "シェラカップに少なめのお湯とスープの素を入れて混ぜる。",
+      "パンを浸しながらいただく。"
+    ],
+    "cookTime": "約5分",
+    "tips": "パンを薪ストーブの天板や網で少し炙ってから浸すとさらに美味しいです。",
+    "kidFriendly": true,
+    "tags": [
+      "コンビニ",
+      "朝食",
+      "時短",
+      "洗い物楽"
+    ]
   }
 ]

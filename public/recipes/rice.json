@@ -1223,5 +1223,1672 @@
     ],
     "cookTime": "約40分",
     "tips": "秋のキノコを使うと贅沢。"
+  },
+  {
+    "id": "aw-oven-cheese-doria",
+    "name": "薪ストーブのオーブンでミートチーズドリア",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約650kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 2,
+    "prePrep": false,
+    "cost": "low",
+    "description": "バターライスに市販のミートソースとチーズを乗せてオーブンで焼くだけの絶品ドリア。",
+    "ingredients": [
+      "ご飯 (2杯分)",
+      "バター (15g)",
+      "市販のミートソース (1袋)",
+      "ピザ用チーズ (80g)",
+      "温泉卵（お好みで） (2個)"
+    ],
+    "requiredGear": [
+      "薪ストーブのオーブン",
+      "スキレット"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove"
+    ],
+    "steps": [
+      "スキレットにバターを溶かし、ご飯をさっと炒めて平らにする。",
+      "ミートソースとチーズを乗せる。",
+      "薪ストーブのオーブンで15分、チーズがこんがりするまで焼く。"
+    ],
+    "cookTime": "約20分",
+    "tips": "真ん中にくぼみを作って卵を乗せて焼いても最高です。",
+    "kidFriendly": true,
+    "tags": [
+      "オーブン",
+      "薪ストーブ",
+      "ご飯",
+      "冬"
+    ]
+  },
+  {
+    "id": "aw-oven-curry-doria",
+    "name": "余りカレーで焼きチーズカレードリア",
+    "meal": "breakfast",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約620kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "前日の余りカレーやレトルトカレーが一瞬でご馳走ドリアに生まれ変わる！",
+    "ingredients": [
+      "ご飯 (2杯分)",
+      "余りカレーまたはレトルトカレー (2人前)",
+      "ピザ用チーズ (80g)",
+      "卵 (2個)",
+      "バター (10g)"
+    ],
+    "requiredGear": [
+      "薪ストーブのオーブン",
+      "スキレット"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove"
+    ],
+    "steps": [
+      "スキレットにご飯を広げ、カレーと卵、チーズを乗せる。",
+      "薪ストーブのオーブンで10〜15分焼く。"
+    ],
+    "cookTime": "約15分",
+    "tips": "レトルトカレーなら朝の洗い物も激減します。",
+    "kidFriendly": true,
+    "tags": [
+      "オーブン",
+      "薪ストーブ",
+      "朝食",
+      "リメイク"
+    ]
+  },
+  {
+    "id": "aw-matsutake-kinoko-rice",
+    "name": "メスティンで秋香る！たっぷりきのこの炊き込みご飯",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn"
+    ],
+    "calories": "約420kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "3種のきのことお揚げの旨味が染み込んだ秋キャンプ最強の炊き込みご飯。",
+    "ingredients": [
+      "生米 (1.5合)",
+      "しめじ・舞茸・エリンギ (計150g)",
+      "油揚げ (1枚)",
+      "麺つゆ（3倍濃縮） (大さじ3)",
+      "水 (約270ml)"
+    ],
+    "requiredGear": [
+      "メスティン"
+    ],
+    "usedGearIds": [
+      "mestin"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner",
+      "esbit"
+    ],
+    "steps": [
+      "米を研ぎ、30分浸水させる（水は麺つゆと合わせて1.5合の目盛りまで）。",
+      "ほぐしたきのこと刻み油揚げを乗せ、蓋をして弱火で15分炊く。",
+      "タオルに包んで15分蒸らす。"
+    ],
+    "cookTime": "約40分",
+    "tips": "炊き上がりにバターを10g混ぜるとコクがアップします。",
+    "kidFriendly": true,
+    "tags": [
+      "ご飯",
+      "秋",
+      "メスティン"
+    ]
+  },
+  {
+    "id": "aw-kaki-meshi-mestin",
+    "name": "広島風・ぷりぷり牡蠣飯",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "normal",
+    "season": [
+      "winter"
+    ],
+    "calories": "約440kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "high",
+    "description": "牡蠣の煮汁でご飯を炊き込むから、お米一粒一粒に旨味が凝縮！",
+    "ingredients": [
+      "生米 (1.5合)",
+      "加熱用牡蠣 (150g)",
+      "醤油・酒・みりん (各大さじ1.5)",
+      "生姜千切り (少々)",
+      "水 (適量)",
+      "小ねぎ (適量)"
+    ],
+    "requiredGear": [
+      "メスティン",
+      "深型クッカー（ポット）"
+    ],
+    "usedGearIds": [
+      "mestin",
+      "titanium-pot"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "鍋に醤油・酒・みりん・水150mlを沸かし、牡蠣を2分だけ煮て取り出す。",
+      "煮汁を冷まし、不足分の水を足して米を30分浸水させる。",
+      "生姜を乗せて炊飯し、蒸らす直前に牡蠣を戻して15分蒸らす。"
+    ],
+    "cookTime": "約50分",
+    "tips": "牡蠣を最初から入れて炊くと縮んで硬くなるので、蒸らし時に入れるのが秘訣です。",
+    "kidFriendly": false,
+    "tags": [
+      "ご飯",
+      "冬",
+      "牡蠣",
+      "メスティン"
+    ]
+  },
+  {
+    "id": "aw-chestnut-rice",
+    "name": "ほくほく甘栗の簡単おこわ風炊き込みご飯",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn"
+    ],
+    "calories": "約460kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "皮むき不要の市販の甘栗と切り餅1個で、もちもちの栗おこわが簡単に作れる！",
+    "ingredients": [
+      "生米 (1.5合)",
+      "市販のむき甘栗 (100g)",
+      "切り餅 (1個)",
+      "白だし (大さじ2)",
+      "ごま塩 (適量)"
+    ],
+    "requiredGear": [
+      "メスティン",
+      "兵式飯盒"
+    ],
+    "usedGearIds": [
+      "mestin",
+      "hangou"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner",
+      "bonfire"
+    ],
+    "steps": [
+      "浸水させた米に白だし、小さく切った切り餅、甘栗を乗せる。",
+      "通常通り炊飯し、15分蒸らしてからよく混ぜる。"
+    ],
+    "cookTime": "約40分",
+    "tips": "切り餅を混ぜることで普通のお米がもち米のようなおこわ食感になります。",
+    "kidFriendly": true,
+    "tags": [
+      "ご飯",
+      "秋",
+      "メスティン"
+    ]
+  },
+  {
+    "id": "aw-salmon-butter-rice",
+    "name": "鮭とコーンのバター醤油炊き込みご飯",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約480kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "鮭の塩気とコーンの甘み、バター醤油がたまらない子どもウケ抜群の炊き込みご飯。",
+    "ingredients": [
+      "生米 (1.5合)",
+      "甘塩鮭 (2切れ)",
+      "コーン (50g)",
+      "醤油 (大さじ1.5)",
+      "酒 (大さじ1)",
+      "バター (15g)"
+    ],
+    "requiredGear": [
+      "メスティン"
+    ],
+    "usedGearIds": [
+      "mestin"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner",
+      "esbit"
+    ],
+    "steps": [
+      "浸水させた米に醤油と酒、鮭をそのまま乗せて炊飯する。",
+      "炊き上がったら骨と皮を取り除き、コーンとバターを加えて混ぜ蒸らす。"
+    ],
+    "cookTime": "約40分",
+    "tips": "仕上げに黒胡椒や大葉を散らしても美味しいです。",
+    "kidFriendly": true,
+    "tags": [
+      "ご飯",
+      "秋",
+      "鮭",
+      "子供喜ぶ"
+    ]
+  },
+  {
+    "id": "aw-satsumaimo-rice",
+    "name": "ホクホクさつまいもご飯",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn"
+    ],
+    "calories": "約430kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "塩昆布の旨味とさつまいもの甘みが絶妙な秋のほっこりご飯。",
+    "ingredients": [
+      "生米 (1.5合)",
+      "さつまいも (150g)",
+      "塩昆布 (15g)",
+      "酒 (大さじ1)",
+      "黒ごま (適量)"
+    ],
+    "requiredGear": [
+      "メスティン"
+    ],
+    "usedGearIds": [
+      "mestin"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "角切りのさつまいもは水にさらす。",
+      "浸水させた米に酒・塩昆布・さつまいもを乗せて炊飯する。",
+      "蒸らして黒ごまを振る。"
+    ],
+    "cookTime": "約40分",
+    "tips": "バターを少し乗せて食べるとスイーツのような美味しさに。",
+    "kidFriendly": true,
+    "tags": [
+      "ご飯",
+      "秋",
+      "メスティン"
+    ]
+  },
+  {
+    "id": "aw-kani-zosui",
+    "name": "鍋の〆にも朝にも！とろ玉かに雑炊",
+    "meal": "breakfast",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "winter"
+    ],
+    "calories": "約340kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "カニカマと白だしで朝から作れる優しいカニ雑炊。寒い朝に心まで温まる。",
+    "ingredients": [
+      "ご飯 (2杯分)",
+      "カニカマ (1パック)",
+      "卵 (2個)",
+      "白だし (大さじ2)",
+      "水 (450ml)",
+      "小ねぎ・刻み海苔 (適量)"
+    ],
+    "requiredGear": [
+      "深型クッカー（ポット）"
+    ],
+    "usedGearIds": [
+      "titanium-pot"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "鍋に水と白だし、さっと水洗いしたご飯、ほぐしたカニカマを入れて煮る。",
+      "とろみがついたら溶き卵を回し入れ、蓋をして火を止める。"
+    ],
+    "cookTime": "約12分",
+    "tips": "ご飯を軽く洗うとサラッとした雑炊になります。",
+    "kidFriendly": true,
+    "tags": [
+      "ご飯",
+      "朝食",
+      "冬"
+    ]
+  },
+  {
+    "id": "aw-cheese-risotto-mushroom",
+    "name": "生米から作る濃厚きのこチーズリゾット",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "normal",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約510kcal",
+    "activeTime": "20分",
+    "cleanupLevel": 2,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "アルデンテの食感が本格的！きのことチーズの香りが広がる冬キャンプの夜食・夕食に。",
+    "ingredients": [
+      "生米（洗わない） (1合)",
+      "しめじ・舞茸 (各1/2パック)",
+      "玉ねぎ (1/2個)",
+      "コンソメスープ (600ml)",
+      "ピザ用チーズまたは粉チーズ (60g)",
+      "バター (15g)",
+      "オリーブオイル (大さじ1)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner",
+      "wood-stove"
+    ],
+    "steps": [
+      "バターとオイルで玉ねぎ・きのこ・生米を炒める。",
+      "温かいコンソメスープを数回に分けて加えながら15分混ぜて煮る。",
+      "火を止めてチーズを混ぜ、黒胡椒を振る。"
+    ],
+    "cookTime": "約25分",
+    "tips": "スープは一気に入れず、お米が吸ったら足すのがコツです。",
+    "kidFriendly": true,
+    "tags": [
+      "ご飯",
+      "秋",
+      "冬",
+      "洋風"
+    ]
+  },
+  {
+    "id": "aw-pumpkin-risotto",
+    "name": "かぼちゃとベーコンのクリーミーリゾット",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約490kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "炊いたご飯やパックご飯でOK！10分で作れる簡単ハロウィン・秋冬リゾット。",
+    "ingredients": [
+      "温かいご飯 (2杯分)",
+      "かぼちゃ (100g)",
+      "ベーコン (50g)",
+      "牛乳 (250ml)",
+      "コンソメ (小さじ1.5)",
+      "粉チーズ (大さじ2)",
+      "バター (10g)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン"
+    ],
+    "usedGearIds": [
+      "skillet",
+      "titanium-pot"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "バターで小さく切ったかぼちゃとベーコンを炒める。",
+      "牛乳とコンソメを加えてかぼちゃが柔らかくなるまで煮る。",
+      "ご飯と粉チーズを加えてとろみが出るまで混ぜる。"
+    ],
+    "cookTime": "約15分",
+    "tips": "かぼちゃを少し潰しながら混ぜると鮮やかな黄色になります。",
+    "kidFriendly": true,
+    "tags": [
+      "ご飯",
+      "秋",
+      "冬",
+      "時短"
+    ]
+  },
+  {
+    "id": "aw-tomato-risotto-easy",
+    "name": "トマト缶とツナの簡単トマトリゾット",
+    "meal": "lunch",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "calories": "約450kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "パックご飯と缶詰だけで作れる時短ランチ。チーズを乗せれば完璧。",
+    "ingredients": [
+      "パックご飯または冷やご飯 (2杯分)",
+      "トマト缶 (1/2缶)",
+      "ツナ缶 (1缶)",
+      "水 (150ml)",
+      "コンソメ (小さじ1.5)",
+      "ピザ用チーズ (50g)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン"
+    ],
+    "usedGearIds": [
+      "skillet",
+      "titanium-pot"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "すべての材料（チーズ以外）を鍋に入れて5分煮る。",
+      "チーズを加えて溶かし、黒胡椒やパセリを振る。"
+    ],
+    "cookTime": "約12分",
+    "tips": "洗い物が少なくて昼食にぴったりです。",
+    "kidFriendly": true,
+    "tags": [
+      "ご飯",
+      "時短",
+      "ランチ"
+    ]
+  },
+  {
+    "id": "aw-yakionigiri-miso-cheese",
+    "name": "焼きおにぎり（大葉味噌＆チーズ）",
+    "meal": "snack",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約340kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "焚き火やマルチグリドルでカリッと焼く香ばしいおにぎり。夜食や朝食に最高。",
+    "ingredients": [
+      "温かいご飯 (2杯分)",
+      "味噌 (大さじ1.5)",
+      "みりん (大さじ1)",
+      "大葉（あれば） (2枚)",
+      "ピザ用チーズ (30g)",
+      "ごま油 (適量)"
+    ],
+    "requiredGear": [
+      "マルチグリドル",
+      "スキレット/鉄フライパン"
+    ],
+    "usedGearIds": [
+      "griddle",
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner",
+      "bonfire"
+    ],
+    "steps": [
+      "三角に握ったおにぎりの両面をごま油でこんがり焼く。",
+      "混ぜた味噌みりんを塗り、チーズを乗せて軽く炙る。"
+    ],
+    "cookTime": "約15分",
+    "tips": "大葉を挟むか刻んで混ぜるとさらに香りが立ちます。",
+    "kidFriendly": true,
+    "tags": [
+      "ご飯",
+      "おつまみ",
+      "焚き火"
+    ]
+  },
+  {
+    "id": "aw-kiritanpo-miso-grill",
+    "name": "みそたんぽ（焼ききりたんぽ）",
+    "meal": "snack",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約280kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "鍋で余ったきりたんぽに甘味噌を塗って焚き火やストーブで焼く秋田の郷土おやつ。",
+    "ingredients": [
+      "きりたんぽ (2〜4本)",
+      "味噌 (大さじ2)",
+      "砂糖 (大さじ1.5)",
+      "みりん (大さじ1)",
+      "くるみ（あれば） (少々)"
+    ],
+    "requiredGear": [
+      "焚き火台（または網）"
+    ],
+    "usedGearIds": [
+      "iron-plate"
+    ],
+    "usedHeatSourceIds": [
+      "bonfire",
+      "wood-stove"
+    ],
+    "steps": [
+      "きりたんぽに割り箸を刺し（またはそのまま）、表面を少し焼く。",
+      "甘味噌を塗って香ばしい焼き目がつくまで炙る。"
+    ],
+    "cookTime": "約10分",
+    "tips": "外はカリッと中はモチモチで子どもにも大人気です。",
+    "kidFriendly": true,
+    "tags": [
+      "おつまみ",
+      "秋",
+      "冬",
+      "ご当地"
+    ]
+  },
+  {
+    "id": "aw-oyakodon-winter",
+    "name": "とろとろ卵の鶏親子丼",
+    "meal": "lunch",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "calories": "約580kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "10分でできて大満足。寒い昼間のランチに嬉しい王道どんぶり。",
+    "ingredients": [
+      "鶏もも肉 (200g)",
+      "玉ねぎ (1/2個)",
+      "卵 (3個)",
+      "麺つゆ（3倍濃縮） (50ml)",
+      "水 (100ml)",
+      "ご飯 (2杯分)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン"
+    ],
+    "usedGearIds": [
+      "skillet",
+      "bottom-wide-cooker"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "麺つゆと水で一口大の鶏肉と薄切り玉ねぎを煮る。",
+      "溶き卵を2回に分けて回し入れ、半熟でご飯に乗せる。"
+    ],
+    "cookTime": "約15分",
+    "tips": "卵を2回に分けるとお店のようなトロトロ食感になります。",
+    "kidFriendly": true,
+    "tags": [
+      "どんぶり",
+      "ランチ",
+      "時短"
+    ]
+  },
+  {
+    "id": "aw-ochazuke-yakionigiri",
+    "name": "焼きおにぎりのお出汁茶漬け",
+    "meal": "breakfast",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約310kcal",
+    "activeTime": "5分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "冷凍焼きおにぎりを温めて熱い出汁をかけるだけ！冬の朝に5分で温まる最強朝食。",
+    "ingredients": [
+      "冷凍焼きおにぎり (2〜4個)",
+      "白だし (大さじ2)",
+      "お湯 (350ml)",
+      "刻みねぎ・わさび・海苔 (適量)"
+    ],
+    "requiredGear": [
+      "シェラカップ",
+      "深型クッカー（ポット）"
+    ],
+    "usedGearIds": [
+      "sierra-cup",
+      "titanium-pot"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "焼きおにぎりをフライパンや網でカリッと焼く。",
+      "シェラカップに入れ、熱々の白だし汁と薬味をかける。"
+    ],
+    "cookTime": "約8分",
+    "tips": "少しほぐしながら食べると香ばしさと出汁が一体になります。",
+    "kidFriendly": true,
+    "tags": [
+      "朝食",
+      "時短",
+      "冬"
+    ]
+  },
+  {
+    "id": "aw-gomoku-okowa-mestin",
+    "name": "鶏五目炊き込みご飯",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約450kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "鶏肉とごぼう、人参、しいたけの王道炊き込みご飯。おにぎりにして翌朝にも。",
+    "ingredients": [
+      "生米 (1.5合)",
+      "鶏もも肉 (100g)",
+      "ごぼう・人参・しいたけ (各適量)",
+      "醤油 (大さじ2)",
+      "みりん・酒 (各大さじ1)",
+      "和風だしの素 (小さじ1)"
+    ],
+    "requiredGear": [
+      "メスティン"
+    ],
+    "usedGearIds": [
+      "mestin"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner",
+      "esbit"
+    ],
+    "steps": [
+      "浸水させた米に調味料を入れ、刻んだ具材を上に乗せて混ぜずに炊飯する。",
+      "15分蒸らしてから底からさっくり混ぜる。"
+    ],
+    "cookTime": "約40分",
+    "tips": "具材は混ぜずに上に乗せて炊くのが芯を残さないコツです。",
+    "kidFriendly": true,
+    "tags": [
+      "ご飯",
+      "秋",
+      "メスティン"
+    ]
+  },
+  {
+    "id": "aw-beef-garlic-rice-skillet",
+    "name": "ステーキ屋さんのガーリックバターライス",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "calories": "約580kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "牛肉を焼いた後の旨味たっぷりのフライパンで作る絶品〆ご飯。",
+    "ingredients": [
+      "温かいご飯 (2杯分)",
+      "牛こま切れまたはステーキ端材 (150g)",
+      "ニンニク (2片)",
+      "バター (20g)",
+      "醤油 (大さじ1.5)",
+      "小ねぎ・黒胡椒 (適量)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン",
+      "マルチグリドル"
+    ],
+    "usedGearIds": [
+      "skillet",
+      "griddle"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "バターとスライスニンニクを炒め、牛肉を焼く。",
+      "ご飯を加えて炒め合わせ、鍋肌から醤油を回し入れて香ばしく焼く。"
+    ],
+    "cookTime": "約15分",
+    "tips": "少し焦げ目をつけるとさらに美味しくなります。",
+    "kidFriendly": true,
+    "tags": [
+      "ご飯",
+      "スキレット",
+      "ガッツリ"
+    ]
+  },
+  {
+    "id": "aw-kimchi-cheese-chahan",
+    "name": "豚キムチチーズチャーハン",
+    "meal": "lunch",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約610kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "ピリ辛キムチにチーズが絡んでマイルド＆濃厚！寒い昼にガッツリ。",
+    "ingredients": [
+      "ご飯 (2杯分)",
+      "豚バラ肉 (100g)",
+      "白菜キムチ (100g)",
+      "ピザ用チーズ (50g)",
+      "卵 (2個)",
+      "ごま油 (大さじ1)",
+      "醤油 (小さじ2)"
+    ],
+    "requiredGear": [
+      "マルチグリドル",
+      "スキレット/鉄フライパン"
+    ],
+    "usedGearIds": [
+      "griddle",
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "ごま油で豚肉とキムチを炒める。",
+      "溶き卵とご飯を加えて炒め合わせ、醤油で味を整える。",
+      "最後にチーズを混ぜて完成。"
+    ],
+    "cookTime": "約12分",
+    "tips": "パックご飯を使うとパラパラになりやすいです。",
+    "kidFriendly": true,
+    "tags": [
+      "ご飯",
+      "ランチ",
+      "チーズ"
+    ]
+  },
+  {
+    "id": "aw-chuka-okayu",
+    "name": "体ほぐれる・鶏だし中華粥",
+    "meal": "breakfast",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約260kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "消化に良く体の芯から温まる優しい中華粥。ザーサイや揚げ玉を乗せて。",
+    "ingredients": [
+      "生米 (0.5合) ※または冷やご飯1杯",
+      "鶏ガラスープの素 (大さじ1)",
+      "おろし生姜 (小さじ1)",
+      "水 (600ml)",
+      "ごま油・ザーサイ・小ねぎ (適量)"
+    ],
+    "requiredGear": [
+      "深型クッカー（ポット）"
+    ],
+    "usedGearIds": [
+      "titanium-pot"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove",
+      "single-burner"
+    ],
+    "steps": [
+      "鍋に洗った米と水、鶏ガラスープ、生姜を入れて弱火で25〜30分煮る。",
+      "ごま油とザーサイ、小ねぎをトッピングする。"
+    ],
+    "cookTime": "約35分",
+    "tips": "冷やご飯からなら10分で作れます。",
+    "kidFriendly": true,
+    "tags": [
+      "朝食",
+      "冬",
+      "温活"
+    ]
+  },
+  {
+    "id": "aw-bibimbap-skillet",
+    "name": "おこげが旨い！スキレット石焼ビビンバ風",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "calories": "約590kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "市販のナムルセットと焼肉のタレで超簡単！スキレットの余熱でおこげを作る。",
+    "ingredients": [
+      "ご飯 (2杯分)",
+      "牛ひき肉または焼肉用肉 (150g)",
+      "市販のナムルセット (1袋)",
+      "キムチ (80g)",
+      "卵黄 (2個)",
+      "コチュジャン・ごま油 (各大さじ1)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン",
+      "マルチグリドル"
+    ],
+    "usedGearIds": [
+      "skillet",
+      "griddle"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "熱したスキレットにごま油を多めに引き、ご飯を広げる。",
+      "炒めた肉、ナムル、キムチ、卵黄、コチュジャンを彩りよく乗せる。",
+      "パチパチとおこげができたら混ぜて食べる。"
+    ],
+    "cookTime": "約18分",
+    "tips": "少しチーズを足してチーズビビンバにしても絶品です。",
+    "kidFriendly": true,
+    "tags": [
+      "ご飯",
+      "韓国風",
+      "スキレット"
+    ]
+  },
+  {
+    "id": "aw-tai-meshi-easy",
+    "name": "鯛の切り身で簡単！絶品鯛めし",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "normal",
+    "season": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "calories": "約440kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "high",
+    "description": "お祝いキャンプにも！鯛の切り身を乗せて炊くだけで料亭のような香り。",
+    "ingredients": [
+      "生米 (1.5合)",
+      "真鯛切り身 (2切れ)",
+      "だし昆布 (5cm)",
+      "醤油・酒・みりん (各大さじ1)",
+      "塩 (小さじ1/2)",
+      "三つ葉または小ねぎ (適量)"
+    ],
+    "requiredGear": [
+      "メスティン"
+    ],
+    "usedGearIds": [
+      "mestin"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "浸水させた米に調味料と昆布を入れ、軽く焼いた鯛の切り身を乗せる。",
+      "炊飯して15分蒸らし、骨を取ってほぐし混ぜる。"
+    ],
+    "cookTime": "約45分",
+    "tips": "鯛を一度フライパンで軽く焼いてから炊くと臭みがなく香ばしくなります。",
+    "kidFriendly": true,
+    "tags": [
+      "ご飯",
+      "和食",
+      "贅沢"
+    ]
+  },
+  {
+    "id": "aw-tacorice-oven",
+    "name": "温玉＆チーズの焼きタコライス",
+    "meal": "lunch",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "calories": "約580kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "スキレットのままオーブンやバーナーでチーズを溶かして食べる温かいタコライス。",
+    "ingredients": [
+      "ご飯 (2杯分)",
+      "合い挽き肉 (200g)",
+      "タコスシーズニング（またはカレー粉＋ケチャップ） (適量)",
+      "レタス・トマト (適量)",
+      "ピザ用チーズ (60g)",
+      "温泉卵 (2個)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン",
+      "薪ストーブのオーブン"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove",
+      "single-burner"
+    ],
+    "steps": [
+      "ひき肉を炒めて味付けする。",
+      "スキレットにご飯・タコミート・チーズを乗せてオーブンで焼き溶かす。",
+      "仕上げにレタス・トマト・温泉卵を乗せる。"
+    ],
+    "cookTime": "約20分",
+    "tips": "サルサソースやタバスコはお好みで。",
+    "kidFriendly": true,
+    "tags": [
+      "ご飯",
+      "オーブン",
+      "ランチ"
+    ]
+  },
+  {
+    "id": "aw-anago-chirashi-hot",
+    "name": "刻み穴子と卵のあったか蒸し寿司風",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約450kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "市販の穴子蒲焼きと寿司酢、錦糸卵で簡単に作れる冬のあったか寿司。",
+    "ingredients": [
+      "温かいご飯 (2杯分)",
+      "市販の煮穴子または焼き穴子 (1本)",
+      "すし酢 (大さじ2.5)",
+      "錦糸卵 (適量)",
+      "焼き海苔・白ごま (適量)"
+    ],
+    "requiredGear": [
+      "メスティン",
+      "深型クッカー（ポット）"
+    ],
+    "usedGearIds": [
+      "mestin",
+      "sierra-cup"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "温かいご飯にすし酢と白ごまを混ぜる。",
+      "刻んだ穴子をホイルやフライパンで温め、海苔・錦糸卵と一緒に盛り付ける。"
+    ],
+    "cookTime": "約12分",
+    "tips": "穴子のタレを少しかけると絶品です。",
+    "kidFriendly": true,
+    "tags": [
+      "ご飯",
+      "和食",
+      "時短"
+    ]
+  },
+  {
+    "id": "aw-curry-pilaf-butter",
+    "name": "ウインナーとコーンのバターカレーピラフ",
+    "meal": "lunch",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "calories": "約520kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "メスティンで炊き込むことも、フライパンで炒めることもできる万能ピラフ。",
+    "ingredients": [
+      "生米 (1.5合)",
+      "ウインナー (4本)",
+      "玉ねぎ (1/2個)",
+      "コーン (50g)",
+      "カレー粉 (小さじ2)",
+      "コンソメ (小さじ1.5)",
+      "バター (15g)"
+    ],
+    "requiredGear": [
+      "メスティン"
+    ],
+    "usedGearIds": [
+      "mestin"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "浸水させた米にコンソメ・カレー粉・刻んだ具材・バターを乗せて炊飯する。",
+      "15分蒸らして混ぜ合わせる。"
+    ],
+    "cookTime": "約40分",
+    "tips": "子どもが喜ぶ定番の味です。",
+    "kidFriendly": true,
+    "tags": [
+      "ご飯",
+      "カレー",
+      "メスティン",
+      "子供喜ぶ"
+    ]
+  },
+  {
+    "id": "aw-chicken-miso-ricebowl",
+    "name": "焼き鳥缶と長ねぎのふわとろ親子丼",
+    "meal": "lunch",
+    "servings": 1,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約510kcal",
+    "activeTime": "5分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "ソロキャンプの最強時短飯！焼き鳥缶を使えば包丁いらずで5分で完成。",
+    "ingredients": [
+      "焼き鳥缶（タレ） (1缶)",
+      "長ねぎ (1/3本)",
+      "卵 (2個)",
+      "麺つゆ (大さじ1)",
+      "水 (50ml)",
+      "ご飯 (1杯分)"
+    ],
+    "requiredGear": [
+      "シェラカップ",
+      "スキレット/鉄フライパン"
+    ],
+    "usedGearIds": [
+      "sierra-cup",
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "鍋に焼き鳥缶、斜め切りのねぎ、麺つゆ、水を入れて煮る。",
+      "溶き卵を回し入れ、半熟になったらご飯に乗せる。"
+    ],
+    "cookTime": "約8分",
+    "tips": "山椒や七味をかけると格段に美味しくなります。",
+    "kidFriendly": true,
+    "tags": [
+      "どんぶり",
+      "ソロ",
+      "時短",
+      "缶詰"
+    ]
+  },
+  {
+    "id": "aw-soboro-3color-rice",
+    "name": "甘辛鶏そぼろと炒り卵の温玉のせ丼",
+    "meal": "lunch",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "calories": "約540kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "彩り鮮やかで冷めても美味しい、ファミリーキャンプの定番どんぶり。",
+    "ingredients": [
+      "鶏ひき肉 (200g)",
+      "卵 (2個)",
+      "絹さやまたはほうれん草 (適量)",
+      "醤油・みりん・砂糖 (各大さじ1.5)",
+      "おろし生姜 (小さじ1)",
+      "ご飯 (2杯分)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "スキレットで甘い炒り卵を作り取り出す。",
+      "ひき肉と生姜・調味料を入れて汁気がなくなるまで炒り煮にする。",
+      "ご飯に乗せて彩り野菜を添える。"
+    ],
+    "cookTime": "約15分",
+    "tips": "事前にそぼろだけ作って持っていくと朝がさらに楽です。",
+    "kidFriendly": true,
+    "tags": [
+      "どんぶり",
+      "ファミリー",
+      "下準備推奨"
+    ]
+  },
+  {
+    "id": "aw-taro-beef-rice",
+    "name": "里芋と牛肉のほっこり炊き込みご飯",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "normal",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約480kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "秋の芋煮の味付けをそのまま炊き込みご飯に！ねっとり里芋と牛肉が絶品。",
+    "ingredients": [
+      "生米 (1.5合)",
+      "冷凍里芋 (150g)",
+      "牛切り落とし (120g)",
+      "醤油・みりん・酒 (各大さじ1.5)",
+      "砂糖 (小さじ2)",
+      "長ねぎ (適量)"
+    ],
+    "requiredGear": [
+      "メスティン"
+    ],
+    "usedGearIds": [
+      "mestin"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "浸水させた米に調味料を混ぜ、解凍して半分に切った里芋と牛肉を乗せて炊飯する。",
+      "蒸らしてから刻みねぎを混ぜる。"
+    ],
+    "cookTime": "約45分",
+    "tips": "生姜の千切りを少し入れると爽やかさが増します。",
+    "kidFriendly": true,
+    "tags": [
+      "ご飯",
+      "秋",
+      "メスティン"
+    ]
+  },
+  {
+    "id": "aw-gobou-chicken-rice",
+    "name": "ごぼうと鶏ひき肉の香ばし混ぜご飯",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約450kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "炊いたご飯に甘辛く炒めたごぼうと鶏肉を混ぜるだけ。失敗知らず！",
+    "ingredients": [
+      "温かいご飯 (2杯分)",
+      "鶏ひき肉 (150g)",
+      "ごぼう (1/2本)",
+      "醤油・みりん (各大さじ2)",
+      "砂糖 (大さじ1)",
+      "ごま油 (小さじ2)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "ごま油でささがきごぼうと鶏ひき肉を炒め、調味料で汁気が飛ぶまで炒り煮にする。",
+      "温かいご飯にさっくり混ぜ合わせる。"
+    ],
+    "cookTime": "約15分",
+    "tips": "冷めてもおにぎりにして美味しいです。",
+    "kidFriendly": true,
+    "tags": [
+      "ご飯",
+      "秋",
+      "簡単"
+    ]
+  },
+  {
+    "id": "aw-cream-stew-doria",
+    "name": "シチューの残りで！とろけるチーズドリア",
+    "meal": "breakfast",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約590kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "夜に作ったクリームシチューが翌朝最高のご馳走ドリアに大変身。",
+    "ingredients": [
+      "温かいご飯 (2杯分)",
+      "残りのクリームシチュー (2杯分)",
+      "ピザ用チーズ (60g)",
+      "黒胡椒・パセリ (適量)"
+    ],
+    "requiredGear": [
+      "薪ストーブのオーブン",
+      "スキレット"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove"
+    ],
+    "steps": [
+      "スキレットにご飯を敷き、シチューとチーズを乗せる。",
+      "薪ストーブのオーブンで10〜15分焼く。"
+    ],
+    "cookTime": "約15分",
+    "tips": "少し塩コショウを足すと味が引き締まります。",
+    "kidFriendly": true,
+    "tags": [
+      "オーブン",
+      "薪ストーブ",
+      "朝食",
+      "リメイク"
+    ]
+  },
+  {
+    "id": "aw-motsunabe-zosui",
+    "name": "もつ鍋風・旨辛雑炊",
+    "meal": "breakfast",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約420kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "ニラとにんにくの効いた醤油ベースのスタミナ雑炊。",
+    "ingredients": [
+      "ご飯 (2杯分)",
+      "ニラ (1/3束)",
+      "卵 (2個)",
+      "鶏ガラスープの素 (大さじ1)",
+      "醤油 (大さじ1)",
+      "おろしニンニク (小さじ1/2)",
+      "水 (450ml)"
+    ],
+    "requiredGear": [
+      "深型クッカー（ポット）"
+    ],
+    "usedGearIds": [
+      "titanium-pot"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "スープに調味料・ニンニク・ご飯を入れて5分煮る。",
+      "ニラと溶き卵を加えて完成。"
+    ],
+    "cookTime": "約10分",
+    "tips": "白いりごまとごま油を垂らすと風味が増します。",
+    "kidFriendly": true,
+    "tags": [
+      "ご飯",
+      "朝食",
+      "冬"
+    ]
+  },
+  {
+    "id": "aw-shirasu-butter-rice",
+    "name": "しらすと大葉の焦がしバター醤油ご飯",
+    "meal": "lunch",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "calories": "約440kcal",
+    "activeTime": "5分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "5分でできるのに驚くほど美味しい、さっぱりしつつコクのある混ぜご飯。",
+    "ingredients": [
+      "温かいご飯 (2杯分)",
+      "しらす (40g)",
+      "大葉 (5枚)",
+      "バター (15g)",
+      "醤油 (大さじ1)",
+      "白ごま (適量)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "スキレットにバターを溶かし、しらすを少しカリッとするまで炒める。",
+      "ご飯と醤油を加えて炒め、火を止めて刻み大葉とごまを混ぜる。"
+    ],
+    "cookTime": "約8分",
+    "tips": "梅肉を少し添えても絶品です。",
+    "kidFriendly": true,
+    "tags": [
+      "ご飯",
+      "時短",
+      "ランチ"
+    ]
+  },
+  {
+    "id": "aw-kimchi-tonjiru-kuppa",
+    "name": "豚汁の残りで！ピリ辛キムチクッパ",
+    "meal": "breakfast",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約450kcal",
+    "activeTime": "5分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "定番の豚汁にキムチとご飯と卵を入れるだけの極上朝クッパ。",
+    "ingredients": [
+      "残りの豚汁 (2杯分)",
+      "ご飯 (2杯分)",
+      "白菜キムチ (60g)",
+      "卵 (1個)",
+      "ごま油 (少々)"
+    ],
+    "requiredGear": [
+      "深型クッカー（ポット）"
+    ],
+    "usedGearIds": [
+      "titanium-pot"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "豚汁を温め、ご飯とキムチを入れてひと煮立ちさせる。",
+      "溶き卵を落とし、ごま油を垂らす。"
+    ],
+    "cookTime": "約8分",
+    "tips": "チーズを入れてもマイルドで美味しいです。",
+    "kidFriendly": true,
+    "tags": [
+      "ご飯",
+      "朝食",
+      "リメイク"
+    ]
+  },
+  {
+    "id": "aw-beef-mushroom-pilaf",
+    "name": "牛肉としめじの和風バターピラフ",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約540kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "醤油とバターの香ばしさが食欲をそそる、メスティンで作れるボリューム飯。",
+    "ingredients": [
+      "生米 (1.5合)",
+      "牛こま切れ (150g)",
+      "しめじ (1/2パック)",
+      "醤油 (大さじ1.5)",
+      "酒 (大さじ1)",
+      "バター (15g)",
+      "黒胡椒 (適量)"
+    ],
+    "requiredGear": [
+      "メスティン"
+    ],
+    "usedGearIds": [
+      "mestin"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "浸水させた米に醤油・酒を入れ、牛肉としめじを乗せて炊飯する。",
+      "炊き上がったらバターと黒胡椒を混ぜて蒸らす。"
+    ],
+    "cookTime": "約40分",
+    "tips": "お肉に軽く塩コショウしてから炊くとさらに美味しくなります。",
+    "kidFriendly": true,
+    "tags": [
+      "ご飯",
+      "秋",
+      "メスティン"
+    ]
+  },
+  {
+    "id": "aw-tuna-mayo-corn-doria",
+    "name": "ツナマヨコーンのクリーミーオーブンご飯",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約560kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "子どもが大好きなツナマヨコーンをオーブン焼きドリアに！材料も全部常温保存可。",
+    "ingredients": [
+      "ご飯 (2杯分)",
+      "ツナ缶 (1缶)",
+      "コーン (60g)",
+      "マヨネーズ (大さじ2)",
+      "ホワイトソース缶（または牛乳＋バター） (150g)",
+      "ピザ用チーズ (60g)"
+    ],
+    "requiredGear": [
+      "薪ストーブのオーブン",
+      "スキレット"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove"
+    ],
+    "steps": [
+      "スキレットにご飯を敷き、ホワイトソース・ツナ・コーン・マヨ・チーズを順に乗せる。",
+      "薪ストーブのオーブンで12〜15分、焼き目がつくまで焼く。"
+    ],
+    "cookTime": "約20分",
+    "tips": "醤油を数滴垂らすと香ばしくなります。",
+    "kidFriendly": true,
+    "tags": [
+      "オーブン",
+      "薪ストーブ",
+      "子供喜ぶ",
+      "ご飯"
+    ]
+  },
+  {
+    "id": "aw-spam-egg-friedrice",
+    "name": "スパムとねぎの香ばし醤油チャーハン",
+    "meal": "lunch",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "calories": "約620kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "日持ちするスパム缶を使ったボリューム満点キャンプチャーハン。",
+    "ingredients": [
+      "ご飯 (2杯分)",
+      "スパム (1/2缶)",
+      "卵 (2個)",
+      "長ねぎ (1/2本)",
+      "醤油 (大さじ1)",
+      "胡椒 (適量)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン",
+      "マルチグリドル"
+    ],
+    "usedGearIds": [
+      "skillet",
+      "griddle"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "角切りスパムを油を引かずにカリッと焼く。",
+      "溶き卵・ご飯・ねぎを加えて強火で炒め、鍋肌から醤油を回し入れる。"
+    ],
+    "cookTime": "約12分",
+    "tips": "スパムに塩気があるので塩は不要です。",
+    "kidFriendly": true,
+    "tags": [
+      "ご飯",
+      "ランチ",
+      "時短"
+    ]
   }
 ]

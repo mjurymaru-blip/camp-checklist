@@ -705,5 +705,2471 @@
     ],
     "cookTime": "約15分",
     "tips": "沸騰させると分離するので注意。"
+  },
+  {
+    "id": "aw-ishikari-nabe",
+    "name": "北海道名物・石狩鍋",
+    "meal": "dinner",
+    "servings": 4,
+    "difficulty": "normal",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約520kcal",
+    "activeTime": "20分",
+    "cleanupLevel": 2,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "生鮭とたっぷり野菜を味噌とバターで仕上げる冬の定番ご当地鍋。",
+    "ingredients": [
+      "生鮭切り身 (4切れ)",
+      "キャベツ (1/4個)",
+      "玉ねぎ (1個)",
+      "じゃがいも (2個)",
+      "豆腐 (1丁)",
+      "味噌 (大さじ4)",
+      "バター (20g)",
+      "だし汁 (800ml)"
+    ],
+    "requiredGear": [
+      "浅型クッカー（鍋）"
+    ],
+    "usedGearIds": [
+      "bottom-wide-cooker"
+    ],
+    "usedHeatSourceIds": [
+      "cassette-stove",
+      "wood-stove"
+    ],
+    "steps": [
+      "鍋にだし汁とじゃがいも、玉ねぎを入れて火にかける。",
+      "鮭とキャベツ、豆腐を加えて煮込む。",
+      "味噌を溶き入れ、仕上げにバターを乗せる。"
+    ],
+    "cookTime": "約30分",
+    "tips": "最後に山椒を振ると香りが引き立ちます。",
+    "kidFriendly": true,
+    "tags": [
+      "鍋",
+      "冬",
+      "ご当地",
+      "鮭"
+    ]
+  },
+  {
+    "id": "aw-motsunabe-soy",
+    "name": "博多風・醤油もつ鍋",
+    "meal": "dinner",
+    "servings": 4,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約600kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 2,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "ぷりぷりの牛もつとニラ・キャベツの甘みが溶け出すスタミナ鍋。",
+    "ingredients": [
+      "牛もつ（下処理済み） (300g)",
+      "キャベツ (1/2個)",
+      "ニラ (1束)",
+      "もやし (1袋)",
+      "ニンニク (2片)",
+      "醤油 (大さじ4)",
+      "みりん (大さじ2)",
+      "鶏ガラスープ (700ml)",
+      "鷹の爪 (1本)"
+    ],
+    "requiredGear": [
+      "浅型クッカー（鍋）"
+    ],
+    "usedGearIds": [
+      "bottom-wide-cooker"
+    ],
+    "usedHeatSourceIds": [
+      "cassette-stove",
+      "wood-stove"
+    ],
+    "steps": [
+      "スープの調味料とスライスしたニンニク、鷹の爪を鍋で沸かす。",
+      "キャベツともつを入れて中火で煮る。",
+      "火が通ったらニラを乗せてさっと煮る。"
+    ],
+    "cookTime": "約20分",
+    "tips": "〆はちゃんぽん麺が最高です。",
+    "kidFriendly": false,
+    "tags": [
+      "鍋",
+      "冬",
+      "もつ鍋",
+      "おつまみ"
+    ]
+  },
+  {
+    "id": "aw-kiritanpo-nabe",
+    "name": "秋田風・きりたんぽ鍋",
+    "meal": "dinner",
+    "servings": 4,
+    "difficulty": "normal",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約480kcal",
+    "activeTime": "20分",
+    "cleanupLevel": 2,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "鶏の旨味とごぼうの香りが染み込んだきりたんぽが絶品の鍋。",
+    "ingredients": [
+      "きりたんぽ (4本)",
+      "鶏もも肉 (300g)",
+      "ごぼう (1/2本)",
+      "舞茸 (1パック)",
+      "長ねぎ (1本)",
+      "せり (1束)",
+      "比内地鶏スープ（または麺つゆ） (800ml)"
+    ],
+    "requiredGear": [
+      "浅型クッカー（鍋）"
+    ],
+    "usedGearIds": [
+      "bottom-wide-cooker"
+    ],
+    "usedHeatSourceIds": [
+      "cassette-stove",
+      "wood-stove"
+    ],
+    "steps": [
+      "スープを沸かし、ささがきごぼうと一口大の鶏肉を煮る。",
+      "食べやすく切ったきりたんぽ、舞茸、長ねぎを加える。",
+      "最後にせりを乗せてひと煮立ちさせる。"
+    ],
+    "cookTime": "約25分",
+    "tips": "きりたんぽは煮崩れしやすいので後半に入れるのがコツ。",
+    "kidFriendly": true,
+    "tags": [
+      "鍋",
+      "冬",
+      "ご当地"
+    ]
+  },
+  {
+    "id": "aw-mizutaki",
+    "name": "博多水炊き",
+    "meal": "dinner",
+    "servings": 4,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約420kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 2,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "鶏骨付き肉からじっくり出汁をとる、シンプルで奥深い白濁スープ鍋。",
+    "ingredients": [
+      "鶏ぶつ切り（骨付き） (500g)",
+      "キャベツ (1/4個)",
+      "長ねぎ (1本)",
+      "豆腐 (1丁)",
+      "えのき (1袋)",
+      "ポン酢 (適量)",
+      "柚子胡椒 (適量)"
+    ],
+    "requiredGear": [
+      "浅型クッカー（鍋）"
+    ],
+    "usedGearIds": [
+      "bottom-wide-cooker"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove",
+      "cassette-stove"
+    ],
+    "steps": [
+      "鶏肉を水からじっくり煮てアクを取る（20分）。",
+      "塩少々で味を整え、野菜と豆腐を加えて煮込む。",
+      "ポン酢と柚子胡椒でいただく。"
+    ],
+    "cookTime": "約35分",
+    "tips": "薪ストーブの天板でコトコト煮ると最高に美味しくなります。",
+    "kidFriendly": true,
+    "tags": [
+      "鍋",
+      "冬",
+      "薪ストーブ"
+    ]
+  },
+  {
+    "id": "aw-chanko-salt",
+    "name": "具だくさん塩ちゃんこ鍋",
+    "meal": "dinner",
+    "servings": 4,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約450kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 2,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "鶏団子と豚バラ、たっぷり野菜で体の芯から温まるボリューム鍋。",
+    "ingredients": [
+      "鶏ひき肉 (200g)",
+      "豚バラ肉 (200g)",
+      "白菜 (1/4個)",
+      "長ねぎ (1本)",
+      "しめじ (1パック)",
+      "鶏ガラスープの素 (大さじ2)",
+      "塩 (小さじ1)",
+      "ごま油 (大さじ1)"
+    ],
+    "requiredGear": [
+      "浅型クッカー（鍋）"
+    ],
+    "usedGearIds": [
+      "bottom-wide-cooker"
+    ],
+    "usedHeatSourceIds": [
+      "cassette-stove",
+      "wood-stove"
+    ],
+    "steps": [
+      "スープを沸かし、混ぜた鶏ひき肉をスプーンで落として団子にする。",
+      "豚肉と野菜を加えて蓋をして煮込む。",
+      "仕上げにごま油を回しかける。"
+    ],
+    "cookTime": "約25分",
+    "tips": "おろし生姜をたっぷり入れるとポカポカに。",
+    "kidFriendly": true,
+    "tags": [
+      "鍋",
+      "冬",
+      "ファミリー"
+    ]
+  },
+  {
+    "id": "aw-goma-tantan-nabe",
+    "name": "ピリ辛ごま担々鍋",
+    "meal": "dinner",
+    "servings": 3,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約580kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 2,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "練りごまと豆板醤のコクがクセになる、冬キャンプの冷えた体に効くピリ辛鍋。",
+    "ingredients": [
+      "豚ひき肉 (200g)",
+      "白菜 (1/4個)",
+      "もやし (1袋)",
+      "チンゲン菜 (2株)",
+      "白練りごま (大さじ3)",
+      "豆板醤 (小さじ1〜2)",
+      "味噌 (大さじ2)",
+      "鶏ガラスープ (700ml)",
+      "ラー油 (適量)"
+    ],
+    "requiredGear": [
+      "浅型クッカー（鍋）"
+    ],
+    "usedGearIds": [
+      "bottom-wide-cooker"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner",
+      "cassette-stove"
+    ],
+    "steps": [
+      "鍋でごま油と豆板醤、ひき肉を炒める。",
+      "スープと味噌、練りごまを溶かし入れる。",
+      "野菜を加えて煮込み、ラー油を垂らす。"
+    ],
+    "cookTime": "約20分",
+    "tips": "〆に中華麺を入れると本格的な担々麺になります。",
+    "kidFriendly": false,
+    "tags": [
+      "鍋",
+      "冬",
+      "ピリ辛"
+    ]
+  },
+  {
+    "id": "aw-kimchi-nabe-cheese",
+    "name": "とろけるチーズキムチ鍋",
+    "meal": "dinner",
+    "servings": 3,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約550kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 2,
+    "prePrep": false,
+    "cost": "low",
+    "description": "キムチの辛さとチーズのまろやかさが相性抜群。体が一気に温まる。",
+    "ingredients": [
+      "豚バラ肉 (200g)",
+      "白菜キムチ (200g)",
+      "ニラ (1/2束)",
+      "豆腐 (1丁)",
+      "もやし (1袋)",
+      "ピザ用チーズ (100g)",
+      "味噌 (大さじ1)",
+      "水 (600ml)"
+    ],
+    "requiredGear": [
+      "浅型クッカー（鍋）"
+    ],
+    "usedGearIds": [
+      "bottom-wide-cooker"
+    ],
+    "usedHeatSourceIds": [
+      "cassette-stove",
+      "wood-stove"
+    ],
+    "steps": [
+      "キムチと豚バラを軽く炒めてから水と味噌を加える。",
+      "豆腐ともやし、ニラを入れて煮込む。",
+      "仕上げにチーズをたっぷり乗せて蓋をし、溶かす。"
+    ],
+    "cookTime": "約20分",
+    "tips": "ソーセージやトッポギを入れても美味しいです。",
+    "kidFriendly": true,
+    "tags": [
+      "鍋",
+      "冬",
+      "チーズ"
+    ]
+  },
+  {
+    "id": "aw-millefeuille-nabe",
+    "name": "豚バラと白菜のミルフィーユ鍋",
+    "meal": "dinner",
+    "servings": 3,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約400kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "重ねて切って詰めるだけの映える定番鍋。ほんだしとポン酢でシンプルに。",
+    "ingredients": [
+      "白菜 (1/2個)",
+      "豚バラ薄切り (300g)",
+      "酒 (50ml)",
+      "和風だしの素 (大さじ1)",
+      "水 (300ml)",
+      "ポン酢 (適量)"
+    ],
+    "requiredGear": [
+      "浅型クッカー（鍋）"
+    ],
+    "usedGearIds": [
+      "bottom-wide-cooker"
+    ],
+    "usedHeatSourceIds": [
+      "cassette-stove",
+      "wood-stove"
+    ],
+    "steps": [
+      "白菜と豚バラを交互に4〜5層重ね、5cm幅に切る。",
+      "鍋のフチに沿ってぎっしり立てて並べる。",
+      "酒とだし汁を入れて蓋をし、15分蒸し煮にする。"
+    ],
+    "cookTime": "約20分",
+    "tips": "真ん中に生姜の千切りを乗せると香り豊かになります。",
+    "kidFriendly": true,
+    "tags": [
+      "鍋",
+      "冬",
+      "時短",
+      "洗い物楽"
+    ]
+  },
+  {
+    "id": "aw-kasujiru",
+    "name": "具だくさん酒粕汁（粕汁）",
+    "meal": "dinner",
+    "servings": 4,
+    "difficulty": "normal",
+    "season": [
+      "winter"
+    ],
+    "calories": "約350kcal",
+    "activeTime": "20分",
+    "cleanupLevel": 2,
+    "prePrep": false,
+    "cost": "low",
+    "description": "日本酒好きにはたまらない、冬キャンプ最強の温活汁。",
+    "ingredients": [
+      "鮭または豚肉 (200g)",
+      "大根 (1/4本)",
+      "人参 (1/2本)",
+      "ごぼう (1/2本)",
+      "油揚げ (1枚)",
+      "酒粕 (100g)",
+      "味噌 (大さじ2)",
+      "だし汁 (800ml)"
+    ],
+    "requiredGear": [
+      "深型クッカー（ポット）"
+    ],
+    "usedGearIds": [
+      "titanium-pot"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove",
+      "single-burner"
+    ],
+    "steps": [
+      "野菜と肉をだし汁で柔らかくなるまで煮る。",
+      "別の容器で酒粕を熱いだし汁で溶き伸ばす。",
+      "鍋に溶いた酒粕と味噌を加えて弱火で5分煮る。"
+    ],
+    "cookTime": "約30分",
+    "tips": "七味唐辛子を振るとさらに体が温まります。",
+    "kidFriendly": false,
+    "tags": [
+      "汁物",
+      "冬",
+      "温活",
+      "和食"
+    ]
+  },
+  {
+    "id": "aw-kenchinjiru",
+    "name": "ほっこり根菜のけんちん汁",
+    "meal": "breakfast",
+    "servings": 4,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約220kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "ごま油で炒めた根菜と崩した豆腐の優しい味わい。寒い朝の一杯に。",
+    "ingredients": [
+      "木綿豆腐 (1丁)",
+      "大根 (1/4本)",
+      "人参 (1/2本)",
+      "ごぼう (1/2本)",
+      "里芋 (3個)",
+      "ごま油 (大さじ1)",
+      "醤油 (大さじ3)",
+      "だし汁 (800ml)"
+    ],
+    "requiredGear": [
+      "深型クッカー（ポット）"
+    ],
+    "usedGearIds": [
+      "titanium-pot"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner",
+      "wood-stove"
+    ],
+    "steps": [
+      "鍋にごま油を熱し、水切りしてちぎった豆腐と根菜を炒める。",
+      "だし汁を加えて野菜が柔らかくなるまで煮込む。",
+      "醤油と塩で味を整える。"
+    ],
+    "cookTime": "約25分",
+    "tips": "事前に根菜をカットして持参すると朝が楽です。",
+    "kidFriendly": true,
+    "tags": [
+      "汁物",
+      "朝食",
+      "冬",
+      "和食"
+    ]
+  },
+  {
+    "id": "aw-tonjiru-ginger",
+    "name": "生姜たっぷり豚汁",
+    "meal": "breakfast",
+    "servings": 4,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約320kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "おろし生姜を仕上げに加えることで保温効果が持続するキャンプの定番汁。",
+    "ingredients": [
+      "豚バラ肉 (200g)",
+      "大根 (1/4本)",
+      "人参 (1/2本)",
+      "こんにゃく (1/2枚)",
+      "長ねぎ (1本)",
+      "おろし生姜 (大さじ1)",
+      "味噌 (大さじ4)",
+      "だし汁 (800ml)"
+    ],
+    "requiredGear": [
+      "深型クッカー（ポット）"
+    ],
+    "usedGearIds": [
+      "titanium-pot"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove",
+      "single-burner"
+    ],
+    "steps": [
+      "豚肉と野菜、ちぎったこんにゃくを炒める。",
+      "だし汁を加えて柔らかくなるまで煮る。",
+      "味噌を溶き、火を止める直前におろし生姜とねぎを加える。"
+    ],
+    "cookTime": "約25分",
+    "tips": "おにぎりと合わせれば最高の冬キャンプ朝食に。",
+    "kidFriendly": true,
+    "tags": [
+      "汁物",
+      "朝食",
+      "冬"
+    ]
+  },
+  {
+    "id": "aw-imoni-yamagata",
+    "name": "山形風・醤油味の芋煮",
+    "meal": "dinner",
+    "servings": 4,
+    "difficulty": "normal",
+    "season": [
+      "autumn"
+    ],
+    "calories": "約380kcal",
+    "activeTime": "20分",
+    "cleanupLevel": 2,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "秋のキャンプといえばこれ！牛肉と里芋のコクが染みわたる秋の風物詩。",
+    "ingredients": [
+      "里芋（下茹でまたは皮むき） (400g)",
+      "牛肉切り落とし (250g)",
+      "こんにゃく (1枚)",
+      "長ねぎ (2本)",
+      "舞茸 (1パック)",
+      "醤油 (大さじ4)",
+      "砂糖 (大さじ2)",
+      "酒 (大さじ2)",
+      "水 (800ml)"
+    ],
+    "requiredGear": [
+      "浅型クッカー（鍋）"
+    ],
+    "usedGearIds": [
+      "bottom-wide-cooker"
+    ],
+    "usedHeatSourceIds": [
+      "bonfire",
+      "wood-stove"
+    ],
+    "steps": [
+      "鍋に水、里芋、ちぎったこんにゃくを入れて煮る。",
+      "里芋が柔らかくなったら牛肉と調味料、舞茸を加える。",
+      "最後に斜め切りの長ねぎを入れてひと煮立ち。"
+    ],
+    "cookTime": "約30分",
+    "tips": "〆にカレールーとうどんを入れる「芋煮カレーうどん」が通の食べ方。",
+    "kidFriendly": true,
+    "tags": [
+      "鍋",
+      "秋",
+      "ご当地"
+    ]
+  },
+  {
+    "id": "aw-clam-chowder",
+    "name": "あさりたっぷりクラムチャウダー",
+    "meal": "breakfast",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約320kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "あさりの旨味とクリーミーなスープがパンに合う洋風スープ。",
+    "ingredients": [
+      "あさり水煮缶 (1缶)",
+      "ベーコン (50g)",
+      "じゃがいも (1個)",
+      "玉ねぎ (1/2個)",
+      "人参 (1/3本)",
+      "牛乳 (300ml)",
+      "バター (15g)",
+      "薄力粉 (大さじ1.5)",
+      "コンソメ (小さじ1)"
+    ],
+    "requiredGear": [
+      "深型クッカー（ポット）"
+    ],
+    "usedGearIds": [
+      "titanium-pot"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner",
+      "wood-stove"
+    ],
+    "steps": [
+      "バターでベーコンと角切り野菜を炒める。",
+      "薄力粉を振り入れて粉っぽさがなくなるまで炒める。",
+      "あさり缶（汁ごと）とコンソメ、牛乳を加えてとろみがつくまで煮る。"
+    ],
+    "cookTime": "約20分",
+    "tips": "クラッカーを砕いて入れると本格的です。",
+    "kidFriendly": true,
+    "tags": [
+      "スープ",
+      "朝食",
+      "冬",
+      "洋風"
+    ]
+  },
+  {
+    "id": "aw-onion-gratin-soup",
+    "name": "薪ストーブでオニオングラタンスープ",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "normal",
+    "season": [
+      "winter"
+    ],
+    "calories": "約350kcal",
+    "activeTime": "30分",
+    "cleanupLevel": 2,
+    "prePrep": false,
+    "cost": "low",
+    "description": "飴色玉ねぎの甘みと溶けたチーズが染みたバゲットがたまらない冬の贅沢スープ。",
+    "ingredients": [
+      "玉ねぎ (2個)",
+      "バター (20g)",
+      "コンソメスープ (400ml)",
+      "バゲット (4切れ)",
+      "ピザ用チーズ (60g)",
+      "黒胡椒 (適量)"
+    ],
+    "requiredGear": [
+      "シェラカップ",
+      "薪ストーブのオーブン（またはバーナー）"
+    ],
+    "usedGearIds": [
+      "sierra-cup",
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove"
+    ],
+    "steps": [
+      "スキレットで薄切り玉ねぎをバターで茶色くなるまで炒める。",
+      "コンソメスープを加えて煮込み、耐熱のシェラカップに移す。",
+      "バゲットとチーズを乗せ、薪ストーブのオーブンで焼き色がつくまで焼く。"
+    ],
+    "cookTime": "約40分",
+    "tips": "玉ねぎは少量の塩を振ると早く飴色になります。",
+    "kidFriendly": true,
+    "tags": [
+      "スープ",
+      "冬",
+      "オーブン",
+      "薪ストーブ"
+    ]
+  },
+  {
+    "id": "aw-cream-stew",
+    "name": "ゴロゴロ野菜のチキンクリームシチュー",
+    "meal": "dinner",
+    "servings": 4,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約480kcal",
+    "activeTime": "20分",
+    "cleanupLevel": 2,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "冬キャンプの夜に子どもも大人も笑顔になる王道シチュー。",
+    "ingredients": [
+      "鶏もも肉 (300g)",
+      "じゃがいも (2個)",
+      "人参 (1本)",
+      "玉ねぎ (1個)",
+      "ブロッコリー (1/2株)",
+      "シチュールー (1/2箱)",
+      "牛乳 (200ml)",
+      "水 (500ml)"
+    ],
+    "requiredGear": [
+      "深型クッカー（ポット）"
+    ],
+    "usedGearIds": [
+      "titanium-pot"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove",
+      "cassette-stove"
+    ],
+    "steps": [
+      "一口大の鶏肉と野菜を炒める。",
+      "水を加えて野菜が柔らかくなるまで煮る（15分）。",
+      "火を止めてルーを溶かし、牛乳とブロッコリーを加えて5分煮る。"
+    ],
+    "cookTime": "約35分",
+    "tips": "じゃがいもは大きめに切ると煮崩れしにくいです。",
+    "kidFriendly": true,
+    "tags": [
+      "シチュー",
+      "冬",
+      "ファミリー"
+    ]
+  },
+  {
+    "id": "aw-beef-borscht",
+    "name": "ビーツと牛肉の濃厚ボルシチ風",
+    "meal": "dinner",
+    "servings": 4,
+    "difficulty": "normal",
+    "season": [
+      "winter"
+    ],
+    "calories": "約420kcal",
+    "activeTime": "25分",
+    "cleanupLevel": 2,
+    "prePrep": true,
+    "cost": "mid",
+    "description": "トマトと野菜の旨味が溶け込んだ東欧風のあったか煮込みスープ。",
+    "ingredients": [
+      "牛スネ肉またはバラ肉 (300g)",
+      "ビーツ水煮（またはトマト缶） (1缶)",
+      "キャベツ (1/4個)",
+      "玉ねぎ (1個)",
+      "じゃがいも (2個)",
+      "コンソメ (2個)",
+      "サワークリームまたはヨーグルト (適量)"
+    ],
+    "requiredGear": [
+      "ダッチオーブン"
+    ],
+    "usedGearIds": [
+      "dutch-oven"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove",
+      "bonfire"
+    ],
+    "steps": [
+      "牛肉に焼き色をつけ、野菜を加えて炒める。",
+      "ビーツ（またはトマト缶）と水、コンソメを加えて蓋をし40分煮込む。",
+      "器に盛り、サワークリームを乗せる。"
+    ],
+    "cookTime": "約55分",
+    "tips": "サワークリームを混ぜながら食べると絶品です。",
+    "kidFriendly": true,
+    "tags": [
+      "スープ",
+      "冬",
+      "煮込み"
+    ]
+  },
+  {
+    "id": "aw-samgyetang-easy",
+    "name": "手羽元で簡単サムゲタン風スープ",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約380kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "手羽元・長ねぎ・生姜・お米を煮込むだけで、ほろほろ滋養たっぷりの薬膳スープに。",
+    "ingredients": [
+      "鶏手羽元 (6本)",
+      "生米 (大さじ3)",
+      "長ねぎ (1本)",
+      "ニンニク (2片)",
+      "生姜スライス (4枚)",
+      "鶏ガラスープの素 (大さじ1)",
+      "水 (700ml)",
+      "塩コショウ (適量)"
+    ],
+    "requiredGear": [
+      "深型クッカー（ポット）"
+    ],
+    "usedGearIds": [
+      "titanium-pot"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove",
+      "single-burner"
+    ],
+    "steps": [
+      "鍋にすべての材料を入れて火にかける。",
+      "沸騰したら弱火にして30〜40分コトコト煮込む。",
+      "塩コショウで味を整える。"
+    ],
+    "cookTime": "約45分",
+    "tips": "お米がとろみをつけて冷めにくいスープになります。",
+    "kidFriendly": true,
+    "tags": [
+      "スープ",
+      "冬",
+      "温活"
+    ]
+  },
+  {
+    "id": "aw-kabocha-potage",
+    "name": "ほっくりかぼちゃのポタージュ",
+    "meal": "breakfast",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約250kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 2,
+    "prePrep": false,
+    "cost": "low",
+    "description": "秋の味覚・かぼちゃを潰して作る濃厚で甘いポタージュ。",
+    "ingredients": [
+      "かぼちゃ (200g)",
+      "玉ねぎ (1/2個)",
+      "バター (15g)",
+      "水 (200ml)",
+      "牛乳 (200ml)",
+      "コンソメ (小さじ1)",
+      "塩 (少々)"
+    ],
+    "requiredGear": [
+      "深型クッカー（ポット）"
+    ],
+    "usedGearIds": [
+      "titanium-pot"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner",
+      "wood-stove"
+    ],
+    "steps": [
+      "薄切り玉ねぎとかぼちゃをバターで炒め、水とコンソメで柔らかく煮る。",
+      "フォークやマッシャーでかぼちゃを潰す。",
+      "牛乳を加えて温め、塩で味を整える。"
+    ],
+    "cookTime": "約25分",
+    "tips": "少し粒感が残るくらいがキャンプらしくて美味しいです。",
+    "kidFriendly": true,
+    "tags": [
+      "スープ",
+      "秋",
+      "朝食"
+    ]
+  },
+  {
+    "id": "aw-satsumaimo-milk-soup",
+    "name": "さつまいもとベーコンのミルクスープ",
+    "meal": "breakfast",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約280kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "さつまいもの甘みとベーコンの塩気が絶妙な朝のあったかスープ。",
+    "ingredients": [
+      "さつまいも (1/2本)",
+      "ベーコン (60g)",
+      "玉ねぎ (1/2個)",
+      "牛乳 (300ml)",
+      "水 (100ml)",
+      "コンソメ (小さじ1.5)",
+      "バター (10g)"
+    ],
+    "requiredGear": [
+      "深型クッカー（ポット）"
+    ],
+    "usedGearIds": [
+      "titanium-pot"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "角切りのさつまいもとベーコン、玉ねぎをバターで炒める。",
+      "水とコンソメを加えてさつまいもが柔らかくなるまで煮る。",
+      "牛乳を加えて沸騰直前まで温める。"
+    ],
+    "cookTime": "約20分",
+    "tips": "仕上げに黒胡椒やパセリを振ると引き締まります。",
+    "kidFriendly": true,
+    "tags": [
+      "スープ",
+      "秋",
+      "冬",
+      "朝食"
+    ]
+  },
+  {
+    "id": "aw-hot-and-sour-soup",
+    "name": "とろみ酸辣湯（サンラータン）",
+    "meal": "lunch",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約210kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "お酢のさっぱり感とラー油の辛み、とろみで一気に体が温まる中華スープ。",
+    "ingredients": [
+      "豆腐 (1/2丁)",
+      "しいたけ (2枚)",
+      "えのき (1/2袋)",
+      "溶き卵 (1個分)",
+      "鶏ガラスープ (500ml)",
+      "酢 (大さじ2)",
+      "醤油 (大さじ1)",
+      "片栗粉 (大さじ1)",
+      "ラー油 (適量)"
+    ],
+    "requiredGear": [
+      "深型クッカー（ポット）"
+    ],
+    "usedGearIds": [
+      "titanium-pot"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "細切りにしたきのこと豆腐を鶏ガラスープで煮る。",
+      "醤油と水溶き片栗粉でとろみをつけ、溶き卵を回し入れる。",
+      "火を止めて酢とラー油を加える。"
+    ],
+    "cookTime": "約15分",
+    "tips": "春雨を入れると立派なランチになります。",
+    "kidFriendly": false,
+    "tags": [
+      "スープ",
+      "中華",
+      "時短"
+    ]
+  },
+  {
+    "id": "aw-cabbage-roll-tomato",
+    "name": "ロールキャベツのトマト煮",
+    "meal": "dinner",
+    "servings": 4,
+    "difficulty": "normal",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約380kcal",
+    "activeTime": "25分",
+    "cleanupLevel": 2,
+    "prePrep": true,
+    "cost": "mid",
+    "description": "家で巻いて冷凍して持っていけば、キャンプ場では煮込むだけの絶品料理。",
+    "ingredients": [
+      "ロールキャベツ（市販や事前仕込み） (4〜6個)",
+      "トマト缶 (1缶)",
+      "水 (200ml)",
+      "コンソメ (2個)",
+      "ローリエ (1枚)",
+      "砂糖 (小さじ1)"
+    ],
+    "requiredGear": [
+      "浅型クッカー（鍋）"
+    ],
+    "usedGearIds": [
+      "bottom-wide-cooker"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove",
+      "cassette-stove"
+    ],
+    "steps": [
+      "鍋にロールキャベツを隙間なく並べる。",
+      "トマト缶、水、コンソメ、ローリエ、砂糖を加えて蓋をする。",
+      "弱火〜中火で25〜30分煮込む。"
+    ],
+    "cookTime": "約35分",
+    "tips": "事前に作って冷凍保冷剤代わりにするのがおすすめです。",
+    "kidFriendly": true,
+    "tags": [
+      "煮込み",
+      "冬",
+      "下準備推奨"
+    ]
+  },
+  {
+    "id": "aw-oden-home",
+    "name": "だし香る本格キャンプおでん",
+    "meal": "dinner",
+    "servings": 4,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約350kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 1,
+    "prePrep": true,
+    "cost": "mid",
+    "description": "下茹でした大根や練り物を薪ストーブの上でコトコト温める至福の時間。",
+    "ingredients": [
+      "大根（下茹で済み） (1/2本)",
+      "ゆで卵 (4個)",
+      "こんにゃく (1枚)",
+      "はんぺん・ちくわ・さつま揚げ (各適量)",
+      "白だし (100ml)",
+      "水 (900ml)",
+      "からし (適量)"
+    ],
+    "requiredGear": [
+      "深型クッカー（ポット）"
+    ],
+    "usedGearIds": [
+      "titanium-pot",
+      "dutch-oven"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove",
+      "cassette-stove"
+    ],
+    "steps": [
+      "鍋に水と白だしを入れて沸かす。",
+      "大根、卵、こんにゃくなど味の染みにくい具材から入れて20分煮る。",
+      "練り物を加えてさらに10分温める。"
+    ],
+    "cookTime": "約35分",
+    "tips": "はんぺんは食べる5分前に入れるとふわふわです。",
+    "kidFriendly": true,
+    "tags": [
+      "鍋",
+      "おでん",
+      "冬",
+      "薪ストーブ"
+    ]
+  },
+  {
+    "id": "aw-sukiyaki-kanto",
+    "name": "割り下で簡単・すき焼き",
+    "meal": "dinner",
+    "servings": 4,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約650kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 2,
+    "prePrep": false,
+    "cost": "high",
+    "description": "ちょっと贅沢な秋冬キャンプの夜に。牛肉と長ねぎの香りが食欲をそそる。",
+    "ingredients": [
+      "牛肉すき焼き用 (400g)",
+      "長ねぎ (2本)",
+      "焼き豆腐 (1丁)",
+      "しらたき (1袋)",
+      "春菊 (1束)",
+      "えのき (1袋)",
+      "市販のすき焼きのタレ (200ml)",
+      "生卵 (4個)"
+    ],
+    "requiredGear": [
+      "浅型クッカー（鍋）",
+      "スキレット/鉄フライパン"
+    ],
+    "usedGearIds": [
+      "skillet",
+      "bottom-wide-cooker"
+    ],
+    "usedHeatSourceIds": [
+      "cassette-stove",
+      "wood-stove"
+    ],
+    "steps": [
+      "熱した鉄鍋に牛脂を溶かし、長ねぎと牛肉をさっと焼く。",
+      "割り下を少し注ぎ、残りの具材を入れて煮る。",
+      "溶き卵につけていただく。"
+    ],
+    "cookTime": "約25分",
+    "tips": "しらたきと肉は離して入れると肉が硬くなりにくいです。",
+    "kidFriendly": true,
+    "tags": [
+      "鍋",
+      "冬",
+      "贅沢"
+    ]
+  },
+  {
+    "id": "aw-tonkotsu-soy-nabe",
+    "name": "濃厚とんこつ醤油鍋",
+    "meal": "dinner",
+    "servings": 3,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約520kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 2,
+    "prePrep": false,
+    "cost": "low",
+    "description": "市販のラーメンスープの素を使えば、誰でも簡単に激ウマ鍋が作れる。",
+    "ingredients": [
+      "豚ロース薄切り (250g)",
+      "キャベツ (1/4個)",
+      "もやし (1袋)",
+      "ニラ (1/2束)",
+      "豆腐 (1丁)",
+      "市販のとんこつ醤油ラーメンスープ (2袋)",
+      "水 (700ml)"
+    ],
+    "requiredGear": [
+      "浅型クッカー（鍋）"
+    ],
+    "usedGearIds": [
+      "bottom-wide-cooker"
+    ],
+    "usedHeatSourceIds": [
+      "cassette-stove",
+      "single-burner"
+    ],
+    "steps": [
+      "鍋に水とラーメンスープの素を入れて沸かす。",
+      "キャベツと豆腐、豚肉を入れて煮込む。",
+      "仕上げにもやしとニラを乗せてさっと火を通す。"
+    ],
+    "cookTime": "約20分",
+    "tips": "余ったスープに中華麺を入れればそのまま〆ラーメンに。",
+    "kidFriendly": true,
+    "tags": [
+      "鍋",
+      "冬",
+      "簡単"
+    ]
+  },
+  {
+    "id": "aw-curry-nabe",
+    "name": "スパイシー和風カレー鍋",
+    "meal": "dinner",
+    "servings": 3,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約490kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 2,
+    "prePrep": false,
+    "cost": "low",
+    "description": "麺つゆベースにカレールーを溶かすだけ。子どもも大人も大喜びの冬鍋。",
+    "ingredients": [
+      "鶏もも肉または豚バラ肉 (250g)",
+      "キャベツ (1/4個)",
+      "玉ねぎ (1個)",
+      "油揚げ (2枚)",
+      "しめじ (1パック)",
+      "麺つゆ（3倍濃縮） (80ml)",
+      "水 (600ml)",
+      "カレールー (2〜3片)"
+    ],
+    "requiredGear": [
+      "浅型クッカー（鍋）"
+    ],
+    "usedGearIds": [
+      "bottom-wide-cooker"
+    ],
+    "usedHeatSourceIds": [
+      "cassette-stove",
+      "wood-stove"
+    ],
+    "steps": [
+      "水と麺つゆを沸かし、肉と野菜を入れて煮る。",
+      "具材に火が通ったら火を弱め、カレールーを溶かし入れる。",
+      "とろみがつくまで軽く煮込む。"
+    ],
+    "cookTime": "約25分",
+    "tips": "〆はうどんか、ご飯＋チーズでカレーリゾットが最高です。",
+    "kidFriendly": true,
+    "tags": [
+      "鍋",
+      "冬",
+      "カレー"
+    ]
+  },
+  {
+    "id": "aw-kaki-dote-nabe",
+    "name": "広島風・牡蠣の土手鍋",
+    "meal": "dinner",
+    "servings": 3,
+    "difficulty": "normal",
+    "season": [
+      "winter"
+    ],
+    "calories": "約410kcal",
+    "activeTime": "20分",
+    "cleanupLevel": 2,
+    "prePrep": false,
+    "cost": "high",
+    "description": "鍋のフチに塗った特製味噌を少しずつ溶かしながら食べる冬の贅沢鍋。",
+    "ingredients": [
+      "加熱用牡蠣 (300g)",
+      "白菜 (1/4個)",
+      "豆腐 (1丁)",
+      "長ねぎ (1本)",
+      "春菊 (1/2束)",
+      "赤味噌・白味噌 (各大さじ3)",
+      "みりん (大さじ2)",
+      "砂糖 (大さじ1)",
+      "だし汁 (600ml)"
+    ],
+    "requiredGear": [
+      "浅型クッカー（鍋）"
+    ],
+    "usedGearIds": [
+      "bottom-wide-cooker"
+    ],
+    "usedHeatSourceIds": [
+      "cassette-stove",
+      "wood-stove"
+    ],
+    "steps": [
+      "味噌とみりん、砂糖を混ぜ、鍋の内側のフチに塗りつける。",
+      "だし汁と野菜・豆腐を入れて煮る。",
+      "牡蠣を加え、フチの味噌を少しずつ溶かしながらいただく。"
+    ],
+    "cookTime": "約25分",
+    "tips": "牡蠣は加熱しすぎると縮むので最後に入れるのがポイント。",
+    "kidFriendly": false,
+    "tags": [
+      "鍋",
+      "冬",
+      "魚介",
+      "ご当地"
+    ]
+  },
+  {
+    "id": "aw-tomato-cheese-nabe",
+    "name": "完熟トマトとソーセージの洋風鍋",
+    "meal": "dinner",
+    "servings": 3,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約480kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 2,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "トマトの酸味とチーズのコクでワインにも合う洋風キャンプ鍋。",
+    "ingredients": [
+      "ソーセージ (1袋)",
+      "鶏もも肉 (200g)",
+      "キャベツ (1/4個)",
+      "玉ねぎ (1個)",
+      "しめじ (1パック)",
+      "トマト缶 (1缶)",
+      "水 (300ml)",
+      "コンソメ (2個)",
+      "ピザ用チーズ (80g)"
+    ],
+    "requiredGear": [
+      "浅型クッカー（鍋）"
+    ],
+    "usedGearIds": [
+      "bottom-wide-cooker"
+    ],
+    "usedHeatSourceIds": [
+      "cassette-stove",
+      "wood-stove"
+    ],
+    "steps": [
+      "鍋にトマト缶、水、コンソメを入れて沸かす。",
+      "鶏肉、ソーセージ、野菜を入れて15分煮込む。",
+      "チーズを散らして蓋をし、溶けたら完成。"
+    ],
+    "cookTime": "約25分",
+    "tips": "〆はパスタかご飯を入れてトマトリゾットにできます。",
+    "kidFriendly": true,
+    "tags": [
+      "鍋",
+      "冬",
+      "洋風",
+      "チーズ"
+    ]
+  },
+  {
+    "id": "aw-yudofu-kombu",
+    "name": "昆布だしのシンプル湯豆腐",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "winter"
+    ],
+    "calories": "約220kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "焚き火や薪ストーブを眺めながら、熱々の豆腐をポン酢と薬味で味わう大人の時間。",
+    "ingredients": [
+      "絹ごし豆腐 (1丁)",
+      "だし昆布 (10cm)",
+      "長ねぎ (1/2本)",
+      "ポン酢 (適量)",
+      "かつお節・おろし生姜 (適量)"
+    ],
+    "requiredGear": [
+      "深型クッカー（ポット）"
+    ],
+    "usedGearIds": [
+      "titanium-pot",
+      "sierra-cup"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove",
+      "single-burner"
+    ],
+    "steps": [
+      "鍋に水と昆布を入れて15分ほど置く。",
+      "弱火にかけ、沸騰直前で昆布を取り出す。",
+      "大きく切った豆腐を入れ、温まったら薬味とポン酢でいただく。"
+    ],
+    "cookTime": "約15分",
+    "tips": "グラグラ沸騰させないのが豆腐を柔らかく保つコツです。",
+    "kidFriendly": true,
+    "tags": [
+      "鍋",
+      "冬",
+      "おつまみ",
+      "ヘルシー"
+    ]
+  },
+  {
+    "id": "aw-wakame-egg-soup",
+    "name": "朝に染みる・ふんわり卵とわかめのスープ",
+    "meal": "breakfast",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "calories": "約110kcal",
+    "activeTime": "5分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "5分でできる、肌寒い朝の定番中華スープ。",
+    "ingredients": [
+      "乾燥わかめ (大さじ1)",
+      "卵 (1個)",
+      "長ねぎ (1/4本)",
+      "鶏ガラスープの素 (小さじ2)",
+      "水 (400ml)",
+      "ごま油 (少々)",
+      "白ごま (少々)"
+    ],
+    "requiredGear": [
+      "深型クッカー（ポット）"
+    ],
+    "usedGearIds": [
+      "titanium-pot"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "鍋に水と鶏ガラスープの素、わかめを入れて沸かす。",
+      "溶き卵を細く回し入れ、ふんわり固まったら火を止める。",
+      "ごま油と白ごまを振る。"
+    ],
+    "cookTime": "約8分",
+    "tips": "ご飯を入れればそのまま卵クッパになります。",
+    "kidFriendly": true,
+    "tags": [
+      "スープ",
+      "朝食",
+      "時短"
+    ]
+  },
+  {
+    "id": "aw-french-onion-pot",
+    "name": "丸ごと玉ねぎのコンソメスープ",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約150kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "皮をむいた玉ねぎを丸ごとじっくり煮込むだけ。甘みが爆発するシンプルスープ。",
+    "ingredients": [
+      "玉ねぎ (2個)",
+      "ベーコン (50g)",
+      "コンソメ (1.5個)",
+      "水 (500ml)",
+      "バター (10g)",
+      "パセリ・黒胡椒 (適量)"
+    ],
+    "requiredGear": [
+      "深型クッカー（ポット）"
+    ],
+    "usedGearIds": [
+      "titanium-pot",
+      "dutch-oven"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove",
+      "single-burner"
+    ],
+    "steps": [
+      "玉ねぎは上下を切り落とし、十字に深く切り込みを入れる。",
+      "鍋にすべての材料を入れて蓋をし、弱火で30分煮込む。",
+      "仕上げに黒胡椒を振る。"
+    ],
+    "cookTime": "約35分",
+    "tips": "新玉ねぎでなくてもじっくり煮れば驚くほど甘くなります。",
+    "kidFriendly": true,
+    "tags": [
+      "スープ",
+      "冬",
+      "簡単"
+    ]
+  },
+  {
+    "id": "aw-gyusuji-nikomi",
+    "name": "とろとろ牛すじ煮込み（味噌仕立て）",
+    "meal": "dinner",
+    "servings": 4,
+    "difficulty": "normal",
+    "season": [
+      "winter"
+    ],
+    "calories": "約450kcal",
+    "activeTime": "20分",
+    "cleanupLevel": 2,
+    "prePrep": true,
+    "cost": "mid",
+    "description": "下茹でした牛すじを薪ストーブでコトコト煮込む、冬キャンプ最高のおつまみ。",
+    "ingredients": [
+      "牛すじ（下茹で済み） (400g)",
+      "大根 (1/3本)",
+      "こんにゃく (1枚)",
+      "長ねぎ (1本)",
+      "味噌 (大さじ3)",
+      "醤油 (大さじ1)",
+      "みりん・酒 (各大さじ2)",
+      "砂糖 (大さじ1)",
+      "水 (500ml)"
+    ],
+    "requiredGear": [
+      "深型クッカー（ポット）"
+    ],
+    "usedGearIds": [
+      "titanium-pot",
+      "dutch-oven"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove",
+      "cassette-stove"
+    ],
+    "steps": [
+      "牛すじ、乱切り大根、ちぎったこんにゃくを水と酒で煮る。",
+      "味噌・醤油・みりん・砂糖を加えて弱火で30分煮込む。",
+      "小口切りねぎを散らして七味を振る。"
+    ],
+    "cookTime": "約45分",
+    "tips": "牛すじは家で圧力鍋等で下茹でして持参すると時短になります。",
+    "kidFriendly": false,
+    "tags": [
+      "煮込み",
+      "冬",
+      "おつまみ",
+      "薪ストーブ"
+    ]
+  },
+  {
+    "id": "aw-motsuni-pork",
+    "name": "居酒屋風・豚もつ煮込み",
+    "meal": "dinner",
+    "servings": 3,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約390kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 2,
+    "prePrep": false,
+    "cost": "low",
+    "description": "市販のボイル済み豚もつを使えば簡単。寒い夜に熱燗や焼酎が進む一品。",
+    "ingredients": [
+      "ボイル豚もつ (300g)",
+      "大根 (1/4本)",
+      "人参 (1/3本)",
+      "こんにゃく (1/2枚)",
+      "生姜スライス (3枚)",
+      "味噌 (大さじ3)",
+      "醤油 (大さじ1)",
+      "酒 (大さじ2)",
+      "水 (500ml)"
+    ],
+    "requiredGear": [
+      "深型クッカー（ポット）"
+    ],
+    "usedGearIds": [
+      "titanium-pot"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove",
+      "single-burner"
+    ],
+    "steps": [
+      "もつは一度熱湯でさっと洗って臭みを取る。",
+      "鍋にすべての材料（味噌以外）を入れて20分煮る。",
+      "味噌を溶き入れてさらに10分煮込む。"
+    ],
+    "cookTime": "約35分",
+    "tips": "翌朝まで置くとさらに味が染みて絶品です。",
+    "kidFriendly": false,
+    "tags": [
+      "煮込み",
+      "冬",
+      "おつまみ"
+    ]
+  },
+  {
+    "id": "aw-minestrone-beans",
+    "name": "3種の豆入り具だくさんトマトスープ",
+    "meal": "breakfast",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約240kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "ミックスビーンズ缶でタンパク質と食物繊維が摂れるボリュームスープ。",
+    "ingredients": [
+      "ミックスビーンズ缶 (1缶)",
+      "ベーコン (50g)",
+      "玉ねぎ (1/2個)",
+      "トマト缶 (1/2缶)",
+      "水 (250ml)",
+      "コンソメ (小さじ2)",
+      "オリーブオイル (大さじ1)"
+    ],
+    "requiredGear": [
+      "深型クッカー（ポット）"
+    ],
+    "usedGearIds": [
+      "titanium-pot"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "オリーブオイルでベーコンと玉ねぎを炒める。",
+      "豆、トマト缶、水、コンソメを加えて10分煮る。",
+      "塩コショウで味を整える。"
+    ],
+    "cookTime": "約18分",
+    "tips": "パンを浸しながら食べると最高です。",
+    "kidFriendly": true,
+    "tags": [
+      "スープ",
+      "朝食",
+      "冬"
+    ]
+  },
+  {
+    "id": "aw-hakusai-cream-soup",
+    "name": "白菜とハムのトロトロクリームスープ",
+    "meal": "breakfast",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "winter"
+    ],
+    "calories": "約220kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "冬の旬・白菜が主役の優しいミルク系スープ。",
+    "ingredients": [
+      "白菜 (3枚)",
+      "ロースハム (4枚)",
+      "牛乳 (300ml)",
+      "水 (100ml)",
+      "コンソメ (小さじ1.5)",
+      "片栗粉 (小さじ2)",
+      "バター (10g)"
+    ],
+    "requiredGear": [
+      "深型クッカー（ポット）"
+    ],
+    "usedGearIds": [
+      "titanium-pot"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "ざく切り白菜とハムをバターでしんなりするまで炒める。",
+      "水とコンソメを加えて5分煮る。",
+      "牛乳と水溶き片栗粉を加えてとろみをつける。"
+    ],
+    "cookTime": "約15分",
+    "tips": "粉チーズを振るとコクがアップします。",
+    "kidFriendly": true,
+    "tags": [
+      "スープ",
+      "朝食",
+      "冬"
+    ]
+  },
+  {
+    "id": "aw-shiitake-egg-soup",
+    "name": "しいたけと春雨の中華スープ",
+    "meal": "lunch",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約140kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "秋の味覚しいたけの旨味と春雨のツルッとした食感が嬉しいスープ。",
+    "ingredients": [
+      "しいたけ (3枚)",
+      "春雨 (30g)",
+      "卵 (1個)",
+      "鶏ガラスープの素 (小さじ2)",
+      "醤油 (小さじ1)",
+      "水 (500ml)",
+      "ごま油 (少々)"
+    ],
+    "requiredGear": [
+      "深型クッカー（ポット）"
+    ],
+    "usedGearIds": [
+      "titanium-pot"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "薄切りしいたけをスープで煮る。",
+      "春雨を加えて柔らかくなったら醤油を加える。",
+      "溶き卵を流し入れ、ごま油を垂らす。"
+    ],
+    "cookTime": "約12分",
+    "tips": "春雨はハサミで切っておくと食べやすいです。",
+    "kidFriendly": true,
+    "tags": [
+      "スープ",
+      "秋",
+      "時短"
+    ]
+  },
+  {
+    "id": "aw-burlap-potaufeu",
+    "name": "ソーセージとゴロゴロ根菜のポトフ",
+    "meal": "dinner",
+    "servings": 4,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約350kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "大きめに切った野菜とソーセージをコンソメで煮込むだけ。寒い日の定番。",
+    "ingredients": [
+      "フランクフルトまたはソーセージ (1袋)",
+      "じゃがいも (2個)",
+      "人参 (1本)",
+      "玉ねぎ (1個)",
+      "キャベツ (1/4個)",
+      "コンソメ (2個)",
+      "ローリエ (1枚)",
+      "水 (800ml)"
+    ],
+    "requiredGear": [
+      "ダッチオーブン"
+    ],
+    "usedGearIds": [
+      "dutch-oven",
+      "titanium-pot"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove",
+      "bonfire"
+    ],
+    "steps": [
+      "野菜を大きく切り、鍋にすべて入れる。",
+      "水とコンソメ、ローリエを加えて蓋をし25分煮込む。",
+      "粒マスタードを添えていただく。"
+    ],
+    "cookTime": "約35分",
+    "tips": "残り汁にカレールーを入れれば翌朝のカレーに変身します。",
+    "kidFriendly": true,
+    "tags": [
+      "スープ",
+      "冬",
+      "ファミリー"
+    ]
+  },
+  {
+    "id": "aw-tori-dashi-nabe",
+    "name": "鶏つくねと九条ねぎの和風だし鍋",
+    "meal": "dinner",
+    "servings": 3,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約380kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 2,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "ふんわり鶏つくねとたっぷりねぎの甘みをあっさりお出汁で。",
+    "ingredients": [
+      "鶏ひき肉 (250g)",
+      "長ねぎ (2本)",
+      "白菜 (1/4個)",
+      "えのき (1袋)",
+      "白だし (80ml)",
+      "水 (700ml)",
+      "おろし生姜 (小さじ1)"
+    ],
+    "requiredGear": [
+      "浅型クッカー（鍋）"
+    ],
+    "usedGearIds": [
+      "bottom-wide-cooker"
+    ],
+    "usedHeatSourceIds": [
+      "cassette-stove",
+      "wood-stove"
+    ],
+    "steps": [
+      "ひき肉に生姜と塩少々を混ぜておく。",
+      "白だしを沸かし、つくねを一口大にして落とす。",
+      "白菜・えのき・斜め切りのねぎを加えて煮る。"
+    ],
+    "cookTime": "約25分",
+    "tips": "柚子皮や七味を添えると香りが一段と良くなります。",
+    "kidFriendly": true,
+    "tags": [
+      "鍋",
+      "冬",
+      "和食"
+    ]
+  },
+  {
+    "id": "aw-tanmen-soup",
+    "name": "野菜たっぷりタンメン風スープ",
+    "meal": "lunch",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約180kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "野菜炒めの旨味が溶け出した塩スープ。おにぎりのお供に最適。",
+    "ingredients": [
+      "カット野菜（炒め物用） (1袋)",
+      "豚こま肉 (100g)",
+      "鶏ガラスープの素 (大さじ1)",
+      "塩 (小さじ1/2)",
+      "ごま油 (大さじ1)",
+      "水 (500ml)",
+      "胡椒 (少々)"
+    ],
+    "requiredGear": [
+      "深型クッカー（ポット）"
+    ],
+    "usedGearIds": [
+      "titanium-pot"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "ごま油で豚肉とカット野菜を強火で炒める。",
+      "水と鶏ガラスープの素、塩を加えてひと煮立ちさせる。",
+      "胡椒をたっぷり振る。"
+    ],
+    "cookTime": "約12分",
+    "tips": "包丁いらずで野菜がしっかり摂れます。",
+    "kidFriendly": true,
+    "tags": [
+      "スープ",
+      "ランチ",
+      "時短"
+    ]
+  },
+  {
+    "id": "aw-gobo-potage",
+    "name": "香ばしごぼうの和風ポタージュ",
+    "meal": "breakfast",
+    "servings": 2,
+    "difficulty": "normal",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約210kcal",
+    "activeTime": "20分",
+    "cleanupLevel": 2,
+    "prePrep": false,
+    "cost": "low",
+    "description": "ごぼうの豊かな香りと牛乳のまろやかさが大人の朝にぴったり。",
+    "ingredients": [
+      "ごぼう (1/2本)",
+      "玉ねぎ (1/2個)",
+      "バター (15g)",
+      "水 (200ml)",
+      "牛乳 (200ml)",
+      "白だし (大さじ1)"
+    ],
+    "requiredGear": [
+      "深型クッカー（ポット）"
+    ],
+    "usedGearIds": [
+      "titanium-pot"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "薄切りごぼうと玉ねぎをバターでじっくり炒める。",
+      "水と白だしで柔らかくなるまで煮て、フォーク等で潰す。",
+      "牛乳を加えて温め、黒胡椒を振る。"
+    ],
+    "cookTime": "約25分",
+    "tips": "ごぼうの食感が少し残るくらいでも美味しいです。",
+    "kidFriendly": true,
+    "tags": [
+      "スープ",
+      "秋",
+      "冬",
+      "和風"
+    ]
+  },
+  {
+    "id": "aw-cheese-fondue-soup",
+    "name": "カマンベール丸ごとチーズ鍋",
+    "meal": "dinner",
+    "servings": 3,
+    "difficulty": "easy",
+    "season": [
+      "winter"
+    ],
+    "calories": "約620kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 2,
+    "prePrep": false,
+    "cost": "high",
+    "description": "鍋の真ん中にカマンベールを丸ごとイン！とろけたチーズを絡めて食べる冬鍋。",
+    "ingredients": [
+      "カマンベールチーズ (1個)",
+      "ベーコン (100g)",
+      "ブロッコリー (1/2株)",
+      "じゃがいも (2個)",
+      "ミニトマト (6個)",
+      "コンソメスープ (400ml)",
+      "バゲット (適量)"
+    ],
+    "requiredGear": [
+      "浅型クッカー（鍋）"
+    ],
+    "usedGearIds": [
+      "bottom-wide-cooker",
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "cassette-stove",
+      "wood-stove"
+    ],
+    "steps": [
+      "コンソメスープでじゃがいも、ベーコン、ブロッコリーを煮る。",
+      "中央に切れ目を入れたカマンベールチーズを乗せる。",
+      "蓋をしてチーズがとろけたら、具材やバゲットに絡めていただく。"
+    ],
+    "cookTime": "約25分",
+    "tips": "白ワインがあるとさらに雰囲気が出ます。",
+    "kidFriendly": true,
+    "tags": [
+      "鍋",
+      "冬",
+      "チーズ",
+      "パーティー"
+    ]
+  },
+  {
+    "id": "aw-soboro-daikon-soup",
+    "name": "鶏そぼろと大根のとろみあんかけスープ",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約260kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "とろみをつけた和風だしが冷えた体に染みわたる優しいおかずスープ。",
+    "ingredients": [
+      "大根 (1/4本)",
+      "鶏ひき肉 (100g)",
+      "おろし生姜 (小さじ1)",
+      "麺つゆ (50ml)",
+      "水 (400ml)",
+      "片栗粉 (大さじ1)"
+    ],
+    "requiredGear": [
+      "深型クッカー（ポット）"
+    ],
+    "usedGearIds": [
+      "titanium-pot"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner",
+      "wood-stove"
+    ],
+    "steps": [
+      "いちょう切りの大根と鶏ひき肉、麺つゆ、水、生姜を入れて煮る。",
+      "大根が透き通ったら水溶き片栗粉でとろみをつける。"
+    ],
+    "cookTime": "約20分",
+    "tips": "ゆず胡椒を少し添えると大人味になります。",
+    "kidFriendly": true,
+    "tags": [
+      "スープ",
+      "冬",
+      "和食"
+    ]
+  },
+  {
+    "id": "aw-bouillabaisse-camp",
+    "name": "魚介の旨味凝縮・キャンプブイヤベース",
+    "meal": "dinner",
+    "servings": 4,
+    "difficulty": "normal",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約390kcal",
+    "activeTime": "20分",
+    "cleanupLevel": 2,
+    "prePrep": false,
+    "cost": "high",
+    "description": "白身魚とエビ、あさりの出汁が溶け出した豪華な地中海風魚介鍋。",
+    "ingredients": [
+      "タラなど白身魚 (2切れ)",
+      "有頭エビ (4尾)",
+      "あさり (200g)",
+      "玉ねぎ (1個)",
+      "トマト缶 (1缶)",
+      "ニンニク (1片)",
+      "白ワイン (50ml)",
+      "水 (400ml)",
+      "オリーブオイル (大さじ2)"
+    ],
+    "requiredGear": [
+      "浅型クッカー（鍋）"
+    ],
+    "usedGearIds": [
+      "bottom-wide-cooker",
+      "dutch-oven"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove",
+      "cassette-stove"
+    ],
+    "steps": [
+      "オリーブオイルでニンニクと玉ねぎを炒める。",
+      "魚介と白ワインを入れて蓋をし蒸し焼きにする。",
+      "トマト缶と水を加えて15分煮込み、塩コショウで整える。"
+    ],
+    "cookTime": "約30分",
+    "tips": "残ったスープにパスタやご飯を入れると極上の〆になります。",
+    "kidFriendly": true,
+    "tags": [
+      "鍋",
+      "冬",
+      "魚介",
+      "洋風"
+    ]
+  },
+  {
+    "id": "aw-kani-nabe",
+    "name": "贅沢・かにすき鍋",
+    "meal": "dinner",
+    "servings": 4,
+    "difficulty": "easy",
+    "season": [
+      "winter"
+    ],
+    "calories": "約350kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 2,
+    "prePrep": false,
+    "cost": "high",
+    "description": "冬の特別なキャンプに。カニの出汁が出たスープは最後の一滴まで絶品。",
+    "ingredients": [
+      "ボイルまたは生カニ（鍋用カット） (500g)",
+      "白菜 (1/4個)",
+      "長ねぎ (1本)",
+      "豆腐 (1丁)",
+      "春菊 (1/2束)",
+      "白だし (100ml)",
+      "水 (800ml)"
+    ],
+    "requiredGear": [
+      "浅型クッカー（鍋）"
+    ],
+    "usedGearIds": [
+      "bottom-wide-cooker"
+    ],
+    "usedHeatSourceIds": [
+      "cassette-stove",
+      "wood-stove"
+    ],
+    "steps": [
+      "白だしと水を沸かし、野菜と豆腐を入れる。",
+      "カニを加えて火が通ったら完成。"
+    ],
+    "cookTime": "約20分",
+    "tips": "〆はカニ雑炊で決まりです。",
+    "kidFriendly": true,
+    "tags": [
+      "鍋",
+      "冬",
+      "魚介",
+      "贅沢"
+    ]
+  },
+  {
+    "id": "aw-corn-bacon-chowder",
+    "name": "コーンとさつまいもの濃厚チャウダー",
+    "meal": "breakfast",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約290kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "コーン缶とさつまいもの自然な甘みが子どもに大人気の朝スープ。",
+    "ingredients": [
+      "コーンクリーム缶 (1缶)",
+      "さつまいも (1/2本)",
+      "ベーコン (50g)",
+      "牛乳 (200ml)",
+      "コンソメ (小さじ1)",
+      "バター (10g)"
+    ],
+    "requiredGear": [
+      "深型クッカー（ポット）"
+    ],
+    "usedGearIds": [
+      "titanium-pot"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "バターで角切りのさつまいもとベーコンを炒める。",
+      "コーンクリーム缶、牛乳、コンソメを加えてさつまいもが柔らかくなるまで弱火で煮る。"
+    ],
+    "cookTime": "約18分",
+    "tips": "焦げやすいので弱火で混ぜながら温めてください。",
+    "kidFriendly": true,
+    "tags": [
+      "スープ",
+      "秋",
+      "冬",
+      "朝食",
+      "子供喜ぶ"
+    ]
+  },
+  {
+    "id": "aw-shabu-shabu-negimaki",
+    "name": "ねぎたっぷり豚しゃぶ鍋",
+    "meal": "dinner",
+    "servings": 3,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約420kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "細切りにした長ねぎを豚肉で巻いて食べる、さっぱりヘルシーな冬鍋。",
+    "ingredients": [
+      "豚ロースしゃぶしゃぶ用 (300g)",
+      "長ねぎ (2本)",
+      "水菜 (1袋)",
+      "だし昆布 (10cm)",
+      "ポン酢・ごまだれ (適量)"
+    ],
+    "requiredGear": [
+      "浅型クッカー（鍋）"
+    ],
+    "usedGearIds": [
+      "bottom-wide-cooker"
+    ],
+    "usedHeatSourceIds": [
+      "cassette-stove"
+    ],
+    "steps": [
+      "鍋に水と昆布を入れて沸かす。",
+      "斜め千切りの長ねぎと水菜をさっと煮て、しゃぶしゃぶした豚肉で巻いて食べる。"
+    ],
+    "cookTime": "約15分",
+    "tips": "ゆず胡椒やラー油で味変すると飽きずに食べられます。",
+    "kidFriendly": true,
+    "tags": [
+      "鍋",
+      "冬",
+      "ヘルシー"
+    ]
+  },
+  {
+    "id": "aw-curry-chowder",
+    "name": "ほんのりカレー風味の野菜チャウダー",
+    "meal": "breakfast",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約260kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "いつものクリームスープにカレー粉を少し足すだけで食欲をそそる一杯に。",
+    "ingredients": [
+      "ウインナー (4本)",
+      "じゃがいも (1個)",
+      "玉ねぎ (1/2個)",
+      "ミックスベジタブル (50g)",
+      "牛乳 (300ml)",
+      "コンソメ (小さじ1.5)",
+      "カレー粉 (小さじ1/2)",
+      "バター (10g)"
+    ],
+    "requiredGear": [
+      "深型クッカー（ポット）"
+    ],
+    "usedGearIds": [
+      "titanium-pot"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "バターで野菜とウインナー、カレー粉を炒める。",
+      "牛乳とコンソメを加えて具材が柔らかくなるまで煮込む。"
+    ],
+    "cookTime": "約18分",
+    "tips": "ホットサンドとの相性が抜群です。",
+    "kidFriendly": true,
+    "tags": [
+      "スープ",
+      "朝食",
+      "冬"
+    ]
+  },
+  {
+    "id": "aw-dumpling-kimchi-soup",
+    "name": "冷凍餃子とキムチのピリ辛スープ",
+    "meal": "lunch",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約340kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "冷凍餃子を凍ったまま入れるだけ！ランチにも夜食にも嬉しい満足スープ。",
+    "ingredients": [
+      "冷凍餃子 (8個)",
+      "白菜キムチ (80g)",
+      "ニラ (1/3束)",
+      "鶏ガラスープの素 (小さじ2)",
+      "水 (500ml)",
+      "ごま油 (少々)"
+    ],
+    "requiredGear": [
+      "深型クッカー（ポット）"
+    ],
+    "usedGearIds": [
+      "titanium-pot"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "鶏ガラスープを沸かし、冷凍餃子とキムチを入れて5分煮る。",
+      "ニラとごま油を加えて完成。"
+    ],
+    "cookTime": "約10分",
+    "tips": "溶き卵を加えてもマイルドで美味しいです。",
+    "kidFriendly": true,
+    "tags": [
+      "スープ",
+      "時短",
+      "冬"
+    ]
+  },
+  {
+    "id": "aw-nappa-meatball-soup",
+    "name": "肉団子と白菜の春雨スープ",
+    "meal": "dinner",
+    "servings": 3,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約310kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "市販の肉団子を使えば超時短。春雨入りで食べ応えも十分。",
+    "ingredients": [
+      "市販の鶏肉団子 (10個)",
+      "白菜 (3枚)",
+      "春雨 (40g)",
+      "鶏ガラスープの素 (大さじ1)",
+      "醤油 (小さじ2)",
+      "水 (700ml)",
+      "おろし生姜 (小さじ1)"
+    ],
+    "requiredGear": [
+      "深型クッカー（ポット）"
+    ],
+    "usedGearIds": [
+      "titanium-pot"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner",
+      "wood-stove"
+    ],
+    "steps": [
+      "スープを沸かし、白菜の芯と肉団子を入れて煮る。",
+      "葉と春雨、生姜を加えて5分煮込む。"
+    ],
+    "cookTime": "約15分",
+    "tips": "黒胡椒を振ると味が引き締まります。",
+    "kidFriendly": true,
+    "tags": [
+      "スープ",
+      "時短",
+      "ファミリー"
+    ]
+  },
+  {
+    "id": "aw-mushroom-consomme",
+    "name": "4種きのこの香り高いコンソメスープ",
+    "meal": "breakfast",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn"
+    ],
+    "calories": "約90kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "秋のきのこをたっぷり使った、低カロリーで旨味たっぷりの朝スープ。",
+    "ingredients": [
+      "しめじ・舞茸・エリンギ・えのき (各1/2パック)",
+      "ベーコン (40g)",
+      "コンソメ (小さじ2)",
+      "水 (450ml)",
+      "オリーブオイル (小さじ2)",
+      "パセリ (適量)"
+    ],
+    "requiredGear": [
+      "深型クッカー（ポット）"
+    ],
+    "usedGearIds": [
+      "titanium-pot"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "オリーブオイルでベーコンときのこを焼き色がつくまでしっかり炒める。",
+      "水とコンソメを加えて5分煮る。"
+    ],
+    "cookTime": "約15分",
+    "tips": "きのこは洗わずに汚れを拭き取り、最初にしっかり焼くと香ばしくなります。",
+    "kidFriendly": true,
+    "tags": [
+      "スープ",
+      "秋",
+      "ヘルシー"
+    ]
+  },
+  {
+    "id": "aw-ankou-nabe-easy",
+    "name": "あんこう鍋風・味噌仕立て",
+    "meal": "dinner",
+    "servings": 3,
+    "difficulty": "normal",
+    "season": [
+      "winter"
+    ],
+    "calories": "約380kcal",
+    "activeTime": "20分",
+    "cleanupLevel": 2,
+    "prePrep": false,
+    "cost": "high",
+    "description": "スーパーで買えるあんこう切身セットで作る、冬ならではの濃厚魚介鍋。",
+    "ingredients": [
+      "あんこう鍋用切身 (300g)",
+      "白菜 (1/4個)",
+      "長ねぎ (1本)",
+      "豆腐 (1丁)",
+      "春菊 (1/2束)",
+      "味噌 (大さじ3)",
+      "酒 (大さじ2)",
+      "だし汁 (600ml)"
+    ],
+    "requiredGear": [
+      "浅型クッカー（鍋）"
+    ],
+    "usedGearIds": [
+      "bottom-wide-cooker"
+    ],
+    "usedHeatSourceIds": [
+      "cassette-stove",
+      "wood-stove"
+    ],
+    "steps": [
+      "だし汁に酒と味噌の半分を溶かし、あんこうの硬い部分と白菜の芯を煮る。",
+      "残りの具材と味噌を加えてさらに煮込む。"
+    ],
+    "cookTime": "約25分",
+    "tips": "あん肝があればスープに少し溶かすと絶品です。",
+    "kidFriendly": false,
+    "tags": [
+      "鍋",
+      "冬",
+      "魚介"
+    ]
   }
 ]

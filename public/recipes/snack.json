@@ -2634,5 +2634,1640 @@
       "デザート",
       "甘い"
     ]
+  },
+  {
+    "id": "aw-oven-baked-apple",
+    "name": "薪ストーブのオーブンでまるごと焼きりんご",
+    "meal": "dessert",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約220kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "くり抜いたりんごにバターと砂糖・シナモンを詰めてオーブンで焼く冬の定番スイーツ！",
+    "ingredients": [
+      "りんご（紅玉やふじ） (2個)",
+      "バター (20g)",
+      "砂糖（きび砂糖や黒糖） (大さじ2)",
+      "シナモンパウダー (適量)",
+      "バニラアイス（お好みで） (適量)"
+    ],
+    "requiredGear": [
+      "薪ストーブのオーブン",
+      "ダッチオーブン"
+    ],
+    "usedGearIds": [
+      "skillet",
+      "dutch-oven"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove",
+      "bonfire"
+    ],
+    "steps": [
+      "りんごの芯を底を貫通させないようにくり抜く。",
+      "穴にバター・砂糖・シナモンを詰め、スキレットまたはホイルに包んで並べる。",
+      "薪ストーブのオーブンで30〜40分、皮が破れて柔らかくなるまで焼く。"
+    ],
+    "cookTime": "約45分",
+    "tips": "熱々の焼きりんごに冷たいバニラアイスを乗せると至福のデザートに。",
+    "kidFriendly": true,
+    "tags": [
+      "オーブン",
+      "薪ストーブ",
+      "デザート",
+      "秋",
+      "冬"
+    ]
+  },
+  {
+    "id": "aw-oven-apple-crumble",
+    "name": "サクサクとろ〜り！アップルクランブル",
+    "meal": "dessert",
+    "servings": 3,
+    "difficulty": "normal",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約340kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 2,
+    "prePrep": false,
+    "cost": "low",
+    "description": "りんごの上にバター・小麦粉・砂糖のそぼろを乗せてオーブンで焼く絶品英国スイーツ。",
+    "ingredients": [
+      "りんご (2個)",
+      "バター（冷えたもの） (40g)",
+      "薄力粉 (60g)",
+      "砂糖 (40g)",
+      "レモン汁 (小さじ2)",
+      "シナモン (少々)"
+    ],
+    "requiredGear": [
+      "薪ストーブのオーブン",
+      "スキレット"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove"
+    ],
+    "steps": [
+      "薄切りりんごをスキレットに入れ、砂糖大さじ1とレモン汁を絡める。",
+      "ボウルで薄力粉・残りの砂糖・角切りバターを指で擦り合わせてそぼろ状にする。",
+      "りんごの上にそぼろを乗せ、薪ストーブのオーブンで25〜30分焼く。"
+    ],
+    "cookTime": "約40分",
+    "tips": "ビスケットを砕いて乗せればクランブル作りを省略できます。",
+    "kidFriendly": true,
+    "tags": [
+      "オーブン",
+      "薪ストーブ",
+      "デザート",
+      "秋"
+    ]
+  },
+  {
+    "id": "aw-oven-smore-dip",
+    "name": "とろけるチョコとマシュマロのスモアディップ",
+    "meal": "dessert",
+    "servings": 4,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約320kcal",
+    "activeTime": "5分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "スキレットにチョコとマシュマロを並べてオーブンで焼くだけ！クラッカーでディップ。",
+    "ingredients": [
+      "板チョコ (2枚)",
+      "マシュマロ (1袋)",
+      "クラッカーやビスケット (適量)"
+    ],
+    "requiredGear": [
+      "薪ストーブのオーブン",
+      "スキレット"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove",
+      "single-burner"
+    ],
+    "steps": [
+      "スキレットに割った板チョコを敷き詰め、上に隙間なくマシュマロを並べる。",
+      "薪ストーブのオーブンで5〜8分、マシュマロにこんがり焼き色がつくまで焼く。",
+      "クラッカーですくって食べる。"
+    ],
+    "cookTime": "約10分",
+    "tips": "焼きすぎるとマシュマロが焦げるのでこまめに覗いてください。",
+    "kidFriendly": true,
+    "tags": [
+      "オーブン",
+      "薪ストーブ",
+      "デザート",
+      "子供喜ぶ"
+    ]
+  },
+  {
+    "id": "aw-oven-basque-cheesecake",
+    "name": "メスティン＆オーブンでバスク風チーズケーキ",
+    "meal": "dessert",
+    "servings": 4,
+    "difficulty": "normal",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約380kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 2,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "混ぜて型に流し込んで薪ストーブのオーブンで焼くだけ！濃厚とろける本格ケーキ。",
+    "ingredients": [
+      "クリームチーズ (200g)",
+      "生クリーム (100ml)",
+      "砂糖 (60g)",
+      "卵 (2個)",
+      "薄力粉 (大さじ1)",
+      "クッキングシート (適量)"
+    ],
+    "requiredGear": [
+      "薪ストーブのオーブン",
+      "メスティン（または耐熱型）"
+    ],
+    "usedGearIds": [
+      "mestin",
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove"
+    ],
+    "steps": [
+      "常温に戻したクリームチーズと砂糖をよく混ぜ、卵・生クリーム・薄力粉を順に加える。",
+      "クッキングシートを敷いたメスティンに流し込む。",
+      "薪ストーブのオーブンで30〜35分、表面がこんがり焦げるまで焼く。"
+    ],
+    "cookTime": "約45分",
+    "tips": "一晩クーラーボックスで冷やすとさらに濃厚で絶品になります。",
+    "kidFriendly": true,
+    "tags": [
+      "オーブン",
+      "薪ストーブ",
+      "デザート",
+      "メスティン"
+    ]
+  },
+  {
+    "id": "aw-oven-bread-pudding",
+    "name": "余ったパンで！あったかパンプディング",
+    "meal": "breakfast",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約350kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "食パンや余ったバゲットを卵液に浸してオーブンで焼く、寒い朝に嬉しい甘い朝食。",
+    "ingredients": [
+      "食パン（またはバゲット） (2枚分)",
+      "卵 (2個)",
+      "牛乳 (200ml)",
+      "砂糖 (大さじ2)",
+      "バター (10g)",
+      "レーズンやバナナ（お好みで） (適量)"
+    ],
+    "requiredGear": [
+      "薪ストーブのオーブン",
+      "スキレット"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove"
+    ],
+    "steps": [
+      "卵・牛乳・砂糖を混ぜ、一口大にちぎったパンを浸す。",
+      "バターを塗ったスキレットに入れ、薪ストーブのオーブンで20分焼く。"
+    ],
+    "cookTime": "約30分",
+    "tips": "メープルシロップや粉糖をかけるとカフェ風になります。",
+    "kidFriendly": true,
+    "tags": [
+      "オーブン",
+      "薪ストーブ",
+      "朝食",
+      "デザート"
+    ]
+  },
+  {
+    "id": "aw-oven-focaccia-garlic",
+    "name": "こねずに簡単！ローズマリーと岩塩のフォカッチャ",
+    "meal": "breakfast",
+    "servings": 4,
+    "difficulty": "normal",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約280kcal",
+    "activeTime": "20分",
+    "cleanupLevel": 2,
+    "prePrep": true,
+    "cost": "low",
+    "description": "家で生地を仕込んでクーラーボックスで発酵させ、キャンプ場のオーブンで焼くだけ！",
+    "ingredients": [
+      "強力粉 (200g)",
+      "ドライイースト (3g)",
+      "ぬるま湯 (140ml)",
+      "オリーブオイル (大さじ2)",
+      "塩 (3g)",
+      "ローズマリー・粗塩 (適量)"
+    ],
+    "requiredGear": [
+      "薪ストーブのオーブン",
+      "スキレット"
+    ],
+    "usedGearIds": [
+      "skillet",
+      "dutch-oven"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove"
+    ],
+    "steps": [
+      "ポリ袋やタッパーで材料を混ぜておき、キャンプ場に着いたらスキレットに広げる。",
+      "指で穴を開けてオリーブオイル・ローズマリー・粗塩を振る。",
+      "薪ストーブのオーブンで15〜20分焼く。"
+    ],
+    "cookTime": "約30分",
+    "tips": "シチューやアヒージョの最高のお供になります。",
+    "kidFriendly": true,
+    "tags": [
+      "オーブン",
+      "薪ストーブ",
+      "パン",
+      "下準備推奨"
+    ]
+  },
+  {
+    "id": "aw-oven-margherita-pizza",
+    "name": "薪ストーブのオーブンで本格マルゲリータピザ",
+    "meal": "lunch",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "calories": "約540kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "市販のピザ生地やナンを使えば超手軽！高温のオーブンでチーズがとろける。",
+    "ingredients": [
+      "市販のピザクラスト（またはナン） (2枚)",
+      "ピザソース（またはトマト缶） (適量)",
+      "モッツァレラチーズ (1個)",
+      "バジル（または乾燥バジル） (適量)",
+      "オリーブオイル (少々)"
+    ],
+    "requiredGear": [
+      "薪ストーブのオーブン"
+    ],
+    "usedGearIds": [
+      "iron-plate",
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove"
+    ],
+    "steps": [
+      "ピザ生地にソース・ちぎったモッツァレラ・バジルを乗せる。",
+      "薪ストーブのオーブンで8〜12分、チーズが溶けてフチがカリッとするまで焼く。"
+    ],
+    "cookTime": "約15分",
+    "tips": "焦げないように底にアルミホイルやクッキングシートを敷くと安心です。",
+    "kidFriendly": true,
+    "tags": [
+      "オーブン",
+      "薪ストーブ",
+      "ピザ",
+      "ランチ"
+    ]
+  },
+  {
+    "id": "aw-oven-quattro-pizza",
+    "name": "4種チーズとはちみつのクアトロフォルマッジ",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約610kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "とろけるチーズの塩気とたっぷりのはちみつがワインに合う大人ピザ！",
+    "ingredients": [
+      "市販のピザクラスト (2枚)",
+      "ピザ用チーズ・カマンベール・ブルーチーズ・粉チーズ (各適量)",
+      "はちみつ (大さじ2)",
+      "黒胡椒 (少々)"
+    ],
+    "requiredGear": [
+      "薪ストーブのオーブン"
+    ],
+    "usedGearIds": [
+      "iron-plate",
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove"
+    ],
+    "steps": [
+      "ピザ生地にチーズ類をたっぷり乗せる。",
+      "薪ストーブのオーブンで10分焼き、食べる直前にはちみつをたっぷりかける。"
+    ],
+    "cookTime": "約15分",
+    "tips": "くるみを砕いて乗せると食感が良くなります。",
+    "kidFriendly": false,
+    "tags": [
+      "オーブン",
+      "薪ストーブ",
+      "ピザ",
+      "おつまみ"
+    ]
+  },
+  {
+    "id": "aw-oshiruko-mochi",
+    "name": "焼きたてお餅のあったかおしるこ",
+    "meal": "dessert",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約280kcal",
+    "activeTime": "5分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "缶詰のゆであずきを温めて焼いたお餅を入れるだけ。冬の雪中・寒中キャンプの癒やし。",
+    "ingredients": [
+      "ゆであずき缶 (1缶)",
+      "水 (100〜150ml)",
+      "切り餅 (2〜4個)",
+      "塩 (ひとつまみ)"
+    ],
+    "requiredGear": [
+      "シェラカップ",
+      "深型クッカー（ポット）"
+    ],
+    "usedGearIds": [
+      "sierra-cup",
+      "titanium-pot"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove",
+      "bonfire"
+    ],
+    "steps": [
+      "餅を網やフライパン、ストーブの上でぷっくり焼く。",
+      "鍋にゆであずき・水・塩を入れて温め、焼いた餅を入れて完成。"
+    ],
+    "cookTime": "約10分",
+    "tips": "塩をひとつまみ入れると甘みが引き立ちます。",
+    "kidFriendly": true,
+    "tags": [
+      "デザート",
+      "冬",
+      "おやつ",
+      "和風"
+    ]
+  },
+  {
+    "id": "aw-hot-wine-spice",
+    "name": "シナモン＆オレンジ香るホットワイン（グリューワイン）",
+    "meal": "snack",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約160kcal",
+    "activeTime": "5分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "焚き火や薪ストーブを囲みながら飲みたい、スパイシーで甘い冬のホットカクテル。",
+    "ingredients": [
+      "赤ワイン (300ml)",
+      "オレンジ（輪切り） (2枚)",
+      "はちみつ（または砂糖） (大さじ2)",
+      "シナモンスティック（またはパウダー） (1本)",
+      "クローブ（あれば） (2粒)"
+    ],
+    "requiredGear": [
+      "シェラカップ",
+      "深型クッカー（ポット）"
+    ],
+    "usedGearIds": [
+      "sierra-cup",
+      "titanium-pot"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove",
+      "single-burner"
+    ],
+    "steps": [
+      "すべての材料を鍋に入れ、沸騰させないように弱火で5分温める。"
+    ],
+    "cookTime": "約8分",
+    "tips": "アルコールを飛ばしたければ少し沸騰させてください。りんごを入れても美味しいです。",
+    "kidFriendly": false,
+    "tags": [
+      "ドリンク",
+      "冬",
+      "おつまみ"
+    ]
+  },
+  {
+    "id": "aw-hot-amazake-ginger",
+    "name": "生姜たっぷり！ほっこりホット甘酒",
+    "meal": "snack",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約140kcal",
+    "activeTime": "5分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "飲む点滴・甘酒に生姜を効かせて、寒い日の設営後や寝る前に一杯。",
+    "ingredients": [
+      "市販の甘酒（ストレートタイプ） (300ml)",
+      "おろし生姜 (小さじ1)",
+      "きな粉（お好みで） (少々)"
+    ],
+    "requiredGear": [
+      "シェラカップ"
+    ],
+    "usedGearIds": [
+      "sierra-cup"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove",
+      "single-burner"
+    ],
+    "steps": [
+      "シェラカップに甘酒を入れて温め、おろし生姜を混ぜる。"
+    ],
+    "cookTime": "約5分",
+    "tips": "豆乳で割るとマイルドな甘酒ラテになります。",
+    "kidFriendly": true,
+    "tags": [
+      "ドリンク",
+      "冬",
+      "温活"
+    ]
+  },
+  {
+    "id": "aw-hot-chocolate-marshmallow",
+    "name": "マシュマロ浮かべる濃厚ホットチョコレート",
+    "meal": "dessert",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約240kcal",
+    "activeTime": "5分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "ミルクに板チョコを溶かすだけ！焚き火の前で子どもも大人も笑顔になる甘い一杯。",
+    "ingredients": [
+      "牛乳 (300ml)",
+      "板チョコ (1枚)",
+      "マシュマロ (4〜6個)"
+    ],
+    "requiredGear": [
+      "シェラカップ",
+      "深型クッカー（ポット）"
+    ],
+    "usedGearIds": [
+      "sierra-cup",
+      "titanium-pot"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner",
+      "wood-stove"
+    ],
+    "steps": [
+      "牛乳を沸騰直前まで温め、砕いた板チョコを加えてよく混ぜ溶かす。",
+      "カップに注ぎ、マシュマロを浮かべる。"
+    ],
+    "cookTime": "約8分",
+    "tips": "大人はラム酒やブランデーを数滴垂らすと最高です。",
+    "kidFriendly": true,
+    "tags": [
+      "ドリンク",
+      "デザート",
+      "冬",
+      "子供喜ぶ"
+    ]
+  },
+  {
+    "id": "aw-hot-apple-cider",
+    "name": "スパイス香るホットアップルサイダー",
+    "meal": "snack",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約130kcal",
+    "activeTime": "5分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "100%りんごジュースをシナモンと一緒に温めるだけのノンアルホットドリンク。",
+    "ingredients": [
+      "100%りんごジュース (300ml)",
+      "シナモンパウダー（またはスティック） (少々)",
+      "バター (5g)",
+      "レモンスライス (2枚)"
+    ],
+    "requiredGear": [
+      "シェラカップ"
+    ],
+    "usedGearIds": [
+      "sierra-cup"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove",
+      "single-burner"
+    ],
+    "steps": [
+      "すべての材料をシェラカップに入れて温めるだけ。"
+    ],
+    "cookTime": "約5分",
+    "tips": "少量のバターを落とすとアップルパイのような風味になります。",
+    "kidFriendly": true,
+    "tags": [
+      "ドリンク",
+      "秋",
+      "冬",
+      "子供喜ぶ"
+    ]
+  },
+  {
+    "id": "aw-yaki-banana-rum",
+    "name": "皮ごと焼きバナナ（チョコ＆シナモン）",
+    "meal": "dessert",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約180kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "焚き火やオーブンに放り込むだけ！皮が真っ黒になったら中はトロトロの絶品スイーツ。",
+    "ingredients": [
+      "バナナ (2本)",
+      "板チョコ（またはキャラメル） (1/2枚)",
+      "シナモンパウダー (適量)"
+    ],
+    "requiredGear": [
+      "焚き火台（またはオーブン）"
+    ],
+    "usedGearIds": [
+      "iron-plate"
+    ],
+    "usedHeatSourceIds": [
+      "bonfire",
+      "wood-stove"
+    ],
+    "steps": [
+      "バナナは皮ごと縦に1本切り込みを入れ、割ったチョコを押し込む。",
+      "網の上やオーブンで皮が真っ黒になるまで10分ほど焼く。"
+    ],
+    "cookTime": "約12分",
+    "tips": "スプーンですくって食べると手を汚さずに済みます。",
+    "kidFriendly": true,
+    "tags": [
+      "デザート",
+      "焚き火",
+      "オーブン",
+      "洗い物楽"
+    ]
+  },
+  {
+    "id": "aw-french-toast-apple-pie",
+    "name": "アップルパイ風ホットサンド",
+    "meal": "dessert",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約390kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "バターで炒めたりんごとクリームチーズを食パンで挟んで焼くサクサクデザート！",
+    "ingredients": [
+      "食パン（8枚切り） (4枚)",
+      "りんご (1/2個)",
+      "砂糖 (大さじ1.5)",
+      "バター (20g)",
+      "クリームチーズ（またはスライスチーズ） (適量)",
+      "シナモン (少々)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン",
+      "ホットサンドメーカー"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "薄切りりんごをバター10gと砂糖・シナモンでしんなりするまで炒める。",
+      "食パンにりんごとチーズを挟み、残りのバターで両面をこんがり焼く。"
+    ],
+    "cookTime": "約15分",
+    "tips": "りんごジャムを使えばさらに時短で作れます。",
+    "kidFriendly": true,
+    "tags": [
+      "デザート",
+      "秋",
+      "ホットサンド",
+      "子供喜ぶ"
+    ]
+  },
+  {
+    "id": "aw-cheese-bacon-toast",
+    "name": "ツナとコーンのクロックムッシュ風トースト",
+    "meal": "breakfast",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約420kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "薪ストーブのオーブンで焼くと、パンの耳はカリッ、チーズはとろ〜り！",
+    "ingredients": [
+      "食パン（6枚切り） (2枚)",
+      "ホワイトソース（またはマヨネーズ） (適量)",
+      "ハムまたはベーコン (2枚)",
+      "ピザ用チーズ (50g)"
+    ],
+    "requiredGear": [
+      "薪ストーブのオーブン",
+      "スキレット"
+    ],
+    "usedGearIds": [
+      "skillet",
+      "iron-plate"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove"
+    ],
+    "steps": [
+      "食パンにホワイトソース（またはマヨ）を塗り、ハムとチーズを乗せる。",
+      "薪ストーブのオーブンで8〜10分焼く。"
+    ],
+    "cookTime": "約12分",
+    "tips": "目玉焼きを乗せればクロックマダムになります。",
+    "kidFriendly": true,
+    "tags": [
+      "オーブン",
+      "薪ストーブ",
+      "朝食"
+    ]
+  },
+  {
+    "id": "aw-garlic-cheese-french-bread",
+    "name": "おつまみに最高！ガーリックチーズバゲット",
+    "meal": "snack",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約280kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "シチューや鍋のサイドメニューにも、お酒のアテにもぴったり。",
+    "ingredients": [
+      "バゲット (1/2本)",
+      "バター (20g)",
+      "おろしニンニク (小さじ1)",
+      "ピザ用チーズ (50g)",
+      "パセリ (適量)"
+    ],
+    "requiredGear": [
+      "薪ストーブのオーブン",
+      "スキレット"
+    ],
+    "usedGearIds": [
+      "skillet",
+      "iron-plate"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove",
+      "single-burner"
+    ],
+    "steps": [
+      "バゲットを斜めに切り、混ぜたバターとニンニクを塗ってチーズを乗せる。",
+      "薪ストーブのオーブン（またはホイルで蓋をしたスキレット）で8分焼く。"
+    ],
+    "cookTime": "約10分",
+    "tips": "明太子を混ぜて明太フランスにしても絶品です。",
+    "kidFriendly": true,
+    "tags": [
+      "オーブン",
+      "おつまみ",
+      "時短"
+    ]
+  },
+  {
+    "id": "aw-iso-be-yaki-mochi",
+    "name": "定番！海苔と醤油の香ばし磯辺焼き餅",
+    "meal": "snack",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約220kcal",
+    "activeTime": "5分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "焚き火や薪ストーブの天板で焼くだけでお餅がご馳走に！",
+    "ingredients": [
+      "切り餅 (4個)",
+      "醤油 (大さじ1)",
+      "焼き海苔 (2枚)"
+    ],
+    "requiredGear": [
+      "焚き火台（または網）"
+    ],
+    "usedGearIds": [
+      "iron-plate"
+    ],
+    "usedHeatSourceIds": [
+      "bonfire",
+      "wood-stove"
+    ],
+    "steps": [
+      "お餅を網やフライパンでぷっくり膨らむまで焼く。",
+      "醤油にくぐらせ、海苔を巻いていただく。"
+    ],
+    "cookTime": "約8分",
+    "tips": "クッキングシートを敷いて焼くと網にくっつきません。",
+    "kidFriendly": true,
+    "tags": [
+      "おやつ",
+      "冬",
+      "和風",
+      "時短"
+    ]
+  },
+  {
+    "id": "aw-kinako-abe-kawa-mochi",
+    "name": "きな粉と黒蜜のあべかわ餅",
+    "meal": "dessert",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約260kcal",
+    "activeTime": "5分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "焼いたお餅をお湯にさっとくぐらせてきな粉をまぶすだけ！",
+    "ingredients": [
+      "切り餅 (4個)",
+      "きな粉 (大さじ3)",
+      "砂糖 (大さじ1.5)",
+      "塩 (ひとつまみ)"
+    ],
+    "requiredGear": [
+      "焚き火台（または網）",
+      "シェラカップ"
+    ],
+    "usedGearIds": [
+      "iron-plate",
+      "sierra-cup"
+    ],
+    "usedHeatSourceIds": [
+      "bonfire",
+      "wood-stove"
+    ],
+    "steps": [
+      "お餅を焼き、一瞬だけお湯にくぐらせる。",
+      "混ぜたきな粉と砂糖・塩をたっぷりまぶす。"
+    ],
+    "cookTime": "約8分",
+    "tips": "黒蜜があればさらに本格的になります。",
+    "kidFriendly": true,
+    "tags": [
+      "デザート",
+      "冬",
+      "子供喜ぶ"
+    ]
+  },
+  {
+    "id": "aw-cheese-fondue-bread",
+    "name": "フランスパン丸ごと器！ミニチーズフォンデュ",
+    "meal": "dinner",
+    "servings": 3,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約480kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "丸いパン（ブール等）の中身をくり抜いてチーズを流し込み、オーブンで焼く！",
+    "ingredients": [
+      "丸いフランスパン（ブール等） (1個)",
+      "ピザ用チーズ (150g)",
+      "牛乳（または白ワイン） (50ml)",
+      "片栗粉 (小さじ1)",
+      "ソーセージ・ブロッコリー (適量)"
+    ],
+    "requiredGear": [
+      "薪ストーブのオーブン"
+    ],
+    "usedGearIds": [
+      "iron-plate",
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove"
+    ],
+    "steps": [
+      "パンの上部を切って中身をくり抜く（くり抜いたパンも一口大に切る）。",
+      "チーズと片栗粉、牛乳を混ぜてパンの器に入れ、薪ストーブのオーブンで15分焼く。",
+      "具材とパンをディップして食べる。"
+    ],
+    "cookTime": "約25分",
+    "tips": "器ごと食べられるので洗い物がほぼゼロになります。",
+    "kidFriendly": true,
+    "tags": [
+      "オーブン",
+      "薪ストーブ",
+      "チーズ",
+      "パーティー"
+    ]
+  },
+  {
+    "id": "aw-roasted-chestnuts",
+    "name": "秋の味覚！切り込み焼き栗",
+    "meal": "snack",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn"
+    ],
+    "calories": "約180kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "スキレットや網で転がしながら焼くホクホクの焼き栗。",
+    "ingredients": [
+      "生栗 (15〜20個)",
+      "塩 (少々)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン",
+      "焚き火台"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "bonfire",
+      "wood-stove"
+    ],
+    "steps": [
+      "栗の丸い側に包丁で深めに切り込みを入れる（破裂防止のため必須）。",
+      "スキレットに並べて蓋をし、時々転がしながら弱火で20分焼く。"
+    ],
+    "cookTime": "約25分",
+    "tips": "※必ず切り込みを入れてから焼いてください。破裂すると危険です。",
+    "kidFriendly": true,
+    "tags": [
+      "おやつ",
+      "秋",
+      "焚き火"
+    ]
+  },
+  {
+    "id": "aw-sweet-potato-cheese-ball",
+    "name": "さつまいもとチーズのもちもちいももち",
+    "meal": "snack",
+    "servings": 2,
+    "difficulty": "normal",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約280kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 2,
+    "prePrep": false,
+    "cost": "low",
+    "description": "つぶしたさつまいもに片栗粉を混ぜて焼く、もちもち甘いおやつ。",
+    "ingredients": [
+      "さつまいも (150g)",
+      "片栗粉 (大さじ3)",
+      "牛乳 (大さじ2)",
+      "ピザ用チーズ (40g)",
+      "バター (15g)",
+      "砂糖・醤油 (各大さじ1)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン",
+      "深型クッカー（ポット）"
+    ],
+    "usedGearIds": [
+      "skillet",
+      "titanium-pot"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "さつまいもを茹でて潰し、片栗粉・牛乳を混ぜてチーズを包み平たく丸める。",
+      "バターで両面焼き、砂糖と醤油を絡める。"
+    ],
+    "cookTime": "約25分",
+    "tips": "じゃがいもで作っても同じようにもちもちになります。",
+    "kidFriendly": true,
+    "tags": [
+      "おやつ",
+      "秋",
+      "子供喜ぶ"
+    ]
+  },
+  {
+    "id": "aw-smoked-nuts-mixed",
+    "name": "おつまみの定番！ミックスナッツの即席燻製",
+    "meal": "snack",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約250kcal",
+    "activeTime": "5分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "素焼きミックスナッツを10分燻すだけでバーのような本格おつまみに！",
+    "ingredients": [
+      "素焼きミックスナッツ (100g)",
+      "塩 (少々)",
+      "燻製チップ (一握り)"
+    ],
+    "requiredGear": [
+      "メスティン",
+      "アルミホイル"
+    ],
+    "usedGearIds": [
+      "mestin"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "メスティンの底にホイルとチップを置き、底網の上のアルミ皿にナッツを広げる。",
+      "蓋をして煙が出たら弱火で8〜10分燻す。"
+    ],
+    "cookTime": "約12分",
+    "tips": "燻製後少し冷ますとカリッと香ばしくなります。",
+    "kidFriendly": false,
+    "tags": [
+      "燻製",
+      "おつまみ",
+      "メスティン"
+    ]
+  },
+  {
+    "id": "aw-garlic-shrimp-crackers",
+    "name": "クリームチーズとねぎ塩クラッカーおつまみ",
+    "meal": "snack",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "calories": "約210kcal",
+    "activeTime": "5分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "火を使わない！混ぜてクラッカーに乗せるだけの1分スピードおつまみ。",
+    "ingredients": [
+      "クリームチーズ (100g)",
+      "長ねぎみじん切り (1/3本)",
+      "ごま油 (小さじ1)",
+      "鶏ガラスープの素 (小さじ1/2)",
+      "黒胡椒・クラッカー (適量)"
+    ],
+    "requiredGear": [
+      "シェラカップ"
+    ],
+    "usedGearIds": [
+      "sierra-cup"
+    ],
+    "usedHeatSourceIds": [],
+    "steps": [
+      "柔らかくしたクリームチーズにねぎ・ごま油・鶏ガラスープ・黒胡椒を混ぜる。",
+      "クラッカーに乗せていただく。"
+    ],
+    "cookTime": "約5分",
+    "tips": "わさび醤油やおかかを混ぜても美味しいです。",
+    "kidFriendly": false,
+    "tags": [
+      "おつまみ",
+      "時短",
+      "火を使わない"
+    ]
+  },
+  {
+    "id": "aw-bacon-wrapped-mochi",
+    "name": "甘辛！餅のベーコン巻きチーズ焼き",
+    "meal": "snack",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約340kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "居酒屋の定番メニュー。お餅とベーコンと醤油の香りがたまりません。",
+    "ingredients": [
+      "切り餅 (3個)",
+      "ハーフベーコン (6枚)",
+      "スライスチーズ (3枚)",
+      "醤油・みりん (各大さじ1)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "半分に切った切り餅にチーズを乗せ、ベーコンで巻く。",
+      "巻き終わりを下にしてスキレットで焼き、餅が柔らかくなったら醤油とみりんを絡める。"
+    ],
+    "cookTime": "約12分",
+    "tips": "大葉を一緒に巻いてもさっぱりして美味しいです。",
+    "kidFriendly": true,
+    "tags": [
+      "おつまみ",
+      "冬",
+      "子供喜ぶ"
+    ]
+  },
+  {
+    "id": "aw-fried-camembert-honey",
+    "name": "カマンベールのベーコン巻き焼き（はちみつ掛け）",
+    "meal": "snack",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約390kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "丸ごとカマンベールにベーコンを巻いて焼くだけ！切った瞬間とろけ出す。",
+    "ingredients": [
+      "カマンベールチーズ (1個)",
+      "ロングベーコン (4〜5枚)",
+      "はちみつ・黒胡椒 (適量)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン",
+      "薪ストーブのオーブン"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove",
+      "single-burner"
+    ],
+    "steps": [
+      "カマンベールにベーコンを十字に巻きつける。",
+      "スキレットで両面をカリッと焼くか、オーブンで12分焼く。",
+      "はちみつと黒胡椒をかけていただく。"
+    ],
+    "cookTime": "約15分",
+    "tips": "バゲットやクラッカーを添えてお召し上がりください。",
+    "kidFriendly": false,
+    "tags": [
+      "オーブン",
+      "おつまみ",
+      "チーズ"
+    ]
+  },
+  {
+    "id": "aw-grilled-edamame-garlic",
+    "name": "やみつき！焼き枝豆のガーリックバター醤油",
+    "meal": "snack",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "calories": "約180kcal",
+    "activeTime": "5分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "冷凍枝豆をサッと炒めるだけ！香ばしい焦げ目がビールに最高。",
+    "ingredients": [
+      "冷凍枝豆（解凍済み） (1袋)",
+      "バター (15g)",
+      "おろしニンニク (小さじ1)",
+      "醤油 (小さじ2)",
+      "黒胡椒 (適量)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "スキレットにバターとニンニクを熱し、枝豆をさやごと強火で焼き色がつくまで炒める。",
+      "醤油を回し入れ、黒胡椒を振る。"
+    ],
+    "cookTime": "約8分",
+    "tips": "さやをしゃぶりながら食べるのが最高に美味しいです。",
+    "kidFriendly": true,
+    "tags": [
+      "おつまみ",
+      "時短"
+    ]
+  },
+  {
+    "id": "aw-chikuwa-cheese-mentaiko",
+    "name": "ちくわの明太マヨチーズ焼き",
+    "meal": "snack",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約220kcal",
+    "activeTime": "5分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "ちくわを縦半分に切って具を乗せて焼くだけの簡単おつまみ。",
+    "ingredients": [
+      "ちくわ (4本)",
+      "明太マヨネーズ（またはマヨ＋明太子） (大さじ2)",
+      "ピザ用チーズ (40g)",
+      "青のり (少々)"
+    ],
+    "requiredGear": [
+      "薪ストーブのオーブン",
+      "スキレット"
+    ],
+    "usedGearIds": [
+      "skillet",
+      "iron-plate"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove",
+      "single-burner"
+    ],
+    "steps": [
+      "縦半分に切ったちくわのくぼみに明太マヨとチーズを乗せる。",
+      "オーブン（または蓋をしたスキレット）でチーズが溶けるまで焼く。"
+    ],
+    "cookTime": "約8分",
+    "tips": "アルミホイルを敷くと洗い物なしです。",
+    "kidFriendly": true,
+    "tags": [
+      "オーブン",
+      "おつまみ",
+      "時短",
+      "コスパ"
+    ]
+  },
+  {
+    "id": "aw-crispy-gyoza-pizza",
+    "name": "餃子の皮でパリパリ！即席ひとくちピザ",
+    "meal": "snack",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "calories": "約260kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "余った餃子の皮が大活躍！トースター代わりに薪ストーブオーブンやフライパンで。",
+    "ingredients": [
+      "餃子の皮 (12枚)",
+      "ケチャップ（またはピザソース） (大さじ3)",
+      "ベーコンまたはサラミ (適量)",
+      "ピザ用チーズ (60g)"
+    ],
+    "requiredGear": [
+      "薪ストーブのオーブン",
+      "スキレット"
+    ],
+    "usedGearIds": [
+      "skillet",
+      "iron-plate"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove",
+      "single-burner"
+    ],
+    "steps": [
+      "スキレットに餃子の皮を並べ、ケチャップ・具材・チーズを乗せる。",
+      "オーブンまたは弱火のフライパンで底がパリッとするまで4〜5分焼く。"
+    ],
+    "cookTime": "約10分",
+    "tips": "子どもと一緒にトッピングして楽しめます。",
+    "kidFriendly": true,
+    "tags": [
+      "オーブン",
+      "おやつ",
+      "おつまみ",
+      "子供喜ぶ"
+    ]
+  },
+  {
+    "id": "aw-hot-milk-tea-chai",
+    "name": "スパイス香るキャンプ風マサラチャイ",
+    "meal": "snack",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約140kcal",
+    "activeTime": "5分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "紅茶のティーバッグとスパイス（生姜・シナモン）で体の芯から温まる極上ミルクティー。",
+    "ingredients": [
+      "紅茶ティーバッグ (2個)",
+      "水 (150ml)",
+      "牛乳 (200ml)",
+      "砂糖（またははちみつ） (大さじ1.5)",
+      "おろし生姜 (小さじ1/2)",
+      "シナモン (少々)"
+    ],
+    "requiredGear": [
+      "深型クッカー（ポット）",
+      "シェラカップ"
+    ],
+    "usedGearIds": [
+      "titanium-pot",
+      "sierra-cup"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner",
+      "wood-stove"
+    ],
+    "steps": [
+      "鍋に水とティーバッグ、生姜、シナモンを入れて濃く煮出す。",
+      "牛乳と砂糖を加えて沸騰直前まで温める。"
+    ],
+    "cookTime": "約8分",
+    "tips": "少し甘めにするのが寒い屋外では美味しいです。",
+    "kidFriendly": true,
+    "tags": [
+      "ドリンク",
+      "冬",
+      "温活"
+    ]
+  },
+  {
+    "id": "aw-butter-toast-anko",
+    "name": "名古屋風・小倉バタートースト（ホットサンドも可）",
+    "meal": "breakfast",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約380kcal",
+    "activeTime": "5分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "こんがり焼いたトーストにたっぷりのバターとつぶあん！冬の甘い朝食に。",
+    "ingredients": [
+      "食パン（厚切り） (2枚)",
+      "市販のゆであずき（またはつぶあん） (100g)",
+      "有塩バター (20g)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン",
+      "薪ストーブのオーブン"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove",
+      "single-burner"
+    ],
+    "steps": [
+      "食パンをオーブンやフライパンでこんがり焼く。",
+      "熱いパンにバターを塗り、あんこをたっぷり乗せる。"
+    ],
+    "cookTime": "約8分",
+    "tips": "塩気のある有塩バターと甘いあんこの組み合わせが最高です。",
+    "kidFriendly": true,
+    "tags": [
+      "朝食",
+      "デザート",
+      "オーブン"
+    ]
+  },
+  {
+    "id": "aw-french-toast-maple-bacon",
+    "name": "甘じょっぱさがクセになる！ベーコンフレンチトースト",
+    "meal": "breakfast",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "calories": "約480kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "甘いフレンチトーストにカリカリベーコンとメープルシロップを合わせるアメリカン朝食。",
+    "ingredients": [
+      "食パン (2枚)",
+      "卵 (1個)",
+      "牛乳 (100ml)",
+      "砂糖 (大さじ1)",
+      "ベーコン (4枚)",
+      "バター (15g)",
+      "メープルシロップ (適量)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "卵・牛乳・砂糖を混ぜた液にパンを浸す。",
+      "スキレットでベーコンをカリッと焼き、同じフライパンにバターを足してパンを焼く。",
+      "メープルシロップをかけていただく。"
+    ],
+    "cookTime": "約15分",
+    "tips": "甘みと塩気のバランスが病みつきになります。",
+    "kidFriendly": true,
+    "tags": [
+      "朝食",
+      "スキレット",
+      "子供喜ぶ"
+    ]
+  },
+  {
+    "id": "aw-marshmallow-choco-toast",
+    "name": "悪魔の焼きマシュマロ＆チョコトースト",
+    "meal": "dessert",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約390kcal",
+    "activeTime": "5分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "食パンにチョコとマシュマロを乗せてオーブンで焼くだけ！子どものテンション爆上がり。",
+    "ingredients": [
+      "食パン (2枚)",
+      "板チョコ (1枚)",
+      "マシュマロ (8〜10個)"
+    ],
+    "requiredGear": [
+      "薪ストーブのオーブン"
+    ],
+    "usedGearIds": [
+      "skillet",
+      "iron-plate"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove"
+    ],
+    "steps": [
+      "食パンに割ったチョコとマシュマロを乗せる。",
+      "薪ストーブのオーブンで5分、マシュマロが膨らんで焼き色がつくまで焼く。"
+    ],
+    "cookTime": "約8分",
+    "tips": "ピーナッツバターを塗ってから乗せるとさらに濃厚です。",
+    "kidFriendly": true,
+    "tags": [
+      "オーブン",
+      "薪ストーブ",
+      "デザート",
+      "子供喜ぶ"
+    ]
+  },
+  {
+    "id": "aw-sausage-cheese-crescent",
+    "name": "クロワッサン生地でウインナーチーズロール",
+    "meal": "breakfast",
+    "servings": 4,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約320kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "冷凍クロワッサン生地やロールパンにウインナーを挟んでオーブンで焼く焼き立てパン！",
+    "ingredients": [
+      "市販のロールパン（または冷凍クロワッサン生地） (4個)",
+      "ウインナー (4本)",
+      "ピザ用チーズ (40g)",
+      "ケチャップ・マスタード (適量)"
+    ],
+    "requiredGear": [
+      "薪ストーブのオーブン"
+    ],
+    "usedGearIds": [
+      "iron-plate",
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove"
+    ],
+    "steps": [
+      "切れ目を入れたパンにウインナーとチーズを挟む（冷凍生地なら巻いて焼く）。",
+      "薪ストーブのオーブンでこんがり焼く。"
+    ],
+    "cookTime": "約15分",
+    "tips": "キャンプ場の朝に焼きたてパンの香りが漂います。",
+    "kidFriendly": true,
+    "tags": [
+      "オーブン",
+      "薪ストーブ",
+      "朝食"
+    ]
+  },
+  {
+    "id": "aw-garlic-butter-popcorn",
+    "name": "アルミ鍋で簡単！ガーリックバターポップコーン",
+    "meal": "snack",
+    "servings": 3,
+    "difficulty": "easy",
+    "season": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "calories": "約240kcal",
+    "activeTime": "5分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "夜の焚き火タイムのお供に。出来たて熱々ポップコーン！",
+    "ingredients": [
+      "市販のアルミ鍋ポップコーン (1個)",
+      "おろしニンニク（またはガーリックパウダー） (少々)"
+    ],
+    "requiredGear": [
+      "焚き火台（またはシングルバーナー）"
+    ],
+    "usedGearIds": [],
+    "usedHeatSourceIds": [
+      "bonfire",
+      "single-burner"
+    ],
+    "steps": [
+      "コンロや焚き火の上で揺すりながら加熱する。",
+      "ポンポン弾ける音が止まったら火から下ろし、ガーリックパウダーを振る。"
+    ],
+    "cookTime": "約5分",
+    "tips": "黒胡椒をたっぷり振ると大人の味になります。",
+    "kidFriendly": true,
+    "tags": [
+      "おやつ",
+      "おつまみ",
+      "時短",
+      "洗い物楽"
+    ]
   }
 ]

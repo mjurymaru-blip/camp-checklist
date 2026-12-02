@@ -1295,5 +1295,2147 @@
     ],
     "cookTime": "約15分（揚げ時間）",
     "tips": "冷凍コロッケを持っていくのも賢い選択です。"
+  },
+  {
+    "id": "aw-oven-roast-chicken",
+    "name": "薪ストーブのオーブンで丸鶏ハーブロースト",
+    "meal": "dinner",
+    "servings": 4,
+    "difficulty": "normal",
+    "season": [
+      "autumn",
+      "winter",
+      "christmas"
+    ],
+    "calories": "約750kcal",
+    "activeTime": "25分",
+    "cleanupLevel": 2,
+    "prePrep": true,
+    "cost": "high",
+    "description": "薪ストーブのオーブンを活かした冬キャンプの主役！皮はパリパリ、中はジューシー。",
+    "ingredients": [
+      "鶏もも肉（骨付き）または丸鶏 (4本/1羽)",
+      "じゃがいも (2個)",
+      "人参 (1本)",
+      "ニンニク (3片)",
+      "ローズマリー (2本)",
+      "塩 (小さじ2)",
+      "オリーブオイル (大さじ2)"
+    ],
+    "requiredGear": [
+      "薪ストーブのオーブン",
+      "スキレット（または耐熱皿）"
+    ],
+    "usedGearIds": [
+      "skillet",
+      "iron-plate"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove"
+    ],
+    "steps": [
+      "鶏肉に塩・ニンニク・オリーブオイル・ハーブをしっかり揉み込む。",
+      "スキレットにカットした野菜と鶏肉を並べる。",
+      "温めた薪ストーブのオーブンに入れ、40〜50分じっくり焼く。"
+    ],
+    "cookTime": "約1時間10分",
+    "tips": "焼き途中で肉汁をスプーンで回しかけると照りが出て美味しくなります。",
+    "kidFriendly": true,
+    "tags": [
+      "オーブン",
+      "薪ストーブ",
+      "冬",
+      "豪華"
+    ]
+  },
+  {
+    "id": "aw-oven-meatloaf",
+    "name": "たっぷり野菜のジューシーミートローフ",
+    "meal": "dinner",
+    "servings": 4,
+    "difficulty": "normal",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約580kcal",
+    "activeTime": "25分",
+    "cleanupLevel": 2,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "オーブンで焼くだけでご馳走感満点。切り分けてみんなでシェアできる肉料理。",
+    "ingredients": [
+      "合い挽き肉 (400g)",
+      "玉ねぎ (1個)",
+      "パン粉 (1/2カップ)",
+      "卵 (1個)",
+      "ミックスベジタブル (50g)",
+      "ケチャップ・ウスターソース (各大さじ2)",
+      "塩コショウ (適量)"
+    ],
+    "requiredGear": [
+      "薪ストーブのオーブン",
+      "耐熱型またはメスティン"
+    ],
+    "usedGearIds": [
+      "mestin",
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove"
+    ],
+    "steps": [
+      "みじん切り玉ねぎを炒め、冷ましてからひき肉・パン粉・卵・塩コショウとよく練る。",
+      "耐熱容器（メスティン等）に空気を抜きながら詰める。",
+      "薪ストーブのオーブンで30〜40分焼き、ケチャップソースをかける。"
+    ],
+    "cookTime": "約55分",
+    "tips": "中にゆで卵を丸ごと入れると断面が映えます。",
+    "kidFriendly": true,
+    "tags": [
+      "オーブン",
+      "薪ストーブ",
+      "冬",
+      "ファミリー"
+    ]
+  },
+  {
+    "id": "aw-oven-lasagna",
+    "name": "薪ストーブで熱々ミートラザニア",
+    "meal": "dinner",
+    "servings": 4,
+    "difficulty": "normal",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約620kcal",
+    "activeTime": "25分",
+    "cleanupLevel": 2,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "市販のミートソースとホワイトソースで簡単！オーブンでチーズをこんがり焼く。",
+    "ingredients": [
+      "ラザニアシート（下茹で不要タイプ） (6枚)",
+      "市販のミートソース (1袋)",
+      "市販のホワイトソース (1缶)",
+      "ピザ用チーズ (120g)",
+      "パセリ (適量)"
+    ],
+    "requiredGear": [
+      "薪ストーブのオーブン",
+      "スキレット（または耐熱皿）"
+    ],
+    "usedGearIds": [
+      "skillet",
+      "iron-plate"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove"
+    ],
+    "steps": [
+      "スキレットにミートソース、ラザニアシート、ホワイトソースを交互に重ねる。",
+      "一番上にチーズをたっぷり乗せる。",
+      "薪ストーブのオーブンで20〜25分、表面に焼き色がつくまで焼く。"
+    ],
+    "cookTime": "約35分",
+    "tips": "シートがソースにしっかり浸るようにすると硬くなりません。",
+    "kidFriendly": true,
+    "tags": [
+      "オーブン",
+      "薪ストーブ",
+      "冬",
+      "チーズ"
+    ]
+  },
+  {
+    "id": "aw-oven-shepherds-pie",
+    "name": "イギリス風シェパーズパイ",
+    "meal": "dinner",
+    "servings": 4,
+    "difficulty": "normal",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約540kcal",
+    "activeTime": "25分",
+    "cleanupLevel": 2,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "炒めたひき肉の上にマッシュポテトとチーズを乗せてオーブンで焼くほっこり料理。",
+    "ingredients": [
+      "合い挽き肉 (300g)",
+      "玉ねぎ (1個)",
+      "じゃがいも (3個)",
+      "バター (20g)",
+      "牛乳 (50ml)",
+      "ケチャップ・ウスターソース (各大さじ2)",
+      "ピザ用チーズ (80g)"
+    ],
+    "requiredGear": [
+      "薪ストーブのオーブン",
+      "スキレット"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove"
+    ],
+    "steps": [
+      "じゃがいもを茹でて潰し、バターと牛乳を混ぜてマッシュポテトを作る。",
+      "スキレットで玉ねぎとひき肉を炒め、ソースで味付けする。",
+      "肉の上にマッシュポテトとチーズを乗せ、薪ストーブのオーブンで15〜20分焼く。"
+    ],
+    "cookTime": "約45分",
+    "tips": "ポテトの表面にフォークで筋をつけると焼き色が綺麗につきます。",
+    "kidFriendly": true,
+    "tags": [
+      "オーブン",
+      "薪ストーブ",
+      "冬",
+      "洋風"
+    ]
+  },
+  {
+    "id": "aw-oven-spareribs-marmalade",
+    "name": "マーマレード香るオーブンスペアリブ",
+    "meal": "dinner",
+    "servings": 4,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約680kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 2,
+    "prePrep": true,
+    "cost": "high",
+    "description": "漬け込んで薪ストーブのオーブンに入れるだけ。照り照りで骨からホロッと外れる！",
+    "ingredients": [
+      "豚スペアリブ (600g)",
+      "マーマレードジャム (大さじ4)",
+      "醤油 (大さじ4)",
+      "ニンニクすりおろし (1片)",
+      "酒 (大さじ2)"
+    ],
+    "requiredGear": [
+      "薪ストーブのオーブン",
+      "耐熱皿または鉄鍋"
+    ],
+    "usedGearIds": [
+      "iron-plate",
+      "dutch-oven"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove"
+    ],
+    "steps": [
+      "ジップ袋にすべての材料を入れ、数時間（または前日から）漬け込む。",
+      "アルミホイルを敷いた天板または耐熱皿に並べる。",
+      "薪ストーブのオーブンで焦げに注意しながら30〜40分焼く。"
+    ],
+    "cookTime": "約50分",
+    "tips": "ジャムが焦げやすいので、途中でアルミホイルを被せると安心です。",
+    "kidFriendly": true,
+    "tags": [
+      "オーブン",
+      "薪ストーブ",
+      "冬",
+      "下準備推奨"
+    ]
+  },
+  {
+    "id": "aw-oven-hamburg-stew",
+    "name": "スキレットで焼く煮込みチーズハンバーグ",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "normal",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約650kcal",
+    "activeTime": "20分",
+    "cleanupLevel": 2,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "スキレットで焼き目をつけたら、ソースとチーズを乗せてオーブンで仕上げ！",
+    "ingredients": [
+      "合い挽き肉 (250g)",
+      "玉ねぎ (1/2個)",
+      "パン粉・牛乳 (各大さじ2)",
+      "デミグラスソース缶 (1/2缶)",
+      "ピザ用チーズ (60g)",
+      "しめじ (1/2パック)"
+    ],
+    "requiredGear": [
+      "薪ストーブのオーブン",
+      "スキレット"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove"
+    ],
+    "steps": [
+      "ハンバーグのタネを成形し、スキレットで両面に焼き色をつける。",
+      "しめじとデミグラスソース、チーズを加える。",
+      "薪ストーブのオーブンにスキレットごと入れ、15分焼く。"
+    ],
+    "cookTime": "約35分",
+    "tips": "オーブンに入れることで中までふっくらジューシーに仕上がります。",
+    "kidFriendly": true,
+    "tags": [
+      "オーブン",
+      "薪ストーブ",
+      "冬",
+      "チーズ"
+    ]
+  },
+  {
+    "id": "aw-oven-roast-pork",
+    "name": "りんごソースのローストポーク",
+    "meal": "dinner",
+    "servings": 4,
+    "difficulty": "normal",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約590kcal",
+    "activeTime": "20分",
+    "cleanupLevel": 2,
+    "prePrep": true,
+    "cost": "mid",
+    "description": "豚肩ロース塊をオーブンでじっくり焼き、秋の味覚りんごのソースでいただく。",
+    "ingredients": [
+      "豚肩ロースブロック (500g)",
+      "塩コショウ (適量)",
+      "りんご (1/2個)",
+      "玉ねぎ (1/2個)",
+      "醤油・みりん (各大さじ2)",
+      "オリーブオイル (大さじ1)"
+    ],
+    "requiredGear": [
+      "薪ストーブのオーブン",
+      "スキレット"
+    ],
+    "usedGearIds": [
+      "skillet",
+      "dutch-oven"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove"
+    ],
+    "steps": [
+      "肉に塩コショウをすり込み、スキレットで全面に焼き目をつける。",
+      "くし切りのりんごと玉ねぎを周りに並べ、オーブンで35〜40分焼く。",
+      "肉を取り出し、残った肉汁とすりおろしりんご・醤油・みりんを煮詰めてソースにする。"
+    ],
+    "cookTime": "約1時間",
+    "tips": "焼き上がり後、ホイルで15分休ませると肉汁が落ち着きます。",
+    "kidFriendly": true,
+    "tags": [
+      "オーブン",
+      "薪ストーブ",
+      "秋",
+      "冬"
+    ]
+  },
+  {
+    "id": "aw-oven-stuffed-bellpepper",
+    "name": "チーズとろける肉詰めピーマンのオーブン焼き",
+    "meal": "dinner",
+    "servings": 3,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約420kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 2,
+    "prePrep": false,
+    "cost": "low",
+    "description": "フライパンでひっくり返す手間なし！オーブンなら肉が剥がれず綺麗に焼ける。",
+    "ingredients": [
+      "ピーマン（またはパプリカ） (4個)",
+      "合い挽き肉 (250g)",
+      "玉ねぎみじん切り (1/2個)",
+      "塩コショウ (適量)",
+      "ピザ用チーズ (60g)",
+      "ケチャップ (適量)"
+    ],
+    "requiredGear": [
+      "薪ストーブのオーブン",
+      "スキレット"
+    ],
+    "usedGearIds": [
+      "skillet",
+      "iron-plate"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove"
+    ],
+    "steps": [
+      "縦半分に切ったピーマンに混ぜたひき肉を詰める。",
+      "スキレットに並べ、チーズを乗せる。",
+      "薪ストーブのオーブンで20〜25分焼く。"
+    ],
+    "cookTime": "約30分",
+    "tips": "パプリカを使うと肉厚でさらにジューシーになります。",
+    "kidFriendly": true,
+    "tags": [
+      "オーブン",
+      "薪ストーブ",
+      "ファミリー"
+    ]
+  },
+  {
+    "id": "aw-oven-chicken-doria",
+    "name": "チキンとマカロニのオーブン焼き（チキングラタン）",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "normal",
+    "season": [
+      "winter"
+    ],
+    "calories": "約580kcal",
+    "activeTime": "20分",
+    "cleanupLevel": 2,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "熱々グツグツのグラタンをキャンプ場で食べられるのは薪ストーブオーブンならではの特権。",
+    "ingredients": [
+      "鶏もも肉 (150g)",
+      "マカロニ (80g)",
+      "玉ねぎ (1/2個)",
+      "ホワイトソース缶 (1缶)",
+      "ピザ用チーズ (80g)",
+      "バター (15g)"
+    ],
+    "requiredGear": [
+      "薪ストーブのオーブン",
+      "スキレット（または耐熱皿）"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove"
+    ],
+    "steps": [
+      "マカロニを茹でる。スキレットで鶏肉と玉ねぎを炒める。",
+      "ホワイトソースとマカロニを混ぜ、チーズをたっぷり乗せる。",
+      "薪ストーブのオーブンで焼き色がつくまで15〜20分焼く。"
+    ],
+    "cookTime": "約35分",
+    "tips": "パン粉を少し振るとサクサク食感になります。",
+    "kidFriendly": true,
+    "tags": [
+      "オーブン",
+      "薪ストーブ",
+      "冬",
+      "グラタン"
+    ]
+  },
+  {
+    "id": "aw-beef-stew-redwine",
+    "name": "赤ワイン仕立ての濃厚ビーフシチュー",
+    "meal": "dinner",
+    "servings": 4,
+    "difficulty": "normal",
+    "season": [
+      "winter"
+    ],
+    "calories": "約620kcal",
+    "activeTime": "25分",
+    "cleanupLevel": 2,
+    "prePrep": false,
+    "cost": "high",
+    "description": "薪ストーブの天板やダッチオーブンでじっくり煮込む、冬の最高のご馳走。",
+    "ingredients": [
+      "牛シチュー用ブロック肉 (400g)",
+      "玉ねぎ (1個)",
+      "人参 (1本)",
+      "じゃがいも (2個)",
+      "マッシュルーム (1パック)",
+      "赤ワイン (150ml)",
+      "デミグラスソース缶 (1缶)",
+      "水 (300ml)"
+    ],
+    "requiredGear": [
+      "ダッチオーブン"
+    ],
+    "usedGearIds": [
+      "dutch-oven",
+      "titanium-pot"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove",
+      "bonfire"
+    ],
+    "steps": [
+      "肉に焼き目をつけ、玉ねぎ・人参を炒める。",
+      "赤ワインと水を加えて40分以上柔らかくなるまで煮込む。",
+      "じゃがいもとデミグラスソースを加え、さらに20分煮る。"
+    ],
+    "cookTime": "約1時間15分",
+    "tips": "バゲットを添えてソースを拭いながら食べるのが最高です。",
+    "kidFriendly": true,
+    "tags": [
+      "煮込み",
+      "冬",
+      "薪ストーブ",
+      "ダッチオーブン"
+    ]
+  },
+  {
+    "id": "aw-pork-kakuni",
+    "name": "ほろほろ豚の角煮（コーラ煮アレンジ）",
+    "meal": "dinner",
+    "servings": 4,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約650kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 2,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "コーラの炭酸と糖分で肉が驚くほど柔らかく！調味料もシンプルでキャンプ向き。",
+    "ingredients": [
+      "豚バラブロック (500g)",
+      "ゆで卵 (4個)",
+      "コーラ (350ml)",
+      "醤油 (大さじ4)",
+      "酒 (大さじ2)",
+      "生姜スライス (3枚)"
+    ],
+    "requiredGear": [
+      "深型クッカー（ポット）",
+      "ダッチオーブン"
+    ],
+    "usedGearIds": [
+      "titanium-pot",
+      "dutch-oven"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove",
+      "cassette-stove"
+    ],
+    "steps": [
+      "豚バラを大きめに切り、表面を全面焼く。",
+      "コーラ、醤油、酒、生姜を入れて蓋をし40分煮込む。",
+      "ゆで卵を加えて煮汁が少しとろっとするまで煮詰める。"
+    ],
+    "cookTime": "約1時間",
+    "tips": "練りからしを添えると大人の味わいに。",
+    "kidFriendly": true,
+    "tags": [
+      "煮込み",
+      "冬",
+      "薪ストーブ"
+    ]
+  },
+  {
+    "id": "aw-keema-curry-winter",
+    "name": "根菜ゴロゴロ冬のキーマカレー",
+    "meal": "dinner",
+    "servings": 3,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約540kcal",
+    "activeTime": "20分",
+    "cleanupLevel": 2,
+    "prePrep": false,
+    "cost": "low",
+    "description": "レンコンやごぼうのシャキシャキ食感が楽しい秋冬向けドライカレー。",
+    "ingredients": [
+      "合い挽き肉 (300g)",
+      "レンコン (100g)",
+      "ごぼう (1/2本)",
+      "玉ねぎ (1個)",
+      "カレールー (3片)",
+      "トマト缶 (1/2缶)",
+      "ご飯 (3合分)",
+      "温泉卵 (3個)"
+    ],
+    "requiredGear": [
+      "浅型クッカー（鍋）"
+    ],
+    "usedGearIds": [
+      "bottom-wide-cooker",
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner",
+      "wood-stove"
+    ],
+    "steps": [
+      "粗みじん切りにした根菜と玉ねぎ、ひき肉を炒める。",
+      "トマト缶と水100mlを加えて10分煮る。",
+      "刻んだカレールーを溶かし、ご飯と温泉卵を添える。"
+    ],
+    "cookTime": "約30分",
+    "tips": "水気が少ないので洗い物も比較的楽です。",
+    "kidFriendly": true,
+    "tags": [
+      "カレー",
+      "秋",
+      "冬"
+    ]
+  },
+  {
+    "id": "aw-lamb-chop-herb",
+    "name": "ラムチョップのハーブグリル",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約480kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 2,
+    "prePrep": false,
+    "cost": "high",
+    "description": "焚き火や鉄板、オーブンで焼くだけで豪華なキャンプディナーに。",
+    "ingredients": [
+      "ラムチョップ (4本)",
+      "塩コショウ (適量)",
+      "ローズマリー (2本)",
+      "ニンニク (1片)",
+      "オリーブオイル (大さじ1)",
+      "粒マスタード (適量)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン"
+    ],
+    "usedGearIds": [
+      "skillet",
+      "iron-plate"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove",
+      "bonfire"
+    ],
+    "steps": [
+      "ラムチョップに塩コショウ・ニンニク・ハーブ・オイルを絡める。",
+      "熱したスキレットで両面を香ばしく焼き、オーブンまたは蓋をして火を通す。"
+    ],
+    "cookTime": "約20分",
+    "tips": "赤ワインとの相性が抜群です。",
+    "kidFriendly": false,
+    "tags": [
+      "肉",
+      "焚き火",
+      "オーブン",
+      "おつまみ"
+    ]
+  },
+  {
+    "id": "aw-chicken-cacciatore",
+    "name": "鶏もも肉ときのこのカチャトーラ（猟師風トマト煮）",
+    "meal": "dinner",
+    "servings": 3,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約440kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 2,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "秋きのこと鶏肉の旨味がトマトソースに溶け込むイタリアン煮込み。",
+    "ingredients": [
+      "鶏もも肉 (350g)",
+      "しめじ・舞茸 (各1パック)",
+      "玉ねぎ (1/2個)",
+      "トマト缶 (1缶)",
+      "ニンニク (1片)",
+      "白ワイン (50ml)",
+      "オリーブオイル (大さじ1)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン",
+      "浅型クッカー（鍋）"
+    ],
+    "usedGearIds": [
+      "skillet",
+      "bottom-wide-cooker"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove",
+      "single-burner"
+    ],
+    "steps": [
+      "鶏肉に塩コショウし、皮目からパリッと焼く。",
+      "ニンニク、玉ねぎ、きのこを加えて炒める。",
+      "白ワインとトマト缶を加えて15分煮込む。"
+    ],
+    "cookTime": "約30分",
+    "tips": "パスタに絡めてもパンに合わせても絶品です。",
+    "kidFriendly": true,
+    "tags": [
+      "煮込み",
+      "秋",
+      "冬",
+      "洋風"
+    ]
+  },
+  {
+    "id": "aw-gyudon-ginger",
+    "name": "つゆだく生姜香る牛丼",
+    "meal": "lunch",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約620kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "肌寒い日のランチにサッと作れて満足感抜群の定番どんぶり。",
+    "ingredients": [
+      "牛切り落とし肉 (250g)",
+      "玉ねぎ (1個)",
+      "醤油・みりん (各大さじ3)",
+      "酒 (大さじ2)",
+      "砂糖 (大さじ1.5)",
+      "おろし生姜 (小さじ1)",
+      "水 (150ml)",
+      "ご飯 (2杯分)"
+    ],
+    "requiredGear": [
+      "深型クッカー（ポット）"
+    ],
+    "usedGearIds": [
+      "titanium-pot",
+      "bottom-wide-cooker"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "鍋に調味料と水、薄切り玉ねぎを入れて煮る。",
+      "玉ねぎが柔らかくなったら牛肉とおろし生姜を加えて5分煮る。",
+      "ご飯に盛り、紅生姜や七味を添える。"
+    ],
+    "cookTime": "約15分",
+    "tips": "卵黄を落とすとまろやかになります。",
+    "kidFriendly": true,
+    "tags": [
+      "どんぶり",
+      "ランチ",
+      "時短"
+    ]
+  },
+  {
+    "id": "aw-sukiyaki-don",
+    "name": "お手軽すき焼き風玉子とじ丼",
+    "meal": "lunch",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約590kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "すき焼きのタレで失敗知らず。寒い昼間に嬉しいあったか丼。",
+    "ingredients": [
+      "牛切り落とし肉 (200g)",
+      "長ねぎ (1本)",
+      "焼き豆腐 (1/2丁)",
+      "卵 (2個)",
+      "すき焼きのタレ (80ml)",
+      "水 (80ml)",
+      "ご飯 (2杯分)"
+    ],
+    "requiredGear": [
+      "浅型クッカー（鍋）"
+    ],
+    "usedGearIds": [
+      "bottom-wide-cooker",
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "タレと水を沸かし、肉・斜め切りのねぎ・豆腐を煮る。",
+      "溶き卵を回し入れて半熟で火を止め、ご飯に乗せる。"
+    ],
+    "cookTime": "約15分",
+    "tips": "余ったすき焼きのリメイクにもぴったりです。",
+    "kidFriendly": true,
+    "tags": [
+      "どんぶり",
+      "ランチ",
+      "簡単"
+    ]
+  },
+  {
+    "id": "aw-chicken-butter-curry",
+    "name": "まろやかバターチキンカレー",
+    "meal": "dinner",
+    "servings": 3,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約580kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 2,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "トマトの酸味とバター・生クリームのコクが冬にぴったりの人気カレー。",
+    "ingredients": [
+      "鶏もも肉 (300g)",
+      "プレーンヨーグルト (100g)",
+      "トマト缶 (1缶)",
+      "バター (30g)",
+      "生クリーム（または牛乳） (100ml)",
+      "カレー粉 (大さじ2)",
+      "おろしニンニク・生姜 (各小さじ1)",
+      "塩 (小さじ1)"
+    ],
+    "requiredGear": [
+      "深型クッカー（ポット）"
+    ],
+    "usedGearIds": [
+      "titanium-pot",
+      "dutch-oven"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner",
+      "wood-stove"
+    ],
+    "steps": [
+      "鶏肉にヨーグルト・カレー粉・ニンニク生姜を揉み込んでおく。",
+      "鍋にバターを溶かし、鶏肉を漬けダレごと炒める。",
+      "トマト缶と生クリームを加えて15分煮込み、塩で整える。"
+    ],
+    "cookTime": "約25分",
+    "tips": "ナンやトルティーヤを焼いて合わせると最高です。",
+    "kidFriendly": true,
+    "tags": [
+      "カレー",
+      "冬",
+      "ファミリー"
+    ]
+  },
+  {
+    "id": "aw-pork-ginger-thick",
+    "name": "厚切り豚ロースのトンテキ風",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約610kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 2,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "ウスターソースベースの甘辛ダレとニンニクが効いたガッツリ肉料理。",
+    "ingredients": [
+      "豚ロース厚切り (2枚)",
+      "ニンニク (2片)",
+      "ウスターソース (大さじ3)",
+      "みりん・醤油 (各大さじ1)",
+      "千切りキャベツ (適量)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン"
+    ],
+    "usedGearIds": [
+      "skillet",
+      "iron-plate"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner",
+      "bonfire"
+    ],
+    "steps": [
+      "豚肉は筋切りし、塩コショウして焼く。",
+      "スライスニンニクを炒め、合わせたソースを絡めて煮詰める。",
+      "キャベツを添えて盛り付ける。"
+    ],
+    "cookTime": "約15分",
+    "tips": "グローブ型に切り込みを入れると火が通りやすいです。",
+    "kidFriendly": true,
+    "tags": [
+      "肉",
+      "鉄板",
+      "ガッツリ"
+    ]
+  },
+  {
+    "id": "aw-yakitori-negima-skillet",
+    "name": "スキレットで豪快ねぎま焼き",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約380kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "串に刺さないから簡単！甘辛い焼き鳥のタレが炭火や焚き火の香りに合う。",
+    "ingredients": [
+      "鶏もも肉 (250g)",
+      "長ねぎ (2本)",
+      "醤油・みりん (各大さじ2)",
+      "砂糖 (大さじ1)",
+      "酒 (大さじ1)",
+      "七味唐辛子 (適量)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner",
+      "wood-stove"
+    ],
+    "steps": [
+      "一口大の鶏肉とぶつ切りの長ねぎをスキレットで焼き色がつくまで焼く。",
+      "合わせたタレを流し入れ、煮絡める。"
+    ],
+    "cookTime": "約15分",
+    "tips": "長ねぎにしっかり焦げ目をつけると甘みが増します。",
+    "kidFriendly": true,
+    "tags": [
+      "おつまみ",
+      "時短",
+      "和風"
+    ]
+  },
+  {
+    "id": "aw-cheese-dakgalbi",
+    "name": "ホットプレート風・チーズタッカルビ",
+    "meal": "dinner",
+    "servings": 4,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約590kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 2,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "マルチグリドルや鉄板を囲んでみんなで食べられる熱々韓国グルメ。",
+    "ingredients": [
+      "鶏もも肉 (400g)",
+      "キャベツ (1/4個)",
+      "さつまいも (1本)",
+      "玉ねぎ (1個)",
+      "コチュジャン (大さじ3)",
+      "醤油・酒・砂糖 (各大さじ2)",
+      "ピザ用チーズ (150g)"
+    ],
+    "requiredGear": [
+      "マルチグリドル"
+    ],
+    "usedGearIds": [
+      "griddle",
+      "iron-plate"
+    ],
+    "usedHeatSourceIds": [
+      "cassette-stove",
+      "wood-stove"
+    ],
+    "steps": [
+      "鶏肉に調味料を揉み込む。薄切りさつまいも・野菜と一緒に鉄板で炒め蒸しにする。",
+      "真ん中を空けてチーズをたっぷり入れ、溶けたら絡めて食べる。"
+    ],
+    "cookTime": "約25分",
+    "tips": "さつまいもの甘みとコチュジャンの辛さが絶妙です。",
+    "kidFriendly": true,
+    "tags": [
+      "韓国風",
+      "チーズ",
+      "マルチグリドル",
+      "ファミリー"
+    ]
+  },
+  {
+    "id": "aw-nikudofu",
+    "name": "甘辛しみしみ肉豆腐",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約360kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "15分で完成するほっこり和食おかず。ご飯にもお酒にも合います。",
+    "ingredients": [
+      "牛または豚切り落とし肉 (200g)",
+      "木綿豆腐 (1丁)",
+      "長ねぎ (1本)",
+      "醤油・みりん (各大さじ3)",
+      "砂糖 (大さじ1.5)",
+      "水 (150ml)"
+    ],
+    "requiredGear": [
+      "浅型クッカー（鍋）"
+    ],
+    "usedGearIds": [
+      "bottom-wide-cooker",
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner",
+      "wood-stove"
+    ],
+    "steps": [
+      "調味料と水を沸かし、肉と食べやすく切った豆腐、ねぎを入れて10分煮る。"
+    ],
+    "cookTime": "約15分",
+    "tips": "卵を落として半熟にしても絶品です。",
+    "kidFriendly": true,
+    "tags": [
+      "和食",
+      "冬",
+      "おつまみ",
+      "時短"
+    ]
+  },
+  {
+    "id": "aw-bacon-cabbage-beer",
+    "name": "豚バラとキャベツのビール蒸し",
+    "meal": "dinner",
+    "servings": 3,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約410kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "ビールのホップが肉を柔らかくし、深いコクが出る簡単蒸し煮。",
+    "ingredients": [
+      "豚バラ薄切り (250g)",
+      "キャベツ (1/2個)",
+      "ニンニク (1片)",
+      "ビール (200ml)",
+      "コンソメ (小さじ1)",
+      "粒マスタード (適量)"
+    ],
+    "requiredGear": [
+      "浅型クッカー（鍋）",
+      "ダッチオーブン"
+    ],
+    "usedGearIds": [
+      "bottom-wide-cooker",
+      "dutch-oven"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove",
+      "single-burner"
+    ],
+    "steps": [
+      "ざく切りキャベツと豚バラを交互に鍋に入れる。",
+      "ビールとコンソメ、潰したニンニクを加えて蓋をし、15分蒸し煮にする。"
+    ],
+    "cookTime": "約20分",
+    "tips": "アルコールは飛ぶので子どもでも食べられます。",
+    "kidFriendly": true,
+    "tags": [
+      "蒸し料理",
+      "冬",
+      "簡単"
+    ]
+  },
+  {
+    "id": "aw-hamburger-foil-stew",
+    "name": "ホイル包みのきのこデミグラスハンバーグ",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約520kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "アルミホイルで包んで焼くだけ！洗い物がほぼゼロになる秋冬キャンプの強い味方。",
+    "ingredients": [
+      "ハンバーグ（市販チルドまたは冷凍） (2個)",
+      "しめじ (1/2パック)",
+      "バター (10g)",
+      "市販のデミグラスソース (100g)",
+      "ピザ用チーズ (40g)"
+    ],
+    "requiredGear": [
+      "アルミホイル",
+      "焚き火台（または網・オーブン）"
+    ],
+    "usedGearIds": [
+      "skillet",
+      "iron-plate"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove",
+      "bonfire"
+    ],
+    "steps": [
+      "アルミホイルを二重にし、ハンバーグ・しめじ・バター・ソース・チーズを乗せてしっかり包む。",
+      "薪ストーブのオーブンまたは焚き火の網の上で15分加熱する。"
+    ],
+    "cookTime": "約20分",
+    "tips": "ホイルを開けた瞬間の湯気と香りが最高です。",
+    "kidFriendly": true,
+    "tags": [
+      "ホイル焼き",
+      "オーブン",
+      "洗い物楽",
+      "時短"
+    ]
+  },
+  {
+    "id": "aw-gyutan-lemon-garlic",
+    "name": "厚切り牛タンのネギ塩レモン焼き",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "calories": "約450kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "high",
+    "description": "焚き火や鉄板で焼くだけのご褒美メニュー。たっぷりネギ塩ダレで。",
+    "ingredients": [
+      "厚切り牛タン (250g)",
+      "長ねぎみじん切り (1/2本)",
+      "ごま油 (大さじ2)",
+      "レモン汁 (大さじ1)",
+      "鶏ガラスープの素 (小さじ1)",
+      "塩コショウ (適量)"
+    ],
+    "requiredGear": [
+      "鉄鍋・鉄皿",
+      "スキレット/鉄フライパン"
+    ],
+    "usedGearIds": [
+      "iron-plate",
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "bonfire",
+      "single-burner"
+    ],
+    "steps": [
+      "ねぎとごま油、レモン汁、鶏ガラスープの素を混ぜてタレを作る。",
+      "熱した鉄板で牛タンを両面こんがり焼き、タレを乗せて食べる。"
+    ],
+    "cookTime": "約12分",
+    "tips": "焼きすぎると硬くなるのでミディアムレアがおすすめです。",
+    "kidFriendly": true,
+    "tags": [
+      "肉",
+      "鉄板",
+      "おつまみ"
+    ]
+  },
+  {
+    "id": "aw-chicken-garlic-soy",
+    "name": "鶏もも肉のガリバタ醤油焼き",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約510kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 2,
+    "prePrep": false,
+    "cost": "low",
+    "description": "ニンニク・バター・醤油の黄金トリオ。白米もビールも止まらない！",
+    "ingredients": [
+      "鶏もも肉 (300g)",
+      "ニンニク (2片)",
+      "バター (20g)",
+      "醤油 (大さじ2)",
+      "みりん (大さじ1)",
+      "塩コショウ (適量)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner",
+      "wood-stove"
+    ],
+    "steps": [
+      "鶏肉を皮目からパリッと焼く。",
+      "スライスニンニクを加えて炒め、バター・醤油・みりんを絡める。"
+    ],
+    "cookTime": "約15分",
+    "tips": "じゃがいもを一緒に焼くと肉汁を吸って最高に美味しくなります。",
+    "kidFriendly": true,
+    "tags": [
+      "肉",
+      "スキレット",
+      "ガッツリ"
+    ]
+  },
+  {
+    "id": "aw-pork-beans-camp",
+    "name": "あったかポークビーンズ",
+    "meal": "breakfast",
+    "servings": 3,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約340kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "豆のホクホク感とトマトの旨味が朝のパン食にぴったりの洋風煮込み。",
+    "ingredients": [
+      "ベーコンまたは豚こま肉 (150g)",
+      "大豆水煮またはミックスビーンズ (1袋)",
+      "玉ねぎ (1/2個)",
+      "トマト缶 (1缶)",
+      "ケチャップ (大さじ2)",
+      "コンソメ (小さじ2)",
+      "水 (150ml)"
+    ],
+    "requiredGear": [
+      "深型クッカー（ポット）"
+    ],
+    "usedGearIds": [
+      "titanium-pot"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner",
+      "wood-stove"
+    ],
+    "steps": [
+      "肉と玉ねぎを炒める。",
+      "豆、トマト缶、水、コンソメ、ケチャップを加えて15分煮込む。"
+    ],
+    "cookTime": "約25分",
+    "tips": "トーストに乗せてチーズを振っても絶品です。",
+    "kidFriendly": true,
+    "tags": [
+      "煮込み",
+      "朝食",
+      "冬"
+    ]
+  },
+  {
+    "id": "aw-sausage-sauerkraut",
+    "name": "ソーセージとザワークラウトのビール煮",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約420kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "ドイツ風の本格キャンプおつまみ。酸味と旨味がクラフトビールに最高。",
+    "ingredients": [
+      "太めソーセージ (4〜6本)",
+      "ザワークラウト（市販瓶詰め） (200g)",
+      "じゃがいも (2個)",
+      "ビール (150ml)",
+      "ローリエ (1枚)",
+      "粒マスタード (適量)"
+    ],
+    "requiredGear": [
+      "深型クッカー（ポット）",
+      "スキレット/鉄フライパン"
+    ],
+    "usedGearIds": [
+      "titanium-pot",
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove",
+      "single-burner"
+    ],
+    "steps": [
+      "鍋にすべての材料を入れて蓋をし、じゃがいもが柔らかくなるまで15分煮る。",
+      "マスタードを添えていただく。"
+    ],
+    "cookTime": "約20分",
+    "tips": "ザワークラウトの代わりに千切りキャベツ＋お酢大さじ1でも代用できます。",
+    "kidFriendly": false,
+    "tags": [
+      "おつまみ",
+      "冬",
+      "洋風"
+    ]
+  },
+  {
+    "id": "aw-beef-stroganoff",
+    "name": "15分で本格ビーフストロガノフ",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約580kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 2,
+    "prePrep": false,
+    "cost": "high",
+    "description": "デミグラス缶と生クリームで作る贅沢洋食。バターライスやパンと合わせて。",
+    "ingredients": [
+      "牛薄切り肉 (250g)",
+      "玉ねぎ (1/2個)",
+      "しめじ (1/2パック)",
+      "デミグラスソース缶 (1/2缶)",
+      "生クリーム (100ml)",
+      "バター (15g)",
+      "薄力粉 (大さじ1)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン"
+    ],
+    "usedGearIds": [
+      "skillet",
+      "bottom-wide-cooker"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner",
+      "wood-stove"
+    ],
+    "steps": [
+      "牛肉に薄力粉をまぶし、バターで玉ねぎ・しめじと一緒に炒める。",
+      "デミグラスソースと水50mlを加えて5分煮る。",
+      "火を止める直前に生クリームを加える。"
+    ],
+    "cookTime": "約20分",
+    "tips": "パセリを散らすと見た目もレストラン級になります。",
+    "kidFriendly": true,
+    "tags": [
+      "洋食",
+      "冬",
+      "贅沢"
+    ]
+  },
+  {
+    "id": "aw-duck-orange-grill",
+    "name": "合鴨スモークのオレンジマーマレード焼き",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約390kcal",
+    "activeTime": "5分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "市販の合鴨スモークを炙ってソースを絡めるだけのおしゃれキャンプおつまみ。",
+    "ingredients": [
+      "市販の合鴨スモーク (1本)",
+      "マーマレードジャム (大さじ2)",
+      "醤油 (大さじ1)",
+      "黒胡椒 (適量)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner",
+      "wood-stove"
+    ],
+    "steps": [
+      "スライスした合鴨をスキレットで皮目から香ばしく焼く。",
+      "余分な脂を拭き取り、マーマレードと醤油を絡める。"
+    ],
+    "cookTime": "約10分",
+    "tips": "赤ワインのお供に最高です。",
+    "kidFriendly": false,
+    "tags": [
+      "おつまみ",
+      "時短",
+      "冬"
+    ]
+  },
+  {
+    "id": "aw-pork-katsu-toji",
+    "name": "お惣菜トンカツで熱々カツ煮",
+    "meal": "lunch",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約640kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "スーパーのお惣菜トンカツを使えば簡単！寒い昼に染みる定番和食。",
+    "ingredients": [
+      "市販のトンカツ (2枚)",
+      "玉ねぎ (1/2個)",
+      "卵 (3個)",
+      "麺つゆ（3倍濃縮） (50ml)",
+      "水 (100ml)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン"
+    ],
+    "usedGearIds": [
+      "skillet",
+      "bottom-wide-cooker"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "スキレットで麺つゆと水、薄切り玉ねぎを煮る。",
+      "食べやすく切ったトンカツを乗せ、溶き卵を回し入れて蓋をし半熟で完成。"
+    ],
+    "cookTime": "約12分",
+    "tips": "そのままご飯に乗せればカツ丼になります。",
+    "kidFriendly": true,
+    "tags": [
+      "和食",
+      "時短",
+      "ランチ"
+    ]
+  },
+  {
+    "id": "aw-chicken-nanban-easy",
+    "name": "甘酢タルタルのチキン南蛮風",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "normal",
+    "season": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "calories": "約590kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 2,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "揚げずにフライパンで焼くヘルシー版。甘酢ダレとタルタルソースで満足度大。",
+    "ingredients": [
+      "鶏もも肉 (300g)",
+      "片栗粉 (大さじ2)",
+      "卵 (1個)",
+      "醤油・酢・砂糖 (各大さじ1.5)",
+      "市販のタルタルソース (適量)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "鶏肉に溶き卵と片栗粉を絡めて多めの油でカリッと焼く。",
+      "合わせた甘酢を絡め、タルタルソースをかける。"
+    ],
+    "cookTime": "約20分",
+    "tips": "らっきょうを刻んでタルタルに混ぜるとさらに本格的です。",
+    "kidFriendly": true,
+    "tags": [
+      "肉",
+      "ファミリー"
+    ]
+  },
+  {
+    "id": "aw-bacon-potato-cheese",
+    "name": "ジャーマンポテトのチーズオーブン焼き",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約450kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "ホクホクのじゃがいもとカリカリベーコンに溶けたチーズがたまらない一品。",
+    "ingredients": [
+      "じゃがいも (2個)",
+      "厚切りベーコン (100g)",
+      "玉ねぎ (1/2個)",
+      "ニンニク (1片)",
+      "ピザ用チーズ (60g)",
+      "塩コショウ・粒マスタード (適量)"
+    ],
+    "requiredGear": [
+      "薪ストーブのオーブン",
+      "スキレット"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove",
+      "single-burner"
+    ],
+    "steps": [
+      "レンチンまたは下茹でしたじゃがいもとベーコン、玉ねぎをスキレットで炒める。",
+      "粒マスタードで味付けし、チーズを乗せて薪ストーブのオーブンで10分焼く。"
+    ],
+    "cookTime": "約25分",
+    "tips": "ビールのお供に最強です。",
+    "kidFriendly": true,
+    "tags": [
+      "オーブン",
+      "薪ストーブ",
+      "おつまみ"
+    ]
+  },
+  {
+    "id": "aw-chicken-teri-mayo-oven",
+    "name": "照りマヨチキンのオーブン焼き",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約560kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 2,
+    "prePrep": false,
+    "cost": "low",
+    "description": "甘辛い照り焼きチキンにマヨネーズとチーズを乗せて焼く禁断の美味しさ。",
+    "ingredients": [
+      "鶏もも肉 (300g)",
+      "長ねぎ (1本)",
+      "醤油・みりん (各大さじ2)",
+      "砂糖 (大さじ1)",
+      "マヨネーズ (適量)",
+      "ピザ用チーズ (40g)"
+    ],
+    "requiredGear": [
+      "薪ストーブのオーブン",
+      "スキレット"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove"
+    ],
+    "steps": [
+      "スキレットで鶏肉とねぎを焼き、照り焼き調味料を絡める。",
+      "マヨネーズとチーズを乗せ、薪ストーブのオーブンで焼き色がつくまで10分焼く。"
+    ],
+    "cookTime": "約25分",
+    "tips": "七味を振るとお酒が進みます。",
+    "kidFriendly": true,
+    "tags": [
+      "オーブン",
+      "薪ストーブ",
+      "子供喜ぶ"
+    ]
+  },
+  {
+    "id": "aw-pork-miso-foil",
+    "name": "豚ロースと秋きのこの味噌バターホイル焼き",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約430kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "味噌とバターがきのこと豚肉に染み込む、洗い物いらずのほっこりホイル焼き。",
+    "ingredients": [
+      "豚ロース薄切り (200g)",
+      "しめじ・エリンギ (各1/2パック)",
+      "玉ねぎ (1/2個)",
+      "味噌 (大さじ1.5)",
+      "みりん (大さじ1)",
+      "バター (15g)"
+    ],
+    "requiredGear": [
+      "アルミホイル",
+      "焚き火台（またはオーブン）"
+    ],
+    "usedGearIds": [
+      "iron-plate"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove",
+      "bonfire"
+    ],
+    "steps": [
+      "ホイルに玉ねぎ・きのこ・豚肉を重ね、混ぜた味噌みりんとバターを乗せて包む。",
+      "薪ストーブのオーブンや焚き火の網の上で15分蒸し焼きにする。"
+    ],
+    "cookTime": "約20分",
+    "tips": "熱々のご飯と相性抜群です。",
+    "kidFriendly": true,
+    "tags": [
+      "ホイル焼き",
+      "オーブン",
+      "秋",
+      "洗い物楽"
+    ]
+  },
+  {
+    "id": "aw-meatball-tomato-oven",
+    "name": "ミートボールと野菜のチーズオーブン焼き",
+    "meal": "dinner",
+    "servings": 3,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約480kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "市販のミートボールと冷蔵庫の残り野菜でできる超簡単オーブンディッシュ。",
+    "ingredients": [
+      "市販のミートボール (2袋)",
+      "なす・パプリカ・ブロッコリー (各適量)",
+      "トマト缶（またはミートソース） (150g)",
+      "ピザ用チーズ (80g)"
+    ],
+    "requiredGear": [
+      "薪ストーブのオーブン",
+      "スキレット"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove"
+    ],
+    "steps": [
+      "スキレットに一口大の野菜とミートボールを並べ、ソースをかける。",
+      "チーズを乗せて薪ストーブのオーブンで15〜20分焼く。"
+    ],
+    "cookTime": "約25分",
+    "tips": "子どもがパクパク食べてくれます。",
+    "kidFriendly": true,
+    "tags": [
+      "オーブン",
+      "薪ストーブ",
+      "時短",
+      "子供喜ぶ"
+    ]
+  },
+  {
+    "id": "aw-steak-garlic-butter",
+    "name": "リブロースステーキのガーリックバター乗せ",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "calories": "約720kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 2,
+    "prePrep": false,
+    "cost": "high",
+    "description": "焚き火や鉄板で豪快に焼くキャンプの王道ステーキ。",
+    "ingredients": [
+      "牛ステーキ肉 (300g)",
+      "塩コショウ (適量)",
+      "バター (20g)",
+      "おろしニンニク (小さじ1)",
+      "醤油 (少々)"
+    ],
+    "requiredGear": [
+      "鉄鍋・鉄皿",
+      "スキレット/鉄フライパン"
+    ],
+    "usedGearIds": [
+      "iron-plate",
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "bonfire",
+      "wood-stove"
+    ],
+    "steps": [
+      "常温に戻した肉に焼く直前に塩コショウをする。",
+      "熱した鉄板で好みの焼き加減に焼き、ホイルで5分休ませる。",
+      "混ぜたガーリックバターを乗せていただく。"
+    ],
+    "cookTime": "約15分",
+    "tips": "焼く30分前にクーラーボックスから出して常温に戻すのがコツ。",
+    "kidFriendly": true,
+    "tags": [
+      "肉",
+      "鉄板",
+      "豪華"
+    ]
+  },
+  {
+    "id": "aw-chashu-boiled-pork",
+    "name": "紅茶豚風・簡単やわらかチャーシュー",
+    "meal": "dinner",
+    "servings": 4,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約540kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 2,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "ティーバッグと一緒に煮るだけで豚肩ロースが驚くほど柔らかく臭みなしに！",
+    "ingredients": [
+      "豚肩ロースブロック (500g)",
+      "紅茶ティーバッグ (2個)",
+      "醤油 (100ml)",
+      "みりん (50ml)",
+      "酢 (大さじ2)",
+      "水 (600ml)"
+    ],
+    "requiredGear": [
+      "深型クッカー（ポット）"
+    ],
+    "usedGearIds": [
+      "titanium-pot"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove",
+      "cassette-stove"
+    ],
+    "steps": [
+      "鍋に豚肉と水、ティーバッグを入れて30〜40分茹でる。",
+      "ジップ袋に醤油・みりん・酢を入れ、熱い豚肉を漬け込んで冷ます。"
+    ],
+    "cookTime": "約50分",
+    "tips": "翌日のラーメンのトッピングにもそのまま使えます。",
+    "kidFriendly": true,
+    "tags": [
+      "肉",
+      "おつまみ",
+      "薪ストーブ"
+    ]
+  },
+  {
+    "id": "aw-smoked-bacon-block",
+    "name": "メスティンで簡単スモークベーコン＆チーズ",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約350kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 2,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "秋冬キャンプの夜のお楽しみ。燻製の香りでウイスキーやビールが進む。",
+    "ingredients": [
+      "ブロックベーコン (150g)",
+      "プロセスチーズ (4個)",
+      "ゆで卵 (2個)",
+      "燻製チップ（サクラなど） (一握り)"
+    ],
+    "requiredGear": [
+      "メスティン",
+      "底網・アルミホイル"
+    ],
+    "usedGearIds": [
+      "mestin"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner",
+      "cassette-stove"
+    ],
+    "steps": [
+      "メスティンの底にホイルを敷いて燻製チップを置き、底網を乗せる。",
+      "食材を並べて蓋をし、中火で煙が出たら弱火で10分燻す。"
+    ],
+    "cookTime": "約15分",
+    "tips": "チーズはアルミホイルの小皿に乗せると溶け落ちません。",
+    "kidFriendly": false,
+    "tags": [
+      "燻製",
+      "おつまみ",
+      "メスティン"
+    ]
+  },
+  {
+    "id": "aw-lamb-genghis-khan",
+    "name": "マルチグリドルで豪快ジンギスカン",
+    "meal": "dinner",
+    "servings": 3,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約520kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "野菜の水分とタレが絡んで絶品！マルチグリドルの定番肉料理。",
+    "ingredients": [
+      "味付けラム肉（ジンギスカン用） (400g)",
+      "もやし (1袋)",
+      "玉ねぎ (1個)",
+      "かぼちゃスライス (4枚)",
+      "ピーマン (2個)"
+    ],
+    "requiredGear": [
+      "マルチグリドル"
+    ],
+    "usedGearIds": [
+      "griddle"
+    ],
+    "usedHeatSourceIds": [
+      "cassette-stove",
+      "single-burner"
+    ],
+    "steps": [
+      "マルチグリドルで野菜の周囲を囲むように並べ、真ん中でラム肉を焼く。",
+      "肉汁が野菜に染み込んだら完成。"
+    ],
+    "cookTime": "約15分",
+    "tips": "〆にうどんを投入してタレを絡めても最高です。",
+    "kidFriendly": true,
+    "tags": [
+      "肉",
+      "マルチグリドル",
+      "ファミリー"
+    ]
+  },
+  {
+    "id": "aw-chicken-miso-griddle",
+    "name": "鶏ちゃん焼き（岐阜名物・鶏味噌炒め）",
+    "meal": "dinner",
+    "servings": 3,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約460kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "味噌ダレが染みた鶏肉とキャベツを鉄板でジュージュー焼くご飯泥棒。",
+    "ingredients": [
+      "鶏もも肉 (350g)",
+      "キャベツ (1/4個)",
+      "玉ねぎ (1個)",
+      "味噌 (大さじ3)",
+      "醤油・みりん・酒 (各大さじ1)",
+      "おろしニンニク (小さじ1)"
+    ],
+    "requiredGear": [
+      "マルチグリドル",
+      "スキレット/鉄フライパン"
+    ],
+    "usedGearIds": [
+      "griddle",
+      "iron-plate"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner",
+      "cassette-stove"
+    ],
+    "steps": [
+      "鶏肉に混ぜた味噌ダレを揉み込む。",
+      "鉄板で鶏肉と野菜を一緒に炒め合わせる。"
+    ],
+    "cookTime": "約15分",
+    "tips": "焦げやすいので中火〜弱火で炒めるのがコツ。",
+    "kidFriendly": true,
+    "tags": [
+      "肉",
+      "ご当地",
+      "マルチグリドル"
+    ]
+  },
+  {
+    "id": "aw-beef-pepper-rice",
+    "name": "熱々！ビーフペッパーランチ風",
+    "meal": "lunch",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "calories": "約640kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "鉄板やマルチグリドルで目の前で混ぜて作る、子どもも大人もテンションが上がる一皿。",
+    "ingredients": [
+      "牛切り落とし肉 (200g)",
+      "ご飯 (2合分)",
+      "コーン缶 (1/2缶)",
+      "刻みねぎ (適量)",
+      "焼肉のタレ (大さじ3)",
+      "バター (15g)",
+      "黒胡椒 (たっぷり)"
+    ],
+    "requiredGear": [
+      "マルチグリドル",
+      "スキレット/鉄フライパン"
+    ],
+    "usedGearIds": [
+      "griddle",
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner",
+      "cassette-stove"
+    ],
+    "steps": [
+      "鉄板の中央にご飯とバター、コーン、ねぎを盛り、周りに牛肉を並べる。",
+      "肉に火が通ったらタレと黒胡椒をかけて全体を豪快に混ぜる。"
+    ],
+    "cookTime": "約15分",
+    "tips": "チーズを少し足しても最高に美味しくなります。",
+    "kidFriendly": true,
+    "tags": [
+      "ご飯",
+      "肉",
+      "マルチグリドル",
+      "子供喜ぶ"
+    ]
+  },
+  {
+    "id": "aw-pot-roast-dutch",
+    "name": "ダッチオーブンで作るほろほろポットロースト",
+    "meal": "dinner",
+    "servings": 4,
+    "difficulty": "normal",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約580kcal",
+    "activeTime": "20分",
+    "cleanupLevel": 2,
+    "prePrep": false,
+    "cost": "high",
+    "description": "牛ブロック肉と香味野菜を無水に近い状態で蒸し焼きにする本格オーブン料理。",
+    "ingredients": [
+      "牛モモまたは肩ロースブロック (600g)",
+      "玉ねぎ (2個)",
+      "人参 (1本)",
+      "セロリ (1本)",
+      "ニンニク (2片)",
+      "赤ワイン (100ml)",
+      "塩コショウ (適量)"
+    ],
+    "requiredGear": [
+      "ダッチオーブン"
+    ],
+    "usedGearIds": [
+      "dutch-oven"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove",
+      "bonfire"
+    ],
+    "steps": [
+      "肉全面に焼き色をつける。",
+      "大きく切った野菜とワインを入れ、蓋をして弱火で1時間〜1時間半蒸し煮にする。"
+    ],
+    "cookTime": "約1時間40分",
+    "tips": "野菜から出た水分だけで濃厚なスープができます。",
+    "kidFriendly": true,
+    "tags": [
+      "ダッチオーブン",
+      "冬",
+      "薪ストーブ"
+    ]
+  },
+  {
+    "id": "aw-chicken-diavola",
+    "name": "鶏もも肉の悪魔風グリル（ディアボラ）",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約490kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 2,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "スキレットで重石（別の鍋や水入りヤカン）を乗せて焼くと皮がパリッパリに！",
+    "ingredients": [
+      "鶏もも肉 (2枚)",
+      "塩コショウ (適量)",
+      "ローズマリー (1本)",
+      "レモン (1/2個)",
+      "オリーブオイル (大さじ1)",
+      "粒マスタード (適量)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner",
+      "wood-stove"
+    ],
+    "steps": [
+      "鶏肉に塩コショウとハーブを振り、皮目を下にしてスキレットに置く。",
+      "上にクッキングシートと重石を乗せて弱中火で12分焼き、裏返して3分焼く。"
+    ],
+    "cookTime": "約20分",
+    "tips": "皮のパリパリ感が病みつきになります。",
+    "kidFriendly": true,
+    "tags": [
+      "肉",
+      "スキレット"
+    ]
+  },
+  {
+    "id": "aw-pork-apple-skillet",
+    "name": "豚肉とりんごのシードル煮風",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "normal",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約480kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 2,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "秋りんごの爽やかな甘酸っぱさが豚肉とマッチするおしゃれフレンチ風。",
+    "ingredients": [
+      "豚ロース肉 (250g)",
+      "りんご (1/2個)",
+      "玉ねぎ (1/2個)",
+      "りんごジュース（または白ワイン） (150ml)",
+      "バター (15g)",
+      "生クリーム（お好みで） (50ml)",
+      "塩コショウ (適量)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove",
+      "single-burner"
+    ],
+    "steps": [
+      "バターで豚肉を焼き、一度取り出す。",
+      "同じフライパンでりんご・玉ねぎを炒め、豚肉を戻してジュースを加え10分煮る。"
+    ],
+    "cookTime": "約25分",
+    "tips": "バゲットやマッシュポテトに合わせると素敵です。",
+    "kidFriendly": true,
+    "tags": [
+      "肉",
+      "秋",
+      "洋風"
+    ]
   }
 ]

@@ -1334,5 +1334,1685 @@
     ],
     "cookTime": "約10分",
     "tips": "ソースに少し牛乳を入れるとまろやかになります。"
+  },
+  {
+    "id": "aw-oven-oyster-gratin",
+    "name": "薪ストーブのオーブンで牡蠣とほうれん草のグラタン",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "normal",
+    "season": [
+      "winter"
+    ],
+    "calories": "約460kcal",
+    "activeTime": "20分",
+    "cleanupLevel": 2,
+    "prePrep": false,
+    "cost": "high",
+    "description": "冬の味覚・牡蠣の濃厚な旨味がホワイトソースに溶け込む絶品オーブン料理。",
+    "ingredients": [
+      "加熱用牡蠣 (150g)",
+      "ほうれん草 (1/2束)",
+      "玉ねぎ (1/2個)",
+      "ホワイトソース缶 (1缶)",
+      "ピザ用チーズ (80g)",
+      "バター (15g)",
+      "白ワイン (大さじ1)"
+    ],
+    "requiredGear": [
+      "薪ストーブのオーブン",
+      "スキレット（または耐熱皿）"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove"
+    ],
+    "steps": [
+      "スキレットにバターを溶かし、玉ねぎとほうれん草、牡蠣を白ワインでさっと炒める。",
+      "ホワイトソースを絡め、チーズを乗せる。",
+      "薪ストーブのオーブンで15〜20分、こんがり焼き色がつくまで焼く。"
+    ],
+    "cookTime": "約35分",
+    "tips": "牡蠣は塩水で優しく洗って水気を拭いてから炒めると臭みが出ません。",
+    "kidFriendly": true,
+    "tags": [
+      "オーブン",
+      "薪ストーブ",
+      "冬",
+      "牡蠣"
+    ]
+  },
+  {
+    "id": "aw-oven-salmon-potato-gratin",
+    "name": "鮭とじゃがいものクリームオーブン焼き",
+    "meal": "dinner",
+    "servings": 3,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約490kcal",
+    "activeTime": "20分",
+    "cleanupLevel": 2,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "秋鮭とホクホクじゃがいもをチーズと生クリームで焼き上げる失敗知らずのオーブン料理。",
+    "ingredients": [
+      "生鮭切り身 (3切れ)",
+      "じゃがいも (2個)",
+      "玉ねぎ (1/2個)",
+      "生クリーム（または牛乳＋バター） (200ml)",
+      "ピザ用チーズ (80g)",
+      "塩コショウ (適量)"
+    ],
+    "requiredGear": [
+      "薪ストーブのオーブン",
+      "スキレット"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove"
+    ],
+    "steps": [
+      "薄切りじゃがいもは軽く下茹で（または薄く切る）してスキレットに敷く。",
+      "一口大の鮭、玉ねぎを乗せ、塩コショウして生クリームを回しかける。",
+      "チーズを散らし、薪ストーブのオーブンで25分焼く。"
+    ],
+    "cookTime": "約40分",
+    "tips": "ディルやパセリを振ると彩りも風味も良くなります。",
+    "kidFriendly": true,
+    "tags": [
+      "オーブン",
+      "薪ストーブ",
+      "秋",
+      "冬",
+      "鮭"
+    ]
+  },
+  {
+    "id": "aw-oven-cod-miso-mayo",
+    "name": "タラと長ねぎの味噌マヨオーブン焼き",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "winter"
+    ],
+    "calories": "約360kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "淡白な冬のタラにコクのある味噌マヨネーズがベストマッチ！",
+    "ingredients": [
+      "生タラ切り身 (2切れ)",
+      "長ねぎ (1本)",
+      "しめじ (1/2パック)",
+      "味噌 (大さじ1.5)",
+      "マヨネーズ (大さじ2)",
+      "みりん (小さじ2)"
+    ],
+    "requiredGear": [
+      "薪ストーブのオーブン",
+      "スキレット（またはホイル）"
+    ],
+    "usedGearIds": [
+      "skillet",
+      "iron-plate"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove"
+    ],
+    "steps": [
+      "耐熱皿やスキレットに長ねぎ・しめじ・タラを並べる。",
+      "混ぜた味噌マヨみりんをタラの上に塗る。",
+      "薪ストーブのオーブンで15〜20分、焼き色がつくまで焼く。"
+    ],
+    "cookTime": "約25分",
+    "tips": "焦げやすいのでオーブンの火力を見て調整してください。",
+    "kidFriendly": true,
+    "tags": [
+      "オーブン",
+      "薪ストーブ",
+      "冬",
+      "魚介"
+    ]
+  },
+  {
+    "id": "aw-oven-seafood-paella-bake",
+    "name": "魚介とトマトのオーブン焼きパエリア風",
+    "meal": "dinner",
+    "servings": 3,
+    "difficulty": "normal",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約510kcal",
+    "activeTime": "20分",
+    "cleanupLevel": 2,
+    "prePrep": false,
+    "cost": "high",
+    "description": "オーブンで仕上げることでお米がふっくら、表面は香ばしく焼き上がる！",
+    "ingredients": [
+      "生米 (1.5合)",
+      "シーフードミックス (200g)",
+      "パプリカ (1/2個)",
+      "トマト缶 (1/2缶)",
+      "コンソメ (1個)",
+      "水 (250ml)",
+      "ニンニク (1片)",
+      "オリーブオイル (大さじ2)"
+    ],
+    "requiredGear": [
+      "薪ストーブのオーブン",
+      "スキレット"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove"
+    ],
+    "steps": [
+      "スキレットにオリーブオイルとニンニクを熱し、生米を透き通るまで炒める。",
+      "トマト缶・水・コンソメ・シーフード・パプリカを乗せる。",
+      "アルミホイルで蓋をして薪ストーブのオーブンで25分焼き、10分蒸らす。"
+    ],
+    "cookTime": "約45分",
+    "tips": "最後にレモンを絞ると爽やかです。",
+    "kidFriendly": true,
+    "tags": [
+      "オーブン",
+      "薪ストーブ",
+      "ご飯",
+      "魚介"
+    ]
+  },
+  {
+    "id": "aw-chanchanyaki",
+    "name": "鉄板で豪快！鮭のちゃんちゃん焼き",
+    "meal": "dinner",
+    "servings": 4,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約420kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "北海道の郷土料理。秋鮭とたっぷり野菜に味噌バターが絡んで絶品！",
+    "ingredients": [
+      "生鮭切り身 (4切れ)",
+      "キャベツ (1/4個)",
+      "玉ねぎ (1個)",
+      "もやし (1袋)",
+      "しめじ (1パック)",
+      "味噌 (大さじ4)",
+      "みりん・酒 (各大さじ2)",
+      "砂糖 (大さじ1)",
+      "バター (30g)"
+    ],
+    "requiredGear": [
+      "マルチグリドル",
+      "鉄鍋・鉄皿"
+    ],
+    "usedGearIds": [
+      "griddle",
+      "iron-plate"
+    ],
+    "usedHeatSourceIds": [
+      "cassette-stove",
+      "wood-stove"
+    ],
+    "steps": [
+      "鉄板に野菜を敷き、上に鮭を乗せて蓋をして蒸し焼きにする。",
+      "混ぜた味噌ダレを回しかけ、バターを乗せてほぐしながら混ぜる。"
+    ],
+    "cookTime": "約25分",
+    "tips": "マルチグリドルで作るとそのまま食卓に出せて便利です。",
+    "kidFriendly": true,
+    "tags": [
+      "魚介",
+      "秋",
+      "ご当地",
+      "マルチグリドル"
+    ]
+  },
+  {
+    "id": "aw-buri-daikon",
+    "name": "旨味染みわたる・ほっこりぶり大根",
+    "meal": "dinner",
+    "servings": 3,
+    "difficulty": "normal",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約410kcal",
+    "activeTime": "20分",
+    "cleanupLevel": 2,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "冬が旬の脂の乗ったブリと、出汁を吸った大根がたまらない和食の王道。",
+    "ingredients": [
+      "ブリ切り身（アラでも可） (300g)",
+      "大根 (1/3本)",
+      "生姜スライス (4枚)",
+      "醤油・みりん (各大さじ3)",
+      "酒 (50ml)",
+      "砂糖 (大さじ1.5)",
+      "水 (300ml)"
+    ],
+    "requiredGear": [
+      "浅型クッカー（鍋）"
+    ],
+    "usedGearIds": [
+      "bottom-wide-cooker",
+      "titanium-pot"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove",
+      "cassette-stove"
+    ],
+    "steps": [
+      "ブリに熱湯をかけて霜降りし、臭みを取る。",
+      "鍋に厚めのいちょう切り大根と調味料・水・生姜を入れて煮る。",
+      "ブリを加えて落し蓋をし、煮汁が少なくなるまで20分煮込む。"
+    ],
+    "cookTime": "約35分",
+    "tips": "一度冷ますとさらに大根に味が染み込みます。",
+    "kidFriendly": true,
+    "tags": [
+      "魚介",
+      "冬",
+      "和食",
+      "煮込み"
+    ]
+  },
+  {
+    "id": "aw-kaki-ajillo",
+    "name": "プリプリ牡蠣とマッシュルームのアヒージョ",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約390kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 2,
+    "prePrep": false,
+    "cost": "high",
+    "description": "冬のキャンパー定番のおつまみ。牡蠣の旨味が出たオイルにバゲットを浸して。",
+    "ingredients": [
+      "加熱用牡蠣 (150g)",
+      "マッシュルーム (6個)",
+      "ニンニク (2片)",
+      "鷹の爪 (1本)",
+      "オリーブオイル (100ml)",
+      "塩 (小さじ1/2)",
+      "バゲット (適量)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner",
+      "wood-stove"
+    ],
+    "steps": [
+      "牡蠣の水気をしっかり拭き取る。",
+      "スキレットにオリーブオイルとニンニク、鷹の爪を入れて弱火で香りを出す。",
+      "牡蠣とマッシュルーム、塩を加えて5〜7分煮る。"
+    ],
+    "cookTime": "約15分",
+    "tips": "水気が残ると油が跳ねるのでキッチンペーパーでよく拭いてください。",
+    "kidFriendly": false,
+    "tags": [
+      "おつまみ",
+      "冬",
+      "牡蠣",
+      "アヒージョ"
+    ]
+  },
+  {
+    "id": "aw-salmon-mushroom-foil",
+    "name": "秋鮭ときのこのレモンバターホイル焼き",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn"
+    ],
+    "calories": "約340kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "包んで焼くだけで洗い物なし！レモンの香りとバター醤油が秋鮭に合う。",
+    "ingredients": [
+      "生鮭切り身 (2切れ)",
+      "しめじ・えのき (各1/2パック)",
+      "玉ねぎスライス (1/4個)",
+      "バター (20g)",
+      "レモンスライス (2枚)",
+      "醤油・塩コショウ (適量)"
+    ],
+    "requiredGear": [
+      "アルミホイル",
+      "焚き火台（またはオーブン）"
+    ],
+    "usedGearIds": [
+      "iron-plate"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove",
+      "bonfire"
+    ],
+    "steps": [
+      "ホイルに玉ねぎ、鮭、きのこ、バター、レモンを乗せて塩コショウし包む。",
+      "薪ストーブのオーブンまたは網の上で15分焼く。",
+      "仕上げに醤油を垂らす。"
+    ],
+    "cookTime": "約20分",
+    "tips": "ホイルは少し余裕を持たせて包むと蒸気でふっくら仕上がります。",
+    "kidFriendly": true,
+    "tags": [
+      "ホイル焼き",
+      "秋",
+      "洗い物楽",
+      "魚介"
+    ]
+  },
+  {
+    "id": "aw-acquapazza-cod",
+    "name": "冬タラとあさりのアクアパッツァ",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "winter"
+    ],
+    "calories": "約310kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 2,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "見た目も華やか、フライパン1つで15分でできる本格魚介イタリアン。",
+    "ingredients": [
+      "生タラ切り身 (2切れ)",
+      "あさり（砂抜き済み） (150g)",
+      "ミニトマト (6個)",
+      "ブラックオリーブ (適量)",
+      "ニンニク (1片)",
+      "白ワイン (50ml)",
+      "オリーブオイル (大さじ2)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン"
+    ],
+    "usedGearIds": [
+      "skillet",
+      "bottom-wide-cooker"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner",
+      "wood-stove"
+    ],
+    "steps": [
+      "オリーブオイルとニンニクを熱し、タラの両面を焼く。",
+      "あさり・トマト・オリーブ・白ワイン・水50mlを加えて蓋をし、8分蒸し煮にする。"
+    ],
+    "cookTime": "約20分",
+    "tips": "残ったスープで締めパスタにすると絶品です。",
+    "kidFriendly": true,
+    "tags": [
+      "魚介",
+      "冬",
+      "洋風",
+      "時短"
+    ]
+  },
+  {
+    "id": "aw-saba-miso-simmer",
+    "name": "ご飯が進む・さばの味噌煮",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約420kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 2,
+    "prePrep": false,
+    "cost": "low",
+    "description": "生姜が効いた甘辛い味噌ダレが脂の乗った秋サバに絡む。",
+    "ingredients": [
+      "さば切り身 (2切れ)",
+      "生姜スライス (4枚)",
+      "長ねぎ (1/2本)",
+      "味噌 (大さじ2)",
+      "酒 (大さじ3)",
+      "みりん・砂糖 (各大さじ1.5)",
+      "水 (100ml)"
+    ],
+    "requiredGear": [
+      "浅型クッカー（鍋）"
+    ],
+    "usedGearIds": [
+      "bottom-wide-cooker",
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner",
+      "wood-stove"
+    ],
+    "steps": [
+      "さばは皮に切れ目を入れ、熱湯をかけて臭みを取る。",
+      "煮汁（味噌以外）と生姜を沸かし、さばを並べて落し蓋をし10分煮る。",
+      "味噌を溶き入れ、長ねぎを加えて煮汁にとろみがつくまで煮詰める。"
+    ],
+    "cookTime": "約20分",
+    "tips": "最初から味噌を入れると焦げやすいので後から溶くのがコツです。",
+    "kidFriendly": true,
+    "tags": [
+      "魚介",
+      "秋",
+      "和食"
+    ]
+  },
+  {
+    "id": "aw-shrimp-garlic-butter",
+    "name": "エビのガーリックバター焼き（ハワイアン風）",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "calories": "約380kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "ニンニクを効かせたバター醤油味。殻付きのまま焼くと香ばしさ倍増！",
+    "ingredients": [
+      "殻付きエビ（バナメイ等） (10尾)",
+      "ニンニクみじん切り (2片)",
+      "バター (25g)",
+      "オリーブオイル (大さじ1)",
+      "白ワイン（または酒） (大さじ1)",
+      "塩コショウ・レモン (適量)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン"
+    ],
+    "usedGearIds": [
+      "skillet",
+      "griddle"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "背ワタを取ったエビに塩コショウする。",
+      "オイルとニンニクを熱し、エビを炒め、火が通ったらバターと白ワインを絡める。"
+    ],
+    "cookTime": "約15分",
+    "tips": "余ったオイルをバゲットにつけて食べても美味しいです。",
+    "kidFriendly": true,
+    "tags": [
+      "魚介",
+      "おつまみ",
+      "スキレット"
+    ]
+  },
+  {
+    "id": "aw-squid-potato-soy",
+    "name": "イカと里芋のほっくり甘辛煮",
+    "meal": "dinner",
+    "servings": 3,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約280kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "イカの旨味が染みた里芋が絶品。熱燗が進む秋冬の和惣菜。",
+    "ingredients": [
+      "スルメイカ（輪切り） (1杯分)",
+      "冷凍里芋 (250g)",
+      "醤油・みりん (各大さじ2)",
+      "酒 (大さじ2)",
+      "砂糖 (大さじ1)",
+      "水 (200ml)"
+    ],
+    "requiredGear": [
+      "深型クッカー（ポット）"
+    ],
+    "usedGearIds": [
+      "titanium-pot"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner",
+      "wood-stove"
+    ],
+    "steps": [
+      "調味料と水を沸かし、イカをさっと煮て一度取り出す（硬くならないよう）。",
+      "冷凍里芋を入れて12分煮て柔らかくなったらイカを戻し、煮汁を絡める。"
+    ],
+    "cookTime": "約20分",
+    "tips": "冷凍里芋を使うと皮むき不要で楽ちんです。",
+    "kidFriendly": false,
+    "tags": [
+      "和食",
+      "秋",
+      "おつまみ"
+    ]
+  },
+  {
+    "id": "aw-kaki-butter-soy",
+    "name": "牡蠣のバター醤油ソテー",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "winter"
+    ],
+    "calories": "約320kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "high",
+    "description": "片栗粉をまぶして焼くことで牡蠣の旨味を逃さずカリッとジューシーに！",
+    "ingredients": [
+      "加熱用牡蠣 (150g)",
+      "片栗粉 (大さじ1.5)",
+      "バター (15g)",
+      "醤油 (大さじ1)",
+      "小ねぎ (適量)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "水気を拭いた牡蠣に片栗粉を薄くまぶす。",
+      "バターで両面をこんがり焼き、仕上げに醤油をジュッと絡める。"
+    ],
+    "cookTime": "約12分",
+    "tips": "焦がし醤油の香りが最高のおつまみになります。",
+    "kidFriendly": false,
+    "tags": [
+      "牡蠣",
+      "冬",
+      "おつまみ",
+      "時短"
+    ]
+  },
+  {
+    "id": "aw-salmon-cream-stew",
+    "name": "秋鮭ときのこの濃厚クリーム煮",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約460kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 2,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "ルーを使わずに生クリーム（または牛乳＋小麦粉）で15分でできるクリーム煮。",
+    "ingredients": [
+      "生鮭切り身 (2切れ)",
+      "しめじ (1パック)",
+      "ほうれん草 (1/2束)",
+      "生クリーム (150ml)",
+      "バター (15g)",
+      "コンソメ (小さじ1)",
+      "塩コショウ (適量)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner",
+      "wood-stove"
+    ],
+    "steps": [
+      "鮭は塩コショウしてバターで焼き色をつける。",
+      "しめじとほうれん草を加えて炒め、生クリームとコンソメを入れて5分煮詰める。"
+    ],
+    "cookTime": "約20分",
+    "tips": "パスタソースとして使っても絶品です。",
+    "kidFriendly": true,
+    "tags": [
+      "魚介",
+      "秋",
+      "冬",
+      "洋風"
+    ]
+  },
+  {
+    "id": "aw-hotate-butter-grill",
+    "name": "殻付きホタテのバター醤油焼き",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約240kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "high",
+    "description": "焚き火やコンロで直火焼き！ぐつぐつ湧いた汁に醤油とバターを落とす至福。",
+    "ingredients": [
+      "殻付きホタテ (4枚)",
+      "バター (20g)",
+      "醤油 (大さじ1)",
+      "酒 (大さじ1)"
+    ],
+    "requiredGear": [
+      "焚き火台（または網）"
+    ],
+    "usedGearIds": [
+      "iron-plate"
+    ],
+    "usedHeatSourceIds": [
+      "bonfire",
+      "wood-stove"
+    ],
+    "steps": [
+      "ホタテの平らな殻を下にして網に乗せる。",
+      "口が開いたら酒とバター・醤油を垂らし、グツグツ煮えたら完成。"
+    ],
+    "cookTime": "約12分",
+    "tips": "軍手とトングを用意して火傷に注意してください。",
+    "kidFriendly": true,
+    "tags": [
+      "魚介",
+      "焚き火",
+      "おつまみ"
+    ]
+  },
+  {
+    "id": "aw-ikura-salmon-foil",
+    "name": "鮭とじゃがいものクリームチーズホイル焼き",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約410kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "クリームチーズが溶けてソースになる濃厚ホイル焼き。",
+    "ingredients": [
+      "生鮭切り身 (2切れ)",
+      "じゃがいも (1個)",
+      "クリームチーズ (40g)",
+      "塩コショウ (適量)",
+      "パセリ (適量)"
+    ],
+    "requiredGear": [
+      "アルミホイル",
+      "焚き火台（またはオーブン）"
+    ],
+    "usedGearIds": [
+      "iron-plate"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove",
+      "bonfire"
+    ],
+    "steps": [
+      "薄切りじゃがいもの上に鮭とちぎったクリームチーズを乗せて塩コショウし、包む。",
+      "オーブンまたは網の上で15分焼く。"
+    ],
+    "cookTime": "約20分",
+    "tips": "ブラックペッパーを多めに振ると味が引き締まります。",
+    "kidFriendly": true,
+    "tags": [
+      "ホイル焼き",
+      "オーブン",
+      "鮭"
+    ]
+  },
+  {
+    "id": "aw-tuna-cabbage-peperoncino",
+    "name": "ツナと春/冬キャベツのアンチョビ風ソテー",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約250kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "常備できるツナ缶でサッと作れる、ワインにも合う温かいおつまみ。",
+    "ingredients": [
+      "ツナ缶 (1缶)",
+      "キャベツ (1/4個)",
+      "ニンニク (1片)",
+      "鷹の爪 (1本)",
+      "醤油 (小さじ1)",
+      "オリーブオイル (大さじ1)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "オリーブオイルでニンニク・鷹の爪を熱し、ざく切りキャベツを炒める。",
+      "ツナ缶を油ごと加え、醤油を垂らしてさっと炒め合わせる。"
+    ],
+    "cookTime": "約10分",
+    "tips": "仕上げに黒胡椒を振ってください。",
+    "kidFriendly": true,
+    "tags": [
+      "おつまみ",
+      "時短",
+      "簡単"
+    ]
+  },
+  {
+    "id": "aw-mackerel-tomato-herb",
+    "name": "サバ缶のトマトチーズ焼き（オーブン風）",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約420kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "サバ水煮缶＋トマト缶＋チーズで驚くほどおしゃれな洋風おつまみに変身！",
+    "ingredients": [
+      "サバ水煮缶 (1缶)",
+      "トマト缶 (1/2缶)",
+      "玉ねぎスライス (1/4個)",
+      "ピザ用チーズ (60g)",
+      "ニンニクチューブ (2cm)",
+      "オリーブオイル (大さじ1)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン",
+      "薪ストーブのオーブン"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove",
+      "single-burner"
+    ],
+    "steps": [
+      "スキレットにオリーブオイルとニンニク、玉ねぎを入れて軽く炒める。",
+      "サバ缶（汁ごと少し）とトマト缶を乗せ、チーズを散らして蓋をするかオーブンで10分焼く。"
+    ],
+    "cookTime": "約15分",
+    "tips": "バゲットを添えると止まらない美味しさです。",
+    "kidFriendly": true,
+    "tags": [
+      "オーブン",
+      "缶詰",
+      "時短",
+      "おつまみ"
+    ]
+  },
+  {
+    "id": "aw-oyster-kombu-mushi",
+    "name": "牡蠣の昆布蒸し（かんかん焼き風）",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "winter"
+    ],
+    "calories": "約210kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "high",
+    "description": "メスティンや鍋に昆布を敷いてお酒で蒸すだけ。牡蠣本来の濃厚な旨味を堪能。",
+    "ingredients": [
+      "殻付きまたはむき身牡蠣 (200g)",
+      "だし昆布 (10cm)",
+      "酒 (50ml)",
+      "ポン酢・レモン (適量)"
+    ],
+    "requiredGear": [
+      "メスティン",
+      "深型クッカー（ポット）"
+    ],
+    "usedGearIds": [
+      "mestin",
+      "titanium-pot"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner",
+      "wood-stove"
+    ],
+    "steps": [
+      "鍋底に昆布を敷き、牡蠣を並べて酒を回しかける。",
+      "蓋をして中火で5〜8分蒸し焼きにする。"
+    ],
+    "cookTime": "約12分",
+    "tips": "蒸し汁も絶品なので捨てずに味わってください。",
+    "kidFriendly": false,
+    "tags": [
+      "牡蠣",
+      "冬",
+      "蒸し料理"
+    ]
+  },
+  {
+    "id": "aw-cod-meuniere-butter",
+    "name": "タラのムニエル・焦がしバターレモンソース",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "winter"
+    ],
+    "calories": "約350kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 2,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "外はカリッ、中はふわっ。簡単なソースでレストランの味に。",
+    "ingredients": [
+      "生タラ切り身 (2切れ)",
+      "薄力粉 (大さじ1.5)",
+      "バター (25g)",
+      "醤油 (小さじ2)",
+      "レモン汁 (小さじ2)",
+      "塩コショウ (適量)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "タラに塩コショウし、薄力粉を薄くまぶす。",
+      "バター15gで両面をこんがり焼き取り出す。",
+      "残りのバター10gを焦がし、醤油とレモン汁を加えてソースをかけ完成。"
+    ],
+    "cookTime": "約15分",
+    "tips": "水気をよく拭いてから粉をつけるのがカリッと焼くコツ。",
+    "kidFriendly": true,
+    "tags": [
+      "魚介",
+      "冬",
+      "洋風"
+    ]
+  },
+  {
+    "id": "aw-octopus-garlic-potato",
+    "name": "タコとじゃがいものガリシア風炒め",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約310kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "パプリカパウダーがあればさらに本格的！お酒が進むスペインバル風おつまみ。",
+    "ingredients": [
+      "茹でタコ（ぶつ切り） (150g)",
+      "じゃがいも (2個)",
+      "ニンニク (1片)",
+      "オリーブオイル (大さじ2)",
+      "塩・パプリカパウダー (適量)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "下茹でした（または薄切りの）じゃがいもとニンニクをオイルで炒める。",
+      "タコを加えてさっと炒め合わせ、塩とパプリカパウダーを振る。"
+    ],
+    "cookTime": "約15分",
+    "tips": "タコは炒めすぎると硬くなるので最後に加えます。",
+    "kidFriendly": false,
+    "tags": [
+      "おつまみ",
+      "洋風",
+      "魚介"
+    ]
+  },
+  {
+    "id": "aw-chikuwa-iso-cheese",
+    "name": "ちくわと長ねぎの磯辺チーズ焼き",
+    "meal": "snack",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約220kcal",
+    "activeTime": "5分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "コスパ最強の即席おつまみ。青のりの香りと焦げたチーズがビールに合う。",
+    "ingredients": [
+      "ちくわ (4本)",
+      "長ねぎ (1/2本)",
+      "ピザ用チーズ (50g)",
+      "青のり (小さじ1)",
+      "マヨネーズ (大さじ1)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン"
+    ],
+    "usedGearIds": [
+      "skillet",
+      "sierra-cup"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner",
+      "wood-stove"
+    ],
+    "steps": [
+      "斜め切りのちくわと長ねぎをマヨネーズで炒める。",
+      "チーズを乗せて溶かし、青のりを振る。"
+    ],
+    "cookTime": "約8分",
+    "tips": "一味唐辛子を少し振っても美味しいです。",
+    "kidFriendly": true,
+    "tags": [
+      "おつまみ",
+      "時短",
+      "コスパ"
+    ]
+  },
+  {
+    "id": "aw-salmon-chazuke-rich",
+    "name": "焼き鮭とイクラの贅沢だし茶漬け",
+    "meal": "breakfast",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約380kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "寒い朝の〆や朝食に。熱い出汁をかけてサラサラッと体が温まる。",
+    "ingredients": [
+      "塩鮭 (1〜2切れ)",
+      "いくら（お好みで） (適量)",
+      "ご飯 (2杯分)",
+      "白だし (大さじ2)",
+      "お湯 (350ml)",
+      "刻み海苔・わさび・あられ (適量)"
+    ],
+    "requiredGear": [
+      "シェラカップ",
+      "深型クッカー（ポット）"
+    ],
+    "usedGearIds": [
+      "sierra-cup",
+      "titanium-pot"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "鮭を焼いてほぐす。",
+      "ご飯に鮭・海苔・いくら・わさびを乗せ、熱々の白だし汁をかける。"
+    ],
+    "cookTime": "約12分",
+    "tips": "お酒を飲んだ翌朝に最高に染みます。",
+    "kidFriendly": true,
+    "tags": [
+      "朝食",
+      "和食",
+      "冬"
+    ]
+  },
+  {
+    "id": "aw-shirasu-cabbage-cheese",
+    "name": "しらすとキャベツのチーズガレット",
+    "meal": "breakfast",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "calories": "約280kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "生地いらず！キャベツとチーズを焼くだけでパリパリ香ばしい朝食に。",
+    "ingredients": [
+      "千切りキャベツ (100g)",
+      "しらす (30g)",
+      "ピザ用チーズ (60g)",
+      "片栗粉 (大さじ1)",
+      "ごま油 (大さじ1)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "キャベツ・しらす・チーズ・片栗粉を混ぜる。",
+      "ごま油を熱したスキレットに丸く広げ、両面をカリッと焼く。"
+    ],
+    "cookTime": "約12分",
+    "tips": "ポン酢や醤油を少し垂らして食べても美味しいです。",
+    "kidFriendly": true,
+    "tags": [
+      "朝食",
+      "時短",
+      "ヘルシー"
+    ]
+  },
+  {
+    "id": "aw-clam-sake-steamed-butter",
+    "name": "あさりのバター酒蒸し（柚子胡椒風味）",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "calories": "約160kcal",
+    "activeTime": "5分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "5分でできる最高のおつまみ。ピリッと柚子胡椒がアクセント。",
+    "ingredients": [
+      "あさり（砂抜き済み） (250g)",
+      "酒 (50ml)",
+      "バター (15g)",
+      "柚子胡椒 (小さじ1/2)",
+      "小ねぎ (適量)"
+    ],
+    "requiredGear": [
+      "深型クッカー（ポット）",
+      "スキレット/鉄フライパン"
+    ],
+    "usedGearIds": [
+      "titanium-pot",
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "鍋にあさりと酒を入れて蓋をし、口が開くまで中火で蒸す。",
+      "バターと柚子胡椒を加えてひと混ぜし、小ねぎを散らす。"
+    ],
+    "cookTime": "約8分",
+    "tips": "スープが絶品なので残さず飲んでください。",
+    "kidFriendly": false,
+    "tags": [
+      "おつまみ",
+      "時短",
+      "魚介"
+    ]
+  },
+  {
+    "id": "aw-yellowtail-teriyaki",
+    "name": "照り照り！ブリの甘辛照り焼き",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "winter"
+    ],
+    "calories": "約410kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 2,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "冬の寒ブリは脂が乗って絶品。ご飯が止まらない和の定番。",
+    "ingredients": [
+      "ブリ切り身 (2切れ)",
+      "醤油・みりん・酒 (各大さじ1.5)",
+      "砂糖 (大さじ1)",
+      "サラダ油 (小さじ1)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "ブリに薄く塩を振って10分置き、水気を拭く。",
+      "油で両面を焼き、余分な油を拭き取ってから調味料を煮絡める。"
+    ],
+    "cookTime": "約15分",
+    "tips": "焦げやすいのでタレを入れたら弱火にします。",
+    "kidFriendly": true,
+    "tags": [
+      "魚介",
+      "冬",
+      "和食"
+    ]
+  },
+  {
+    "id": "aw-squid-butter-kimchi",
+    "name": "イカとキムチの濃厚バター炒め",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約280kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "イカの食感とキムチの旨味にバターのコクが加わった最強のおつまみ。",
+    "ingredients": [
+      "イカ（カット済み） (150g)",
+      "白菜キムチ (120g)",
+      "ニラ (1/3束)",
+      "バター (15g)",
+      "醤油 (小さじ1)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "バターでイカを炒め、火が通ったらキムチとニラを加えて炒め合わせる。",
+      "仕上げに醤油を少し垂らす。"
+    ],
+    "cookTime": "約10分",
+    "tips": "豚肉を少し足してもボリュームが出ます。",
+    "kidFriendly": false,
+    "tags": [
+      "おつまみ",
+      "時短",
+      "韓国風"
+    ]
+  },
+  {
+    "id": "aw-fish-cheese-burger",
+    "name": "白身魚フライのあったかチーズバーガー",
+    "meal": "lunch",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "calories": "約540kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "冷凍や惣菜の白身魚フライをホットサンドメーカーやオーブンでカリッと温めて挟むだけ。",
+    "ingredients": [
+      "バンズ（またはイングリッシュマフィン） (2個)",
+      "市販の白身魚フライ (2枚)",
+      "スライスチーズ (2枚)",
+      "タルタルソース (適量)",
+      "レタス (2枚)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン",
+      "薪ストーブのオーブン"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove",
+      "single-burner"
+    ],
+    "steps": [
+      "バンズと魚フライを温める（オーブンなら5分）。",
+      "チーズ、タルタル、レタスを挟んで完成。"
+    ],
+    "cookTime": "約10分",
+    "tips": "お昼の定番メニューにぴったりです。",
+    "kidFriendly": true,
+    "tags": [
+      "ランチ",
+      "時短",
+      "子供喜ぶ"
+    ]
+  },
+  {
+    "id": "aw-cod-potato-griddle",
+    "name": "タラとじゃがいものバスク風トマト煮",
+    "meal": "dinner",
+    "servings": 3,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約360kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 2,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "ニンニクとパプリカの甘みがタラに染み込む、体の温まる魚介煮込み。",
+    "ingredients": [
+      "生タラ切り身 (3切れ)",
+      "じゃがいも (2個)",
+      "パプリカ (1/2個)",
+      "トマト缶 (1/2缶)",
+      "ニンニク (1片)",
+      "白ワイン (50ml)",
+      "オリーブオイル (大さじ2)"
+    ],
+    "requiredGear": [
+      "浅型クッカー（鍋）"
+    ],
+    "usedGearIds": [
+      "bottom-wide-cooker",
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner",
+      "wood-stove"
+    ],
+    "steps": [
+      "オイルとニンニクを熱し、薄切りじゃがいもとパプリカを炒める。",
+      "白ワイン、トマト缶、水100mlを加えて10分煮て、タラを乗せてさらに7分煮る。"
+    ],
+    "cookTime": "約25分",
+    "tips": "タラは崩れやすいので混ぜずに煮るのがコツです。",
+    "kidFriendly": true,
+    "tags": [
+      "魚介",
+      "冬",
+      "洋風"
+    ]
+  },
+  {
+    "id": "aw-seafood-kimchi-tofu",
+    "name": "海鮮スンドゥブチゲ（あさり・エビ入り）",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約350kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "あさりとエビの出汁が出たピリ辛スープで芯から温まる韓国鍋。",
+    "ingredients": [
+      "絹ごし豆腐 (1丁)",
+      "あさり (150g)",
+      "むきエビ (80g)",
+      "キムチ (100g)",
+      "卵 (1個)",
+      "長ねぎ (1/2本)",
+      "コチュジャン (大さじ1)",
+      "鶏ガラスープ (400ml)"
+    ],
+    "requiredGear": [
+      "深型クッカー（ポット）",
+      "シェラカップ"
+    ],
+    "usedGearIds": [
+      "titanium-pot"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner",
+      "cassette-stove"
+    ],
+    "steps": [
+      "スープにコチュジャンとキムチ、魚介を入れて沸かす。",
+      "大きく崩した豆腐と長ねぎを入れて5分煮る。",
+      "仕上げに卵を落とす。"
+    ],
+    "cookTime": "約15分",
+    "tips": "ご飯を入れてスープご飯にするのがおすすめです。",
+    "kidFriendly": false,
+    "tags": [
+      "韓国風",
+      "冬",
+      "鍋"
+    ]
+  },
+  {
+    "id": "aw-salmon-dutch-rice-pasta",
+    "name": "鮭とほうれん草のワンパンペンネグラタン",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約580kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "パスタを別茹でしない！スキレット1つで完結し、オーブンで焼けば極上。",
+    "ingredients": [
+      "ペンネ (120g)",
+      "生鮭 (2切れ)",
+      "ほうれん草 (1/2束)",
+      "牛乳 (300ml)",
+      "水 (150ml)",
+      "コンソメ (小さじ1.5)",
+      "ピザ用チーズ (60g)",
+      "バター (15g)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン",
+      "薪ストーブのオーブン"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove",
+      "single-burner"
+    ],
+    "steps": [
+      "スキレットにバターで鮭を焼き、牛乳・水・コンソメ・ペンネを加えて混ぜながら8分煮る。",
+      "ほうれん草を混ぜ、チーズを乗せてオーブンまたは蓋で焼き溶かす。"
+    ],
+    "cookTime": "約20分",
+    "tips": "牛乳が吹きこぼれないよう弱火〜中火で煮るのがポイントです。",
+    "kidFriendly": true,
+    "tags": [
+      "オーブン",
+      "薪ストーブ",
+      "パスタ",
+      "洗い物楽"
+    ]
+  },
+  {
+    "id": "aw-shishamo-garlic-oil",
+    "name": "子持ちししゃものアヒージョ",
+    "meal": "snack",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約310kcal",
+    "activeTime": "5分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "ししゃもを丸ごとオイルで煮るだけ！意外なほど洋風おつまみに変身。",
+    "ingredients": [
+      "子持ちししゃも (8尾)",
+      "ニンニク (1片)",
+      "鷹の爪 (1本)",
+      "オリーブオイル (80ml)",
+      "塩 (少々)",
+      "パセリ (適量)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン"
+    ],
+    "usedGearIds": [
+      "skillet",
+      "sierra-cup"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "スキレットにオイル・ニンニク・鷹の爪を熱し、ししゃもを並べて弱火で6〜7分煮る。"
+    ],
+    "cookTime": "約10分",
+    "tips": "頭から丸ごと食べられてカルシウムも満点です。",
+    "kidFriendly": false,
+    "tags": [
+      "おつまみ",
+      "時短",
+      "コスパ"
+    ]
+  },
+  {
+    "id": "aw-tuna-corn-butter-foil",
+    "name": "ツナとコーンとじゃがいもの明太バターホイル",
+    "meal": "snack",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約340kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "ほくほくじゃがいもに明太マヨバターが絡む、子どもも大人も大好きなおかず。",
+    "ingredients": [
+      "じゃがいも (2個)",
+      "ツナ缶 (1缶)",
+      "コーン (50g)",
+      "明太子（またはタラコ） (1腹)",
+      "バター (15g)",
+      "マヨネーズ (大さじ1)"
+    ],
+    "requiredGear": [
+      "アルミホイル",
+      "焚き火台（またはオーブン）"
+    ],
+    "usedGearIds": [
+      "iron-plate"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove",
+      "bonfire"
+    ],
+    "steps": [
+      "薄切りじゃがいもの上にツナ・コーン・ほぐした明太子・バター・マヨを乗せて包む。",
+      "オーブンまたは焚き火の網の上で15分焼く。"
+    ],
+    "cookTime": "約20分",
+    "tips": "ピザ用チーズを乗せるとさらに豪華になります。",
+    "kidFriendly": true,
+    "tags": [
+      "ホイル焼き",
+      "オーブン",
+      "洗い物楽"
+    ]
+  },
+  {
+    "id": "aw-kaki-doria-oven",
+    "name": "牡蠣とバターライスのオーブンドリア",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "normal",
+    "season": [
+      "winter"
+    ],
+    "calories": "約620kcal",
+    "activeTime": "20分",
+    "cleanupLevel": 2,
+    "prePrep": false,
+    "cost": "high",
+    "description": "冬のご馳走！ホワイトソースと牡蠣の旨味がご飯に染み込む熱々ドリア。",
+    "ingredients": [
+      "温かいご飯 (2杯分)",
+      "加熱用牡蠣 (150g)",
+      "ホワイトソース缶 (1缶)",
+      "バター (20g)",
+      "ピザ用チーズ (80g)",
+      "パン粉 (少々)"
+    ],
+    "requiredGear": [
+      "薪ストーブのオーブン",
+      "スキレット"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove"
+    ],
+    "steps": [
+      "スキレットでバター10gとご飯を炒め、平らに敷く。",
+      "ソテーした牡蠣とホワイトソース、チーズ、パン粉を乗せる。",
+      "薪ストーブのオーブンで15〜20分、焼き色がつくまで焼く。"
+    ],
+    "cookTime": "約30分",
+    "tips": "ご飯に少し塩コショウしておくと味がぼやけません。",
+    "kidFriendly": true,
+    "tags": [
+      "オーブン",
+      "薪ストーブ",
+      "冬",
+      "牡蠣"
+    ]
+  },
+  {
+    "id": "aw-kani-gratin-oven",
+    "name": "カニカマとマカロニの節約クリーミーグラタン",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "winter"
+    ],
+    "calories": "約460kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 2,
+    "prePrep": false,
+    "cost": "low",
+    "description": "本物のカニがなくてもカニカマで驚くほど美味しい！熱々で幸せな冬グラタン。",
+    "ingredients": [
+      "カニカマ (1パック)",
+      "マカロニ (60g)",
+      "玉ねぎ (1/2個)",
+      "ホワイトソース缶 (1缶)",
+      "ピザ用チーズ (70g)",
+      "バター (10g)"
+    ],
+    "requiredGear": [
+      "薪ストーブのオーブン",
+      "スキレット"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove"
+    ],
+    "steps": [
+      "茹でたマカロニ、炒めた玉ねぎ、ほぐしたカニカマをホワイトソースと混ぜる。",
+      "チーズを乗せて薪ストーブのオーブンで15分焼く。"
+    ],
+    "cookTime": "約25分",
+    "tips": "コーンを加えても甘みが増して美味しいです。",
+    "kidFriendly": true,
+    "tags": [
+      "オーブン",
+      "薪ストーブ",
+      "コスパ",
+      "子供喜ぶ"
+    ]
   }
 ]

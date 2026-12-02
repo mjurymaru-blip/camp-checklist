@@ -1842,5 +1842,1455 @@
     ],
     "cookTime": "約15分",
     "tips": "卵黄をトッピングするとマイルドに。"
+  },
+  {
+    "id": "aw-nabeyaki-udon",
+    "name": "具だくさん熱々・鍋焼きうどん",
+    "meal": "lunch",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約520kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "冷凍うどんとえび天・卵・餅を鍋で煮込む、冬キャンプ最強のあったかランチ。",
+    "ingredients": [
+      "冷凍うどん (2玉)",
+      "えび天ぷら（惣菜） (2本)",
+      "長ねぎ (1/2本)",
+      "しいたけ (2枚)",
+      "かまぼこ (4切れ)",
+      "卵 (2個)",
+      "麺つゆ（3倍濃縮） (80ml)",
+      "水 (600ml)"
+    ],
+    "requiredGear": [
+      "浅型クッカー（鍋）"
+    ],
+    "usedGearIds": [
+      "bottom-wide-cooker",
+      "titanium-pot"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner",
+      "wood-stove"
+    ],
+    "steps": [
+      "鍋に水と麺つゆを沸かし、しいたけ・ねぎ・凍ったままのうどんを入れて煮る。",
+      "かまぼこ・卵・えび天を乗せて蓋をし、卵が半熟になったら完成。"
+    ],
+    "cookTime": "約12分",
+    "tips": "お餅を1個入れるとボリューム満点になります。",
+    "kidFriendly": true,
+    "tags": [
+      "麺",
+      "うどん",
+      "冬",
+      "ランチ"
+    ]
+  },
+  {
+    "id": "aw-miso-nikomi-udon",
+    "name": "名古屋風・濃厚味噌煮込みうどん",
+    "meal": "lunch",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "winter"
+    ],
+    "calories": "約560kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "赤味噌ベースのコク深いスープに太めのうどんと鶏肉・油揚げが絡む冬の名物。",
+    "ingredients": [
+      "ゆでうどん（または冷凍うどん） (2玉)",
+      "鶏もも肉 (100g)",
+      "油揚げ (1枚)",
+      "長ねぎ (1/2本)",
+      "赤味噌（または合わせ味噌） (大さじ3)",
+      "和風だしの素 (小さじ2)",
+      "みりん (大さじ1)",
+      "卵 (2個)",
+      "水 (600ml)"
+    ],
+    "requiredGear": [
+      "浅型クッカー（鍋）"
+    ],
+    "usedGearIds": [
+      "bottom-wide-cooker"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner",
+      "wood-stove"
+    ],
+    "steps": [
+      "水とだしを沸かし、一口大の鶏肉と油揚げを煮る。",
+      "味噌とみりんを溶き、うどんと長ねぎを加えて5分煮込む。",
+      "最後に卵を落とす。"
+    ],
+    "cookTime": "約18分",
+    "tips": "少し硬めの生うどんをそのまま煮込むとスープにとろみが出て本格的です。",
+    "kidFriendly": true,
+    "tags": [
+      "麺",
+      "うどん",
+      "冬",
+      "ご当地"
+    ]
+  },
+  {
+    "id": "aw-houtou-yamanashi",
+    "name": "山梨風・かぼちゃたっぷりほうとう",
+    "meal": "dinner",
+    "servings": 3,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約540kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "とろけたかぼちゃの甘みと味噌スープ、平打ち麺が体を芯から温める秋冬の定番。",
+    "ingredients": [
+      "ほうとう麺（または幅広うどん） (300g)",
+      "かぼちゃ (200g)",
+      "豚バラ肉 (150g)",
+      "白菜 (3枚)",
+      "人参 (1/3本)",
+      "しめじ (1/2パック)",
+      "味噌 (大さじ4)",
+      "だし汁 (900ml)"
+    ],
+    "requiredGear": [
+      "浅型クッカー（鍋）"
+    ],
+    "usedGearIds": [
+      "bottom-wide-cooker",
+      "dutch-oven"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove",
+      "cassette-stove"
+    ],
+    "steps": [
+      "だし汁でかぼちゃ、人参、豚肉を煮る。",
+      "麺を打ち粉がついたまま（生麺の場合）入れて8〜10分煮る。",
+      "白菜としめじを加え、味噌を溶き入れてひと煮立ちさせる。"
+    ],
+    "cookTime": "約25分",
+    "tips": "かぼちゃが少し煮崩れるくらいがとろみがついて美味しいです。",
+    "kidFriendly": true,
+    "tags": [
+      "麺",
+      "秋",
+      "冬",
+      "ご当地"
+    ]
+  },
+  {
+    "id": "aw-curry-udon-toromi",
+    "name": "和風だしのとろ〜りカレーうどん",
+    "meal": "lunch",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約540kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "片栗粉でとろみをつけたスープが冷めにくく、寒い外でも最後まで熱々！",
+    "ingredients": [
+      "冷凍うどん (2玉)",
+      "豚バラ肉 (120g)",
+      "長ねぎ (1/2本)",
+      "油揚げ (1枚)",
+      "麺つゆ（3倍濃縮） (70ml)",
+      "カレールー (2片)",
+      "水 (600ml)",
+      "水溶き片栗粉 (適量)"
+    ],
+    "requiredGear": [
+      "深型クッカー（ポット）"
+    ],
+    "usedGearIds": [
+      "titanium-pot"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "麺つゆと水を沸かし、豚肉とねぎ、油揚げを煮る。",
+      "カレールーを溶かし、うどんを入れて温める。",
+      "水溶き片栗粉でとろみをつけて完成。"
+    ],
+    "cookTime": "約15分",
+    "tips": "温泉卵やチーズをトッピングしても最高です。",
+    "kidFriendly": true,
+    "tags": [
+      "麺",
+      "うどん",
+      "カレー",
+      "冬"
+    ]
+  },
+  {
+    "id": "aw-ankake-yakisoba",
+    "name": "熱々五目あんかけ焼きそば",
+    "meal": "lunch",
+    "servings": 2,
+    "difficulty": "normal",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約580kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 2,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "カリッと焼いた麺にとろとろの中華あんをたっぷりかけていただく満足ランチ。",
+    "ingredients": [
+      "蒸し焼きそば麺 (2玉)",
+      "豚こま肉 (100g)",
+      "むきエビ (60g)",
+      "白菜・人参・青梗菜・うずら卵 (各適量)",
+      "鶏ガラスープ (300ml)",
+      "醤油・オイスターソース (各大さじ1)",
+      "水溶き片栗粉 (適量)",
+      "ごま油 (大さじ1.5)"
+    ],
+    "requiredGear": [
+      "マルチグリドル",
+      "スキレット/鉄フライパン"
+    ],
+    "usedGearIds": [
+      "griddle",
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "麺にごま油を絡め、鉄板でほぐさずに両面をカリッと焼き皿に取る。",
+      "同じ鉄板で具材を炒め、スープと調味料を加えて煮立て、水溶き片栗粉でとろみをつける。",
+      "焼いた麺の上にあんをかける。"
+    ],
+    "cookTime": "約20分",
+    "tips": "お酢とからしを添えるとお店の味になります。",
+    "kidFriendly": true,
+    "tags": [
+      "麺",
+      "ランチ",
+      "冬",
+      "中華"
+    ]
+  },
+  {
+    "id": "aw-tantanmen-easy",
+    "name": "豆乳と練りごまの濃厚担々麺",
+    "meal": "lunch",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約610kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "無調整豆乳を使えばコク深くマイルドな担々麺スープがあっという間に完成！",
+    "ingredients": [
+      "中華麺（またはインスタント塩ラーメン） (2玉)",
+      "豚ひき肉 (100g)",
+      "もやし・青梗菜 (適量)",
+      "無調整豆乳 (300ml)",
+      "水 (200ml)",
+      "鶏ガラスープの素 (大さじ1)",
+      "白練りごま (大さじ2)",
+      "豆板醤・ラー油 (適量)"
+    ],
+    "requiredGear": [
+      "深型クッカー（ポット）"
+    ],
+    "usedGearIds": [
+      "titanium-pot"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "ひき肉と豆板醤を炒める。",
+      "水・鶏ガラスープ・練りごまを加えて沸かし、豆乳を入れて沸騰させないよう温める。",
+      "茹でた麺に乗せ、ラー油を垂らす。"
+    ],
+    "cookTime": "約15分",
+    "tips": "豆乳は沸騰させると分離するので弱火で温めるのがコツ。",
+    "kidFriendly": false,
+    "tags": [
+      "麺",
+      "ラーメン",
+      "冬"
+    ]
+  },
+  {
+    "id": "aw-sankousen-ramen",
+    "name": "サンラータン麺（酸辣湯麺）",
+    "meal": "lunch",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約490kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "お酢の酸味とラー油の辛味、とろみスープがクセになる冬におすすめの一杯。",
+    "ingredients": [
+      "中華麺 (2玉)",
+      "豆腐 (1/3丁)",
+      "しいたけ・えのき (各適量)",
+      "溶き卵 (1個)",
+      "鶏ガラスープ (600ml)",
+      "醤油 (大さじ1.5)",
+      "酢 (大さじ2)",
+      "水溶き片栗粉・ラー油 (適量)"
+    ],
+    "requiredGear": [
+      "深型クッカー（ポット）"
+    ],
+    "usedGearIds": [
+      "titanium-pot"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "具材を鶏ガラスープと醤油で煮て、水溶き片栗粉でとろみをつけ溶き卵を流す。",
+      "茹でた麺にかけ、酢とラー油をたっぷり回しかける。"
+    ],
+    "cookTime": "約15分",
+    "tips": "黒酢を使うとさらに本格的なコクが出ます。",
+    "kidFriendly": false,
+    "tags": [
+      "麺",
+      "ラーメン",
+      "中華"
+    ]
+  },
+  {
+    "id": "aw-chicken-paitan-noodle",
+    "name": "濃厚鶏白湯（とりぱいたん）ラーメン",
+    "meal": "lunch",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約550kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "鶏ガラスープに牛乳と少しの味噌・ニンニクを足すだけで驚くほど濃厚な白湯スープに！",
+    "ingredients": [
+      "中華麺 (2玉)",
+      "鶏もも肉またはサラダチキン (100g)",
+      "長ねぎ (1/2本)",
+      "牛乳 (150ml)",
+      "水 (450ml)",
+      "鶏ガラスープの素 (大さじ1.5)",
+      "白味噌 (小さじ1)",
+      "おろしニンニク (小さじ1/2)"
+    ],
+    "requiredGear": [
+      "深型クッカー（ポット）"
+    ],
+    "usedGearIds": [
+      "titanium-pot"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "水・鶏ガラスープ・味噌・ニンニクを沸かし、牛乳を加えて温める。",
+      "茹でた麺に注ぎ、鶏肉とねぎ、黒胡椒を乗せる。"
+    ],
+    "cookTime": "約12分",
+    "tips": "柚子胡椒を少し溶かしながら食べても絶品です。",
+    "kidFriendly": true,
+    "tags": [
+      "麺",
+      "ラーメン",
+      "冬",
+      "時短"
+    ]
+  },
+  {
+    "id": "aw-oven-mac-and-cheese",
+    "name": "濃厚チェダーのマカロニ＆チーズ（オーブン焼き）",
+    "meal": "dinner",
+    "servings": 3,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約620kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 2,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "アメリカキャンプの定番！茹でたマカロニに濃厚チーズソースを絡め、オーブンで焼く。",
+    "ingredients": [
+      "マカロニ (150g)",
+      "牛乳 (200ml)",
+      "チェダーチーズ（またはピザ用チーズ） (120g)",
+      "バター (20g)",
+      "薄力粉 (大さじ1)",
+      "ベーコン (60g)",
+      "パン粉 (少々)"
+    ],
+    "requiredGear": [
+      "薪ストーブのオーブン",
+      "スキレット"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove"
+    ],
+    "steps": [
+      "スキレットでバターとベーコンを炒め、薄力粉を絡めて牛乳を少しずつ加え混ぜる。",
+      "茹でたマカロニとチーズを混ぜ、パン粉を振る。",
+      "薪ストーブのオーブンで10〜15分焼き色がつくまで焼く。"
+    ],
+    "cookTime": "約25分",
+    "tips": "子どもから大人まで大好きな禁断のハイカロリーメニューです。",
+    "kidFriendly": true,
+    "tags": [
+      "オーブン",
+      "薪ストーブ",
+      "チーズ",
+      "パスタ"
+    ]
+  },
+  {
+    "id": "aw-oven-bolognese-gratin",
+    "name": "ボロネーゼとナスのオーブンパスタ",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn"
+    ],
+    "calories": "約590kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 2,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "秋ナスと市販のミートソースをパスタに絡め、チーズを乗せてオーブン焼きに。",
+    "ingredients": [
+      "ペンネまたはショートパスタ (140g)",
+      "ナス (2本)",
+      "市販のミートソース (1袋)",
+      "ピザ用チーズ (70g)",
+      "オリーブオイル (大さじ1.5)"
+    ],
+    "requiredGear": [
+      "薪ストーブのオーブン",
+      "スキレット"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "wood-stove"
+    ],
+    "steps": [
+      "スキレットで乱切りナスを炒め、茹でたペンネとミートソースを混ぜる。",
+      "チーズを散らし、薪ストーブのオーブンで15分焼く。"
+    ],
+    "cookTime": "約25分",
+    "tips": "ナスが油とソースを吸ってジューシーに仕上がります。",
+    "kidFriendly": true,
+    "tags": [
+      "オーブン",
+      "薪ストーブ",
+      "秋",
+      "パスタ"
+    ]
+  },
+  {
+    "id": "aw-kinoko-cream-pasta",
+    "name": "たっぷり秋きのこの濃厚クリームパスタ",
+    "meal": "lunch",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn"
+    ],
+    "calories": "約570kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "ワンパンで作れる！きのこの旨味が溶け込んだクリームがパスタに絡む。",
+    "ingredients": [
+      "パスタ（1.6mm） (160g)",
+      "しめじ・舞茸・エリンギ (計150g)",
+      "ベーコン (60g)",
+      "牛乳 (350ml)",
+      "水 (150ml)",
+      "コンソメ (小さじ1.5)",
+      "バター (15g)",
+      "黒胡椒 (適量)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン",
+      "浅型クッカー（鍋）"
+    ],
+    "usedGearIds": [
+      "skillet",
+      "bottom-wide-cooker"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "バターでベーコンときのこを炒める。",
+      "水・牛乳・コンソメ・半分に折ったパスタを加え、混ぜながら規定時間煮る。",
+      "とろみがついたら黒胡椒を振る。"
+    ],
+    "cookTime": "約15分",
+    "tips": "粉チーズをたっぷり振るとさらに濃厚になります。",
+    "kidFriendly": true,
+    "tags": [
+      "パスタ",
+      "秋",
+      "ワンパン"
+    ]
+  },
+  {
+    "id": "aw-kaki-peperoncino",
+    "name": "牡蠣と春菊の大人ペペロンチーノ",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "normal",
+    "season": [
+      "winter"
+    ],
+    "calories": "約520kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 2,
+    "prePrep": false,
+    "cost": "high",
+    "description": "牡蠣の旨味と春菊のほろ苦さが白ワインに合う冬の贅沢パスタ。",
+    "ingredients": [
+      "パスタ (160g)",
+      "加熱用牡蠣 (120g)",
+      "春菊 (1/2束)",
+      "ニンニク (2片)",
+      "鷹の爪 (1本)",
+      "オリーブオイル (大さじ3)",
+      "塩 (適量)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "パスタを茹でる。オイルでニンニクと鷹の爪を熱し、水気を拭いた牡蠣を焼く。",
+      "茹で汁大さじ3を加えて乳化させ、パスタとざく切り春菊を加えてさっと絡める。"
+    ],
+    "cookTime": "約20分",
+    "tips": "春菊は火を止める直前に入れて食感を残すのがコツです。",
+    "kidFriendly": false,
+    "tags": [
+      "パスタ",
+      "冬",
+      "牡蠣"
+    ]
+  },
+  {
+    "id": "aw-salmon-spinach-cream-pasta",
+    "name": "秋鮭とほうれん草のサーモンクリームパスタ",
+    "meal": "lunch",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約610kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "秋鮭の塩気とクリームソースの王道コンビ。見た目もピンクと緑で綺麗！",
+    "ingredients": [
+      "パスタ (160g)",
+      "生鮭（または塩鮭） (2切れ)",
+      "ほうれん草 (1/2束)",
+      "生クリーム（または牛乳＋バター） (200ml)",
+      "ニンニク (1片)",
+      "コンソメ (小さじ1)",
+      "バター (15g)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン"
+    ],
+    "usedGearIds": [
+      "skillet",
+      "bottom-wide-cooker"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "バターで鮭とほうれん草を炒め、鮭を軽くほぐす。",
+      "茹でたパスタと生クリーム・コンソメを加えて軽く煮詰める。"
+    ],
+    "cookTime": "約18分",
+    "tips": "塩鮭を使う場合は塩分を控えめにしてください。",
+    "kidFriendly": true,
+    "tags": [
+      "パスタ",
+      "秋",
+      "鮭"
+    ]
+  },
+  {
+    "id": "aw-kamonegi-soba",
+    "name": "鴨南蛮風・鶏肉と焼きねぎのあったか蕎麦",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約460kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "年越しキャンプや冬の夜に！香ばしく焼いた長ねぎと鶏肉の出汁が染みるお蕎麦。",
+    "ingredients": [
+      "ゆで蕎麦（または冷凍蕎麦） (2玉)",
+      "鶏もも肉（または合鴨スモーク） (120g)",
+      "長ねぎ (1本)",
+      "麺つゆ（3倍濃縮） (100ml)",
+      "水 (600ml)",
+      "七味唐辛子・柚子皮 (適量)"
+    ],
+    "requiredGear": [
+      "深型クッカー（ポット）"
+    ],
+    "usedGearIds": [
+      "titanium-pot"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner",
+      "wood-stove"
+    ],
+    "steps": [
+      "ぶつ切りの長ねぎと鶏肉を鍋で焼き色がつくまで焼く。",
+      "水と麺つゆを加えて5分煮て出汁を出す。",
+      "蕎麦を加えて温め、七味を振る。"
+    ],
+    "cookTime": "約15分",
+    "tips": "ねぎを真っ黒になる手前までしっかり焼くのが美味しさの秘訣です。",
+    "kidFriendly": true,
+    "tags": [
+      "麺",
+      "蕎麦",
+      "冬",
+      "和食"
+    ]
+  },
+  {
+    "id": "aw-tsukimi-tororo-udon",
+    "name": "月見とろろのあったかあんかけうどん",
+    "meal": "breakfast",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約420kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "お月見キャンプや寒い朝にぴったり。とろろと卵が優しい和風うどん。",
+    "ingredients": [
+      "冷凍うどん (2玉)",
+      "市販の冷凍とろろ（または長芋すりおろし） (100g)",
+      "卵黄 (2個)",
+      "麺つゆ（3倍濃縮） (80ml)",
+      "水 (600ml)",
+      "刻み海苔・わさび (適量)"
+    ],
+    "requiredGear": [
+      "深型クッカー（ポット）"
+    ],
+    "usedGearIds": [
+      "titanium-pot"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "麺つゆと水を沸かし、うどんを温める。",
+      "器に盛り、とろろ・卵黄・海苔を乗せる。"
+    ],
+    "cookTime": "約10分",
+    "tips": "市販の個包装とろろを使うと手が痒くならず便利です。",
+    "kidFriendly": true,
+    "tags": [
+      "麺",
+      "うどん",
+      "朝食",
+      "秋"
+    ]
+  },
+  {
+    "id": "aw-chanko-udon-finish",
+    "name": "ちゃんこ鍋風・鶏つくね煮込みうどん",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約510kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "1人前〜2人前の鍋の代わりにもなる具だくさん煮込みうどん。",
+    "ingredients": [
+      "冷凍うどん (2玉)",
+      "鶏ひき肉 (120g)",
+      "白菜 (2枚)",
+      "長ねぎ (1/2本)",
+      "白だし (70ml)",
+      "水 (600ml)",
+      "おろし生姜 (小さじ1)"
+    ],
+    "requiredGear": [
+      "浅型クッカー（鍋）"
+    ],
+    "usedGearIds": [
+      "bottom-wide-cooker"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "白だしと水を沸かし、生姜を混ぜた鶏肉を団子にして落とす。",
+      "白菜・ねぎ・うどんを加えて5分煮込む。"
+    ],
+    "cookTime": "約15分",
+    "tips": "ごま油を少し垂らすと香り豊かになります。",
+    "kidFriendly": true,
+    "tags": [
+      "麺",
+      "うどん",
+      "冬"
+    ]
+  },
+  {
+    "id": "aw-kimchi-yakiudon",
+    "name": "豚キムチ焼きうどん",
+    "meal": "lunch",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約540kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "鉄板やマルチグリドルで炒めるだけ！ピリ辛で食欲が止まらない。",
+    "ingredients": [
+      "ゆでうどん（または冷凍うどん） (2玉)",
+      "豚バラ肉 (120g)",
+      "白菜キムチ (120g)",
+      "ニラ (1/3束)",
+      "醤油 (大さじ1)",
+      "ごま油 (大さじ1)",
+      "卵黄（お好みで） (2個)"
+    ],
+    "requiredGear": [
+      "マルチグリドル",
+      "スキレット/鉄フライパン"
+    ],
+    "usedGearIds": [
+      "griddle",
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "ごま油で豚肉とキムチを炒める。",
+      "うどんを加えてほぐし炒め、ニラと醤油を絡める。"
+    ],
+    "cookTime": "約12分",
+    "tips": "マヨネーズや卵黄を絡めるとマイルドになります。",
+    "kidFriendly": true,
+    "tags": [
+      "麺",
+      "うどん",
+      "マルチグリドル"
+    ]
+  },
+  {
+    "id": "aw-carbonara-onepan",
+    "name": "ベーコンとしめじのワンパン濃厚カルボナーラ",
+    "meal": "lunch",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約640kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "生クリーム不要！全卵とチーズで失敗しない濃厚カルボナーラ。",
+    "ingredients": [
+      "パスタ (160g)",
+      "厚切りベーコン (80g)",
+      "しめじ (1/2パック)",
+      "牛乳 (300ml)",
+      "水 (150ml)",
+      "卵 (2個)",
+      "粉チーズ (大さじ3)",
+      "黒胡椒 (たっぷり)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン"
+    ],
+    "usedGearIds": [
+      "skillet",
+      "bottom-wide-cooker"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "ベーコンとしめじを炒め、水・牛乳・コンソメ少々・パスタを加えて茹でる。",
+      "水分が減ったら火を止め、溶き卵と粉チーズを混ぜて余熱でトロッとさせる。"
+    ],
+    "cookTime": "約15分",
+    "tips": "火を止めてから卵を入れるとスクランブルエッグにならずクリーミーに仕上がります。",
+    "kidFriendly": true,
+    "tags": [
+      "パスタ",
+      "ワンパン",
+      "冬"
+    ]
+  },
+  {
+    "id": "aw-naporitan-skillet",
+    "name": "昔ながらの熱々鉄板ナポリタン",
+    "meal": "lunch",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "calories": "約590kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "スキレットの底に溶き卵を敷いて焼く名古屋スタイル！冷めにくくて秋冬にぴったり。",
+    "ingredients": [
+      "パスタ (160g)",
+      "ウインナー (4本)",
+      "玉ねぎ (1/2個)",
+      "ピーマン (2個)",
+      "ケチャップ (大さじ5)",
+      "バター (15g)",
+      "卵 (2個)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "ウインナー・野菜・茹でたパスタをケチャップとバターでよく炒め、一度寄せる。",
+      "熱したスキレットの隙間に溶き卵を流し入れ、半熟になったら完成。"
+    ],
+    "cookTime": "約20分",
+    "tips": "ケチャップを先に軽く炒めて酸味を飛ばすのが喫茶店風のコツです。",
+    "kidFriendly": true,
+    "tags": [
+      "パスタ",
+      "スキレット",
+      "ランチ",
+      "子供喜ぶ"
+    ]
+  },
+  {
+    "id": "aw-motsu-chanpon",
+    "name": "九州風・もつちゃんぽん鍋麺",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約580kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "牛もつの旨味が溶け込んだとんこつ系スープにちゃんぽん麺が最高！",
+    "ingredients": [
+      "ちゃんぽん麺 (2玉)",
+      "牛もつ（味付きまたはボイル） (150g)",
+      "キャベツ・もやし・ニラ (各適量)",
+      "鶏ガラスープの素 (大さじ1)",
+      "牛乳 (100ml)",
+      "水 (500ml)",
+      "おろしニンニク (小さじ1)"
+    ],
+    "requiredGear": [
+      "浅型クッカー（鍋）"
+    ],
+    "usedGearIds": [
+      "bottom-wide-cooker"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner",
+      "cassette-stove"
+    ],
+    "steps": [
+      "水・鶏ガラスープ・牛乳・ニンニクを沸かし、もつと野菜を煮る。",
+      "ちゃんぽん麺を加えて3分煮込む。"
+    ],
+    "cookTime": "約18分",
+    "tips": "仕上げに黒胡椒や鷹の爪を振ると引き締まります。",
+    "kidFriendly": false,
+    "tags": [
+      "麺",
+      "冬",
+      "鍋"
+    ]
+  },
+  {
+    "id": "aw-suyuk-kalguksu",
+    "name": "あさりとねぎの優しい韓国うどん（カルグクス風）",
+    "meal": "breakfast",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約410kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "あさりの出汁が効いた透き通った塩スープのうどん。朝ごはんに染みます。",
+    "ingredients": [
+      "ゆでうどん (2玉)",
+      "あさり（砂抜き済み） (150g)",
+      "長ねぎ (1/2本)",
+      "ニンニク (1片)",
+      "鶏ガラスープの素 (小さじ2)",
+      "水 (600ml)",
+      "ごま油・韓国海苔 (適量)"
+    ],
+    "requiredGear": [
+      "深型クッカー（ポット）"
+    ],
+    "usedGearIds": [
+      "titanium-pot"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "水・鶏ガラスープ・あさり・薄切りニンニクを沸かし、あさりの口が開くまで煮る。",
+      "うどんと長ねぎを加えて温め、韓国海苔とごま油を乗せる。"
+    ],
+    "cookTime": "約12分",
+    "tips": "お酒を飲んだ翌朝に特におすすめです。",
+    "kidFriendly": true,
+    "tags": [
+      "麺",
+      "朝食",
+      "韓国風"
+    ]
+  },
+  {
+    "id": "aw-kitakata-ramen-camp",
+    "name": "チャーシューたっぷり醤油ラーメン",
+    "meal": "lunch",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約530kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "シンプルだからこそ外で食べると格別！チャーシューとメンマをたっぷり乗せて。",
+    "ingredients": [
+      "生ラーメン（醤油スープ付き） (2玉)",
+      "市販の焼豚 (6枚)",
+      "メンマ (適量)",
+      "長ねぎ・ゆで卵・海苔 (適量)"
+    ],
+    "requiredGear": [
+      "深型クッカー（ポット）"
+    ],
+    "usedGearIds": [
+      "titanium-pot"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "お湯を沸かし、麺を茹でてスープと合わせる。",
+      "温めた焼豚・メンマ・ねぎをたっぷり乗せる。"
+    ],
+    "cookTime": "約10分",
+    "tips": "おろし生姜を少し入れると冬仕様のポカポカラーメンになります。",
+    "kidFriendly": true,
+    "tags": [
+      "麺",
+      "ラーメン",
+      "時短"
+    ]
+  },
+  {
+    "id": "aw-butter-corn-miso-ramen",
+    "name": "北海道風・バターコーン味噌ラーメン",
+    "meal": "lunch",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約620kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "冬のキャンプ場で食べるバターが溶けた味噌ラーメンは反則級の美味しさ！",
+    "ingredients": [
+      "生味噌ラーメン（またはサッポロ一番みそ） (2玉)",
+      "もやし (1袋)",
+      "コーン (60g)",
+      "バター (20g)",
+      "長ねぎ (1/2本)",
+      "ひき肉（お好みで） (80g)"
+    ],
+    "requiredGear": [
+      "深型クッカー（ポット）"
+    ],
+    "usedGearIds": [
+      "titanium-pot"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "ひき肉ともやしを炒めて取り出す。",
+      "ラーメンを作り、炒めた野菜・コーン・バターを乗せる。"
+    ],
+    "cookTime": "約12分",
+    "tips": "一味唐辛子を少し振るとさらに温まります。",
+    "kidFriendly": true,
+    "tags": [
+      "麺",
+      "ラーメン",
+      "冬"
+    ]
+  },
+  {
+    "id": "aw-pad-thai-winter",
+    "name": "桜エビと厚揚げのあったかパッタイ風焼きそば",
+    "meal": "lunch",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "calories": "約510kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "甘酸っぱいエスニック風焼きそば。ナンプラーがなければ醤油＋レモンでもOK。",
+    "ingredients": [
+      "米麺（フォーまたは焼きそば麺） (160g)",
+      "むきエビまたは桜エビ (60g)",
+      "厚揚げ (1/2枚)",
+      "もやし・ニラ (適量)",
+      "卵 (1個)",
+      "ナンプラー（または醤油） (大さじ1.5)",
+      "砂糖・レモン汁 (各大さじ1)"
+    ],
+    "requiredGear": [
+      "マルチグリドル",
+      "スキレット/鉄フライパン"
+    ],
+    "usedGearIds": [
+      "griddle",
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "戻した米麺と具材を炒め、溶き卵を絡める。",
+      "調味料を加えて全体を炒め合わせる。"
+    ],
+    "cookTime": "約15分",
+    "tips": "砕いたピーナッツを振ると本格的です。",
+    "kidFriendly": true,
+    "tags": [
+      "麺",
+      "エスニック",
+      "ランチ"
+    ]
+  },
+  {
+    "id": "aw-nikujiru-tsukeudon",
+    "name": "武蔵野風・豚肉と長ねぎの熱々肉汁つけうどん",
+    "meal": "lunch",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約530kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 2,
+    "prePrep": false,
+    "cost": "low",
+    "description": "豚バラと長ねぎの甘みが溶け出した熱々の濃いめつけ汁に、うどんをくぐらせて！",
+    "ingredients": [
+      "ゆでうどん (2玉)",
+      "豚バラ肉 (150g)",
+      "長ねぎ (1本)",
+      "油揚げ (1枚)",
+      "麺つゆ（3倍濃縮） (100ml)",
+      "水 (250ml)"
+    ],
+    "requiredGear": [
+      "深型クッカー（ポット）",
+      "シェラカップ"
+    ],
+    "usedGearIds": [
+      "titanium-pot",
+      "sierra-cup"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "シェラカップ（または小鍋）で麺つゆと水、豚肉・斜め切りねぎ・油揚げを煮てつけ汁を作る。",
+      "温めたうどんをつけ汁につけていただく。"
+    ],
+    "cookTime": "約15分",
+    "tips": "七味やゆず胡椒を汁に入れると絶品です。",
+    "kidFriendly": true,
+    "tags": [
+      "麺",
+      "うどん",
+      "ランチ"
+    ]
+  },
+  {
+    "id": "aw-tonkotsu-yaki-ramen",
+    "name": "博多屋台風・豚骨焼きラーメン",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約590kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "棒ラーメン（マルタイ等）で作れる！おつまみにも〆にも最高な鉄板麺。",
+    "ingredients": [
+      "豚骨インスタント棒ラーメン (2人前)",
+      "豚バラ肉 (100g)",
+      "キャベツ・もやし (適量)",
+      "紅生姜・小ねぎ (適量)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン",
+      "マルチグリドル"
+    ],
+    "usedGearIds": [
+      "skillet",
+      "griddle"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "豚肉と野菜を炒め、水200ml（少なめ）と硬めに茹でた麺、付属のスープを半量〜1袋入れて水分が飛ぶまで炒め煮にする。",
+      "紅生姜とねぎを乗せる。"
+    ],
+    "cookTime": "約12分",
+    "tips": "ウスターソースを少し垂らすと屋台感が増します。",
+    "kidFriendly": true,
+    "tags": [
+      "麺",
+      "おつまみ",
+      "鉄板"
+    ]
+  },
+  {
+    "id": "aw-yuba-ankake-soba",
+    "name": "湯葉と生姜のあんかけ蕎麦",
+    "meal": "breakfast",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約380kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "乾燥湯葉を使った上品な京風あんかけ蕎麦。冷えた朝にほっと一息。",
+    "ingredients": [
+      "ゆで蕎麦 (2玉)",
+      "乾燥湯葉 (20g)",
+      "おろし生姜 (小さじ1.5)",
+      "麺つゆ（3倍濃縮） (80ml)",
+      "水 (600ml)",
+      "水溶き片栗粉 (適量)"
+    ],
+    "requiredGear": [
+      "深型クッカー（ポット）"
+    ],
+    "usedGearIds": [
+      "titanium-pot"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "麺つゆと水、戻した湯葉を沸かし、水溶き片栗粉でとろみをつける。",
+      "温めた蕎麦にかけ、おろし生姜をたっぷり乗せる。"
+    ],
+    "cookTime": "約12分",
+    "tips": "湯葉がない場合はおぼろ昆布や油揚げでも代用できます。",
+    "kidFriendly": true,
+    "tags": [
+      "麺",
+      "蕎麦",
+      "朝食",
+      "和食"
+    ]
+  },
+  {
+    "id": "aw-shirataki-suki-udon",
+    "name": "すき焼き残り風・牛肉としらたきの煮込みうどん",
+    "meal": "dinner",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約540kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "mid",
+    "description": "甘辛い割り下で煮込んだうどんと牛肉に、生卵を絡めて食べる幸せ。",
+    "ingredients": [
+      "冷凍うどん (2玉)",
+      "牛切り落とし (150g)",
+      "しらたき (1/2袋)",
+      "長ねぎ (1/2本)",
+      "すき焼きのタレ (80ml)",
+      "水 (250ml)",
+      "生卵 (2個)"
+    ],
+    "requiredGear": [
+      "浅型クッカー（鍋）"
+    ],
+    "usedGearIds": [
+      "bottom-wide-cooker"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "タレと水で牛肉・しらたき・ねぎ・うどんを5〜8分煮込む。",
+      "溶き卵につけながらいただく。"
+    ],
+    "cookTime": "約12分",
+    "tips": "春菊を少し加えるとさらに本格的になります。",
+    "kidFriendly": true,
+    "tags": [
+      "麺",
+      "うどん",
+      "冬"
+    ]
+  },
+  {
+    "id": "aw-bacon-asparagus-pasta",
+    "name": "焼きベーコンとほうれん草のバター醤油パスタ",
+    "meal": "lunch",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約560kcal",
+    "activeTime": "15分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "和風パスタの定番。ニンニクとバター醤油の香ばしさが食欲をそそります。",
+    "ingredients": [
+      "パスタ (160g)",
+      "ベーコン (80g)",
+      "ほうれん草 (1/2束)",
+      "しめじ (1/2パック)",
+      "バター (20g)",
+      "醤油 (大さじ1.5)",
+      "ニンニク (1片)"
+    ],
+    "requiredGear": [
+      "スキレット/鉄フライパン"
+    ],
+    "usedGearIds": [
+      "skillet"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "ニンニクとベーコン・しめじを炒める。",
+      "茹でたパスタとほうれん草、バター・醤油を加えてさっと絡める。"
+    ],
+    "cookTime": "約15分",
+    "tips": "刻み海苔をたっぷりかけるとさらに美味しくなります。",
+    "kidFriendly": true,
+    "tags": [
+      "パスタ",
+      "和風",
+      "ランチ"
+    ]
+  },
+  {
+    "id": "aw-curry-nanban-soba",
+    "name": "お蕎麦屋さんのとろみカレー南蛮",
+    "meal": "lunch",
+    "servings": 2,
+    "difficulty": "easy",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "calories": "約490kcal",
+    "activeTime": "10分",
+    "cleanupLevel": 1,
+    "prePrep": false,
+    "cost": "low",
+    "description": "うどんだけでなくお蕎麦でも絶品！出汁の効いたカレーあんが体に染みます。",
+    "ingredients": [
+      "ゆで蕎麦 (2玉)",
+      "鶏もも肉 (100g)",
+      "長ねぎ (1本)",
+      "麺つゆ（3倍濃縮） (70ml)",
+      "カレー粉 (大さじ1)",
+      "水 (600ml)",
+      "水溶き片栗粉 (適量)"
+    ],
+    "requiredGear": [
+      "深型クッカー（ポット）"
+    ],
+    "usedGearIds": [
+      "titanium-pot"
+    ],
+    "usedHeatSourceIds": [
+      "single-burner"
+    ],
+    "steps": [
+      "麺つゆ・水・カレー粉を沸かし、鶏肉と斜め切りねぎを煮る。",
+      "水溶き片栗粉でとろみをつけ、温めた蕎麦にかける。"
+    ],
+    "cookTime": "約15分",
+    "tips": "カレールー1片でも簡単に作れます。",
+    "kidFriendly": true,
+    "tags": [
+      "麺",
+      "蕎麦",
+      "カレー",
+      "冬"
+    ]
   }
 ]
